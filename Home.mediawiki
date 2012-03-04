@@ -1,3 +1,5 @@
+= Pre-Transformers Character List Guide =
+
 == Diaclone ==
 
  Twintwist			- Baku-Ten Drill Tank

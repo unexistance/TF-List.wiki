@@ -1,78 +1,401 @@
 = Pre-Transformers Character List Guide =
 
 == Diaclone ==
+{|
 
- Twintwist			- Baku-Ten Drill Tank
- Topspin			- Baku-Ten Jet Type
- *Sunstreaker		- Car 01 Red Countach LP500S
- *Ironhide			- Car 02 Black Nissan Onebox Van
- *N/A				- Car 03 Police Countach
- Ratchet			- Car 04 Ambulance Nissan Onebox Van
- Trailbreaker		- Car 05 Black/Blue/Yellow Toyota Hilux 4WD
- Crosscut			- Car 06 Silver/Red Honda City R
- Bluestreak			- Car 07 Blue/Black-hood Nissan 280ZX
- Hoist				- Car 08 Red/Blue Toyota Hilux Wrecker
- Skidz				- Car 09 Blue/Black/Red Honda City
- *Inferno			- Car 10 Red Mitsubishi Fuso Firetruck
- Smokescreen		- Car 11 Rally Nissan 280ZX
- *Hound			- Car 12 J59 Jeep
- Prowl				- Car 13 Police Nissan 280ZX
- *Jazz				- Car 14 Porsche 935 Turbo
- *Sideswipe			- Car 15 Red/Black/Yellow New Countach LP500S
- *Mirage			- Car 16 Blue/Red F1 Ligier JS
- *Optimus Prime		- Car 17 Freightliner FL86 COE
- *Wheeljack		- Car 18 Lancia Stratos Turbo (Marlboor)
- Red Alert			- Car 19 Police/Fire Countach
- *Grapple			- Car 20 Yellow Mitsubishi Fuso Crane
- Road Rage		- Car 21 Red/Blue Corvette Stingray
+! G1 Name
+! Pre-TF Name
+! Neo Pre-TF
+! Links
+|-
 
- *Grimlock			- Dino T-Rex
- Slag				- Dino Triceratops
- Sludge				- Dino Brontosaurus
- Snarl				- Dino Stegosaurus
- Swoop				- Dino Pteranodon
+| Twin twist
+| Baku-Ten Drill Tank
+| TODO / WFC Megatron
+|
+|-
+| Topspin
+| Baku-Ten Jet Type
+| TODO / WFC Megatron
+|
+|-
+|
+|
+|
+|
+|-
+| Sunstreaker
+| Car 01 Red Countach LP500S
+|
+|
+|-
+| Ironhide
+| Car 02 Black Nissan Onebox Van
+| '''DOTM Voyager Ironhide'''
+|
+|-
+| N/A
+| Car 03 Police Countach
+| '''RID Prowl''' [http://www.cliffbee.com/reviews/machalert.php review]
+|
+|-
+| Ratchet
+| Car 04 Ambulance Nissan Onebox Van
+| TODO / TF:P Voyager Ratchet / PP-05 Medical Specialist
+|
+|-
+| Trailbreaker
+| Car 05 Black/Blue/Yellow Toyota Hilux 4WD
+| TODO
+|
+|-
+| Crosscut
+| Car 06 Silver/Red Honda City R
+| TODO
+|
+|-
+| Bluestreak
+| Car 07 Blue/Black-hood Nissan 280ZX
+| TODO
+|
+|-
+| Hoist
+| Car 08 Red/Blue Toyota Hilux Wrecker
+| TFTM Longarm 
+|
+|-
+| Skidz
+| Car 09 Blue/Black/Red Honda City Turbo
+| TODO
+|
+|-
+| Inferno
+| Car 10 Red Mitsubishi Fuso Firetruck
+| '''CHUG Inferno'''
+| [http://tfwiki.net/wiki/Inferno_%28G1%29 tfwiki]
+|-
+| Smokescreen
+| Car 11 Rally Nissan 280ZX
+| Cybertron Smokescreen
+|
+|-
+| Hound
+| Car 12 J59 Jeep
+| '''CHUG Hound'''
+|
+|-
+| Prowl
+| Car 13 Police Nissan 280ZX
+| TODO
+|
+|-
+| Jazz
+| Car 14 Porsche 935 Turbo
+| '''CHUG Jazz'''
+|
+|-
+| Sideswipe
+| Car 15 Red / Yellow / Black New Countach LP500S
+| ROTF Sideswipe
+|
+|-
+| Mirage
+| Car 16 Blue / Red F1 Ligier JS
+| '''KO Clear Electro Disruptor Mirage'''
+|
+|-
+| Optimus Prime
+| Car 17 Battle Convoy Freightliner FL86 COE
+| '''MP-10 Convoy 2.0''' [http://www.bilibala.me/2012/02/13/transformer-masterpiece-mp10-optimus-prime/ review]
+| 
+|-
+| Wheeljack
+| Car 18 Lancia Stratos Turbo / Marlboor
+| '''CHUG Wheeljack''' [http://www.cliffbee.com/reviews/genwheeljack.php review] / TF:P Wheeljack
+|
+|-
+| Red Alert
+| Car 19 Police/Fire Countach
+|
+|
+|-
+| Grapple
+| Car 20 Yellow Mitsubishi Fuso Crane
+| '''CHUG Grapple''' [http://www.cliffbee.com/reviews/grappel.php review]
+|
+|-
+| Road Rage
+| Car 21 Red/Blue Corvette Stingray
+| CHUG Tracks
+|
+|-
+| Ultra Magnus
+| Powered Convoy Freightliner FL86 COE Car Carrier
+| TODO
+| 
+|-
+|
+|
+|
+|
+|-
+| Overdrive
+| Doublechanger Ferrari BB Diablo
+| TODO
+|
+|-
+| Camshaft
+| Doublechanger Mazda Savanna RX7
+| TODO
+|
+|-
+| Downshift
+| Doublechanger Toyota Celica Supra
+| TODO
+|
+|-
+|
+|
+|
+|
+|-
+| Grimlock
+| Dino T-Rex
+| '''TFA Voyager Grimlock'''
+|
+|-
+| Slag
+| Dino Triceratops
+| TODO
+|
+|-
+| Sludge
+| Dino Brontosaurus
+|
+|
+|-
+| Snarl
+| Dino Stegosaurus
+|
+|
+|-
+| Swoop
+| Dino Pteranodon
+|
+|
+|-
+|
+|
+|
+|
+|-
+| Scrapper
+| Construction Shovel-Dozer
+| '''TFC-03'''
+|
+|-
+| Bonecrusher
+| Construction Bulldozer
+| TFC 05
+|
+|-
+| Scavenger
+| Construction Power-Shovel
+| TFC 01
+|
+|-
+| Hook
+| Construction Truck Crane
+| '''TFC 04'''
+|
+|-
+| Long Haul
+| Construction Dump Truck
+| '''TFC 02'''
+|
+|-
+| Mixmaster
+| Construction Mixer
+| TFC 06
+|
+|-
+|
+|
+|
+|
+|-
+| Starscream
+| White F15 Acrobat
+| TODO
+|
+|-
+| Thundercracker
+| Blue F15 Hyperspeed fighter
+| TODO / MP Thundercracker
+|
+|-
+|
+|
+|
+|
+|-
+| Shrapnel
+| Insecter Beetle
+| '''FP CA-03'''
+|
+|-
+| Kickback
+| Insecter Grasshopper
+| '''FP CA-05'''
+|
+|-
+| Bombshell
+| Insecter Lamellicorns
+| '''FP CA-04'''
+|
+|-
+|
+|
+|
+|
+|-
+| Overcharge
+| Triplechanger White MiG-25 / Green Mitsubishi Type 74 tank
+| TODO
+|
+|-
+|
+|
+|
+|
+|-
+| Metroplex
+| Jizai-Gattai Multi-level City / Mobile Battle Station
+|
+|
+|-
+|
+|
+|
+|
+|-
+| Silverbolt
+| White Concorde SST - Jizai-Gattai Aerialbots
+|
+|
+|-
+| Air Raid
+| Black F-15C Eagle							- Jizai-Gattai Aerialbots
+|
+|
+|-
+| Fireflight
+| Red F-4B Phantom II						- Jizai-Gattai Aerialbots
+|
+|
+|-
+| Skydive
+| Blue F-16C Fighting Falcon					- Jizai-Gattai Aerialbots
+|
+|
+|-
+| Slingshot
+| White Sea AV-8B Harrier II VTOL			- Jizai-Gattai Aerialbots
+|
+|
+|-
+|
+|
+|
+|
+|-
+| Motormaster
+| Black Kenworth K100 Aerodyne			- Jizai-Gattai Stunticons
+|
+|
+|-
+| Drag Strip
+| Yellow Tyrrell P34 Six-Wheeler				- Jizai-Gattai Stunticons
+| '''CHUG Drag Strip'''
+|
+|-
+| Dead End
+| Maroon Porsche 928						- Jizai-Gattai Stunticons
+|
+|
+|-
+| Wildrider
+| Black Ferrari 308 GTB						- Jizai-Gattai Stunticons
+|
+|
+|-
+| Breakdown
+| White Lamborghini Countach				- Jizai-Gattai Stunticons
+|
+|
+|-
+|
+|
+|
+|
+|-
+| Onslaught
+| Blue Anti Aircraft Truck						- Jizai-Gattai Combaticons
+|
+|
+|-
+| Brawl
+| Green Leopard 1 Tank						- Jizai-Gattai Combaticons
+| '''TFTM Leader Brawl'''
+|
+|-
+| Blast Off
+| Black Space Shuttle						- Jizai-Gattai Combaticons
+|
+|
+|-
+| Swindle
+| Tan FMC XR311 Infantry Support			- Jizai-Gattai Combaticons
+| TODO / TFA Swindle
+|
+|-
+| Vortex
+| Black SH-2G Super Seasprite Heli			- Jizai-Gattai Combaticons
+|
+|
+|-
+|
+|
+|
+|
+|-
+| Hot Spot
+| Blue Fuso Fire Truck						- Jizai-Gattai Protectobots
+| '''RID Fire Convoy'''
+|
+|-
+| Streetwise
+| Police Nissan 300ZX Turbo				- Jizai-Gattai Protectobots
+|
+|
+|-
+| Blades
+| Rescue Bell UH-1V Iroquois				- Jizai-Gattai Protectobots
+| '''CHUG Blades'''
+|
+|-
+| Groove
+| Police Bike								- Jizai-Gattai Protectobots
+|
+|
+|-
+| First Aid
+| Ambulance Toyota Town Ace				- Jizai-Gattai Protectobots
+|
+|
+|-
 
- *Scrapper			- Construction Shovel-Dozer		- TFC 03
- Bonecrusher		- Construction Bulldozer			- TFC 05
- Scavenger			- Construction Power-Shovel		- TFC 01
- *Hook				- Construction Truck Crane		- TFC 04
- *Long Haul			- Construction Dump Truck		- TFC 02
- Mixmaster			- Construction Mixer				- TFC 06
-
- *Starscream		- F15 Acrobat
- *Thundercracker	- F15 Hyperspeed fighter
-
- *Shrapnel			- Insecter Beetle
- *Kickback			- Insecter Grasshopper
- *Bombshell		- Insecter Lamellicorns
-
- Overcharge		- Triplechanger MiG-25 / Mitsubishi Type 74 tank
-
- Metroplex			- Jizai-Gattai City
-
- Silverbolt			- White Concorde SST						- Jizai-Gattai Aerialbots
- Air Raid			- Black F-15C Eagle							- Jizai-Gattai Aerialbots
- Fireflight			- Red F-4B Phantom II						- Jizai-Gattai Aerialbots
- Skydive			- Blue F-16C Fighting Falcon					- Jizai-Gattai Aerialbots
- Slingshot			- White Sea AV-8B Harrier II VTOL			- Jizai-Gattai Aerialbots
-
- Motormaster		- Black Kenworth K100 Aerodyne			- Jizai-Gattai Stunticons
- *Drag Strip			- Yellow Tyrrell P34 Six-Wheeler				- Jizai-Gattai Stunticons
- Dead End			- Maroon Porsche 928						- Jizai-Gattai Stunticons
- Wildrider			- Black Ferrari 308 GTB						- Jizai-Gattai Stunticons
- Breakdown			- White Lamborghini Countach				- Jizai-Gattai Stunticons
-
- Onslaught			- Blue Anti Aircraft Truck						- Jizai-Gattai Combaticons
- *Brawl				- Green Leopard 1 Tank						- Jizai-Gattai Combaticons
- Blast Off			- Black Space Shuttle						- Jizai-Gattai Combaticons
- Swindle			- Tan FMC XR311 Infantry Support			- Jizai-Gattai Combaticons
- Vortex				- Black SH-2G Super Seasprite Heli			- Jizai-Gattai Combaticons
-
- Hot Spot			- Blue Fuso Fire Truck						- Jizai-Gattai Protectobots
- Streetwise			- Police Nissan 300ZX Turbo				- Jizai-Gattai Protectobots
- *Blades			- Rescue Bell UH-1V Iroquois				- Jizai-Gattai Protectobots
- Groove			- Police Bike								- Jizai-Gattai Protectobots
- First Aid			- Ambulance Toyota Town Ace				- Jizai-Gattai Protectobots
+|}
 
 == MicroMan ==
 {|

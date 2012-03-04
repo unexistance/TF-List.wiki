@@ -73,20 +73,25 @@
  First Aid			- Ambulance Toyota Town Ace				- Jizai-Gattai Protectobots
 
 == MicroMan ==
- Rumble			- MC-01 Micross Red
- *Ravage			- MC-02 Jaguar Black
- *Laserbeak		- MC-03 Condor Red
- *Cliffjumper			- MC-04 MiniCAR Porsche 924 Turbo
- Bumper			- MC-04 MiniCAR Familia 1500 XG
- *Bumblebee		- MC-04 MiniCAR Volkswagen Beetle
- Gears				- MC-04 MiniCAR 4WD Off-road
+ Rumble			- MC-01 Micross Red / Blue
+ *Ravage			- MC-02 Jaguar Black / Blue
+ *Laserbeak		- MC-03 Condor Red / Black / Blue
+ *Cliffjumper			- MC-04 MiniCAR Porsche 924 Turbo Red / Blue / Yellow
+ Bumper			- MC-04 MiniCAR Familia 1500 XG Yellow / Red / Blue
+ *Bumblebee		- MC-04 MiniCAR Volkswagen Beetle Yellow / Red / Blue
+ Gears				- MC-04 MiniCAR 4WD Off-road Blue
  *Brawn				- MC-04 MiniCAR Land Rover Defender
- Windcharger		- MC-04 MiniCAR Pontiac Firebird TransAm
- Huffer				- MC-04 MiniCAR COE Semi Truck
+ Windcharger		- MC-04 MiniCAR Pontiac Firebird TransAm Red
+ Huffer				- MC-04 MiniCAR COE Semi Truck Yellow
  *Reflector			- MC-05 MICROX
- *Browning			- MC-07 Gun M1910
+ N/A				- MC-06 WatchRobo Gold / Black / Blue / Metal
+ *Browning			- MC-07 Gun M1910 Gold / Black
+ N/A				- MC-08 Battlebike HG90
+ N/A				- MC-09 Heli XL120
  Soundwave		- MC-10 Cassette Man
+ N/A				- MC-11 Gun S&W 44Magnum
  *Megatron			- MC-12 Gun Walther P-38
+ 
  *Perceptor			- MC-20 Black Microscope
 
 == Takatoku ==

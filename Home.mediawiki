@@ -171,17 +171,17 @@
 |-
 | Sludge
 | Dino Brontosaurus
-|
+| TODO
 |
 |-
 | Snarl
 | Dino Stegosaurus
-|
+| TODO
 |
 |-
 | Swoop
 | Dino Pteranodon
-|
+| TODO
 |
 |-
 |
@@ -281,27 +281,27 @@
 |-
 | Silverbolt
 | White Concorde SST - Jizai-Gattai Aerialbots
-|
+| TODO
 |
 |-
 | Air Raid
 | Black F-15C Eagle							- Jizai-Gattai Aerialbots
-|
+| TODO
 |
 |-
 | Fireflight
 | Red F-4B Phantom II						- Jizai-Gattai Aerialbots
-|
+| TODO
 |
 |-
 | Skydive
 | Blue F-16C Fighting Falcon					- Jizai-Gattai Aerialbots
-|
+| TODO
 |
 |-
 | Slingshot
 | White Sea AV-8B Harrier II VTOL			- Jizai-Gattai Aerialbots
-|
+| TODO
 |
 |-
 |
@@ -311,7 +311,7 @@
 |-
 | Motormaster
 | Black Kenworth K100 Aerodyne			- Jizai-Gattai Stunticons
-|
+| TODO
 |
 |-
 | Drag Strip
@@ -321,17 +321,17 @@
 |-
 | Dead End
 | Maroon Porsche 928						- Jizai-Gattai Stunticons
-|
+| TODO
 |
 |-
 | Wildrider
 | Black Ferrari 308 GTB						- Jizai-Gattai Stunticons
-|
+| TODO
 |
 |-
 | Breakdown
 | White Lamborghini Countach				- Jizai-Gattai Stunticons
-|
+| TODO
 |
 |-
 |
@@ -341,7 +341,7 @@
 |-
 | Onslaught
 | Blue Anti Aircraft Truck						- Jizai-Gattai Combaticons
-|
+| TODO
 |
 |-
 | Brawl
@@ -351,7 +351,7 @@
 |-
 | Blast Off
 | Black Space Shuttle						- Jizai-Gattai Combaticons
-|
+| TODO
 |
 |-
 | Swindle
@@ -361,7 +361,7 @@
 |-
 | Vortex
 | Black SH-2G Super Seasprite Heli			- Jizai-Gattai Combaticons
-|
+| TODO
 |
 |-
 |
@@ -376,22 +376,22 @@
 |-
 | Streetwise
 | Police Nissan 300ZX Turbo				- Jizai-Gattai Protectobots
-|
+| TODO
 |
 |-
 | Blades
 | Rescue Bell UH-1V Iroquois				- Jizai-Gattai Protectobots
 | '''CHUG Blades'''
-|
+| TODO
 |-
 | Groove
 | Police Bike								- Jizai-Gattai Protectobots
-|
+| TODO
 |
 |-
 | First Aid
 | Ambulance Toyota Town Ace				- Jizai-Gattai Protectobots
-|
+| TODO
 |
 |-
 
@@ -560,11 +560,11 @@
 |-
 | Omega Supreme
 | Toybox Mechabot-1
-| N/A
+|  TODO
 | [http://tfwiki.net/wiki/Omega_Supreme_%28G1%29 tfwiki] [http://www.tfu.info/1985/Autobot/OmegaSupreme/OmegaSupreme.htm tfu]
 |-
 | Sky Lynx
 | Toybox unknown
-| N/A
+|  TODO
 | [http://tfwiki.net/wiki/Sky_Lynx_%28G1%29 tfwiki] [http://www.tfu.info/1986/Autobot/SkyLynx/skylynx.htm tfu]
 |}

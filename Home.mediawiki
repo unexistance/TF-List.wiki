@@ -1,4 +1,4 @@
-= Pre-Transformers Character List Guide =
+= Neo Pre-Transformers Character List Guide =
 
 == Diaclone ==
 {|
@@ -567,4 +567,13 @@
 | Toybox unknown
 |  TODO
 | [http://tfwiki.net/wiki/Sky_Lynx_%28G1%29 tfwiki] [http://www.tfu.info/1986/Autobot/SkyLynx/skylynx.htm tfu]
+|}
+
+= Neo G1 =
+{|
+! G1 Name
+! Alternate Mode
+! Neo G1 Figure
+! Links
+|-
 |}

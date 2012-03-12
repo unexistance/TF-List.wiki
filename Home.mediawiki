@@ -66,7 +66,7 @@
 |-
 | Skidz
 | Car 09 Blue/Black/Red Honda City Turbo
-| TODO
+| '''Energon Towline'''
 |
 |-
 | Inferno
@@ -116,7 +116,7 @@
 |-
 | Red Alert
 | Car 19 Police/Fire Countach
-|
+| TODO
 |
 |-
 | Grapple
@@ -140,19 +140,19 @@
 |
 |-
 | Overdrive
-| Doublechanger Ferrari BB Diablo
+| Red Doublechanger Ferrari BB Diablo
 | TODO
-|
+| [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm tfu]
 |-
 | Camshaft
-| Doublechanger Mazda Savanna RX7
+| Grey Doublechanger Mazda Savanna RX7
 | TODO
-|
+| [http://www.tfu.info/1985/Autobot/Camshaft/camshaft.htm tfu]
 |-
 | Downshift
-| Doublechanger Toyota Celica Supra
+| White Doublechanger Toyota Celica Supra
 | TODO
-|
+| [http://www.tfu.info/1985/Autobot/Downshift/downshift.htm tfu]
 |-
 |
 |
@@ -225,14 +225,14 @@
 |
 |-
 | Starscream
-| White F15 Acrobat
-| TODO
-|
+| Grey F15 Acrobat
+| TODO / MP Grey Starscream
+| [http://www.tfu.info/1984/Decepticon/Starscream/starscream.htm tfu]
 |-
 | Thundercracker
 | Blue F15 Hyperspeed fighter
-| TODO / MP Thundercracker
-|
+| TODO / ROTF Leader Starscream
+| [http://www.tfu.info/1984/Decepticon/Thundercracker/thundercracker.htm tfu]
 |-
 |
 |
@@ -271,7 +271,7 @@
 |-
 | Metroplex
 | Jizai-Gattai Multi-level City / Mobile Battle Station
-|
+| TODO
 |
 |-
 |
@@ -482,7 +482,7 @@
 |-
 | Soundwave
 | MC-10 Cassette Man
-| TODO / FT-02 Acoustic
+| TODO / FT-02 Acoustic Wave
 |
 |-
 | N/A
@@ -492,7 +492,7 @@
 |-
 | Megatron
 | MC-12 Gun Walther P-38
-| '''TFA Leader Megatron''' [http://www.cliffbee.com/reviews/animleadermegatron.php review]
+| '''TFA Leader Megatron''' [http://www.cliffbee.com/reviews/animleadermegatron.php review] / TODO
 |
 |-
 | Perceptor

@@ -576,4 +576,100 @@
 ! Neo G1 Figure
 ! Links
 |-
+| Rodimus Prime
+| Citroen CX Penthouse
+| '''CHUG Rodimus + FansProject Protector'''
+| [http://www.cooksux.com/2010/12/25/fp_protector/ review]
+|-
+| Kup
+|
+| TODO
+|
+|-
+| Springer
+|
+| TODO
+|
+|-
+| Topspin
+|
+| TODO
+|
+|-
+| Roadbuster
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+|
+|
+| TODO
+|
+|-
+
 |}

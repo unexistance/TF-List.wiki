@@ -11,12 +11,12 @@
 
 | Twin twist
 | Baku-Ten Drill Tank
-| TODO / WFC Megatron
+| TODO / WFC Megatron Custom
 |
 |-
 | Topspin
 | Baku-Ten Jet Type
-| TODO / WFC Megatron
+| TODO / WFC Megatron Custom
 |
 |-
 |
@@ -26,7 +26,7 @@
 |-
 | Sunstreaker
 | Car 01 Red Countach LP500S
-|
+| TODO / DOTM Sidearm Sideswipe / CHUG Sunstreaker
 |
 |-
 | Ironhide
@@ -41,12 +41,12 @@
 |-
 | Ratchet
 | Car 04 Ambulance Nissan Onebox Van
-| TODO / TF:P Voyager Ratchet / PP-05 Medical Specialist
+| TODO / TF:P Voyager Ratchet / PP-05 Medical Specialist / TFA Deluxe Ratchet
 |
 |-
 | Trailbreaker
 | Car 05 Black/Blue/Yellow Toyota Hilux 4WD
-| TODO / Energon Overhaul [http://tfwiki.net/wiki/Trailbreaker_%28G1%29#Other_attempts why]
+| TODO / Cybertron Overhaul [http://tfwiki.net/wiki/Trailbreaker_%28G1%29#Other_attempts why]
 |
 |-
 | Crosscut
@@ -56,12 +56,12 @@
 |-
 | Bluestreak
 | Car 07 Blue/Black-hood Nissan 280ZX
-| TODO
+| TODO / Cybertron Hot Shot re-color Silver
 |
 |-
 | Hoist
 | Car 08 Red/Blue Toyota Hilux Wrecker
-| TFTM Longarm 
+| ROTF Hoist / TFTM Longarm 
 |
 |-
 | Skidz
@@ -86,7 +86,7 @@
 |-
 | Prowl
 | Car 13 Police Nissan 280ZX
-| TODO
+| TODO / CHUG Prowl
 |
 |-
 | Jazz
@@ -111,7 +111,7 @@
 |-
 | Wheeljack
 | Car 18 Lancia Stratos Turbo / Marlboor
-| '''CHUG Wheeljack''' [http://www.cliffbee.com/reviews/genwheeljack.php review] / TF:P Wheeljack
+| '''CHUG Wheeljack''' [http://www.cliffbee.com/reviews/genwheeljack.php review] / '''TF:P Wheeljack'''
 |
 |-
 | Red Alert
@@ -131,7 +131,7 @@
 |-
 | Ultra Magnus
 | Powered Convoy Freightliner FL86 COE Car Carrier
-| TODO
+| TODO / New MP ??
 | 
 |-
 |
@@ -432,7 +432,7 @@
 |-
 | Bumblebee
 | MC-04 MiniCAR Volkswagen Beetle '''Yellow''' / Red / Blue
-| '''CHUG Bumblebee''' [http://www.cliffbee.com/reviews/clbee.php review]
+| '''CHUG Bumblebee''' [http://www.cliffbee.com/reviews/clbee.php review] / TODO / P:RID Hotshot
 | 
 |-
 | Gears
@@ -482,7 +482,7 @@
 |-
 | Soundwave
 | MC-10 Cassette Man
-| TODO / FT-02 Acoustic Wave
+| TODO / FT-02 Acoustic Wave / Music Label Soundwave
 |
 |-
 | N/A
@@ -581,18 +581,28 @@
 | '''CHUG Rodimus + FansProject Protector'''
 | [http://www.cooksux.com/2010/12/25/fp_protector/ review]
 |-
-| Kup
+| Autobot Cars Season 1 & 2
+| Diaclone Cars 
+| See Diaclone Cars above
+| [http://tfwiki.net/wiki/Diaclone#Car_Robots tfwiki]
+|-
+| Hotrod
+| Cybertronian Muscle Car
+| '''CHUG Rodimus'''
 |
-| TODO
+|-
+| Kup
+| Cybertronian Pickup Truck
+| '''CHUG Kup'''
 |
 |-
 | Springer
-|
-| TODO
+| Cybertronian AH-64 Apache
+| '''Energon Bulkhead''' / FP Warbot Defender
 |
 |-
 | Topspin
-|
+| 
 | TODO
 |
 |-

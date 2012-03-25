@@ -196,7 +196,7 @@
 |-
 | Bonecrusher
 | Construction Bulldozer
-| TFC 05
+| '''TFC 05'''
 |
 |-
 | Scavenger
@@ -216,7 +216,7 @@
 |-
 | Mixmaster
 | Construction Mixer
-| TFC 06
+| '''TFC 06'''
 |
 |-
 |

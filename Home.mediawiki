@@ -226,12 +226,12 @@
 |-
 | Starscream
 | Grey F15 Acrobat
-| TODO / MP Grey Starscream
+| TODO / MP 11
 | [http://www.tfu.info/1984/Decepticon/Starscream/starscream.htm tfu]
 |-
 | Thundercracker
 | Blue F15 Hyperspeed fighter
-| TODO / ROTF Leader Starscream
+| '''iGear PP03L''' / ROTF Leader Starscream / 
 | [http://www.tfu.info/1984/Decepticon/Thundercracker/thundercracker.htm tfu]
 |-
 |
@@ -447,7 +447,7 @@
 |-
 | Windcharger
 | MC-04 MiniCAR Pontiac Firebird TransAm Red
-| CHUG Windcharger
+| '''CHUG Windcharger'''
 |
 |-
 | Huffer

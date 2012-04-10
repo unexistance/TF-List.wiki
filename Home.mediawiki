@@ -41,7 +41,7 @@
 |-
 | Ratchet
 | Car 04 Ambulance Nissan Onebox Van
-| TODO / TF:P Voyager Ratchet / PP-05 Medical Specialist / TFA Deluxe Ratchet
+| TODO / TFA Deluxe Ratchet / TF:P Voyager Ratchet / PP-05 Medical Specialist
 |
 |-
 | Trailbreaker

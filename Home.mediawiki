@@ -268,9 +268,11 @@
 |
 |
 |
-|-
+|}
+== Diaclone Jizai Gattai ==
+{|
 | Metroplex
-| Jizai-Gattai Multi-level City / Mobile Battle Station
+| City / Mobile Battle Station
 | TODO
 |
 |-
@@ -280,27 +282,27 @@
 |
 |-
 | Silverbolt
-| White Concorde SST - Jizai-Gattai Aerialbots
+| White Concorde SST - Aerialbots
 | TODO
 |
 |-
 | Air Raid
-| Black F-15C Eagle							- Jizai-Gattai Aerialbots
+| Black F-15C Eagle	- Aerialbots
 | TODO
 |
 |-
 | Fireflight
-| Red F-4B Phantom II						- Jizai-Gattai Aerialbots
+| Red F-4B Phantom II - Aerialbots
 | TODO
 |
 |-
 | Skydive
-| Blue F-16C Fighting Falcon					- Jizai-Gattai Aerialbots
+| Blue F-16C Fighting Falcon - Aerialbots
 | TODO
 |
 |-
 | Slingshot
-| White Sea AV-8B Harrier II VTOL			- Jizai-Gattai Aerialbots
+| White Sea AV-8B Harrier II VTOL - Aerialbots
 | TODO
 |
 |-
@@ -310,27 +312,27 @@
 |
 |-
 | Motormaster
-| Black Kenworth K100 Aerodyne			- Jizai-Gattai Stunticons
+| Black Kenworth K100 Aerodyne			-   Stunticons
 | TODO
 |
 |-
 | Drag Strip
-| Yellow Tyrrell P34 Six-Wheeler				- Jizai-Gattai Stunticons
+| Yellow Tyrrell P34 Six-Wheeler				-   Stunticons
 | '''CHUG Drag Strip'''
 |
 |-
 | Dead End
-| Maroon Porsche 928						- Jizai-Gattai Stunticons
+| Maroon Porsche 928						-   Stunticons
 | TODO
 |
 |-
 | Wildrider
-| Black Ferrari 308 GTB						- Jizai-Gattai Stunticons
+| Black Ferrari 308 GTB						-   Stunticons
 | TODO
 |
 |-
 | Breakdown
-| White Lamborghini Countach				- Jizai-Gattai Stunticons
+| White Lamborghini Countach				-   Stunticons
 | TODO
 |
 |-
@@ -340,27 +342,27 @@
 |
 |-
 | Onslaught
-| Blue Anti Aircraft Truck						- Jizai-Gattai Combaticons
+| Blue Anti Aircraft Truck						-   Combaticons
 | TODO
 |
 |-
 | Brawl
-| Green Leopard 1 Tank						- Jizai-Gattai Combaticons
+| Green Leopard 1 Tank						-   Combaticons
 | '''TFTM Leader Brawl'''
 |
 |-
 | Blast Off
-| Black Space Shuttle						- Jizai-Gattai Combaticons
+| Black Space Shuttle						-   Combaticons
 | TODO
 |
 |-
 | Swindle
-| Tan FMC XR311 Infantry Support			- Jizai-Gattai Combaticons
+| Tan FMC XR311 Infantry Support			-   Combaticons
 | TODO / TFA Swindle
 |
 |-
 | Vortex
-| Black SH-2G Super Seasprite Heli			- Jizai-Gattai Combaticons
+| Black SH-2G Super Seasprite Heli			-   Combaticons
 | TODO
 |
 |-
@@ -370,27 +372,27 @@
 |
 |-
 | Hot Spot
-| Blue Fuso Fire Truck						- Jizai-Gattai Protectobots
+| Blue Fuso Fire Truck						-   Protectobots
 | '''RID Fire Convoy'''
 |
 |-
 | Streetwise
-| Police Nissan 300ZX Turbo				- Jizai-Gattai Protectobots
+| Police Nissan 300ZX Turbo				-   Protectobots
 | TODO
 |
 |-
 | Blades
-| Rescue Bell UH-1V Iroquois				- Jizai-Gattai Protectobots
+| Rescue Bell UH-1V Iroquois				-   Protectobots
 | '''CHUG Blades'''
 | TODO
 |-
 | Groove
-| Police Bike								- Jizai-Gattai Protectobots
+| Police Bike								-   Protectobots
 | TODO
 |
 |-
 | First Aid
-| Ambulance Toyota Town Ace				- Jizai-Gattai Protectobots
+| Ambulance Toyota Town Ace				-   Protectobots
 | TODO
 |
 |-
@@ -569,7 +571,7 @@
 | [http://tfwiki.net/wiki/Sky_Lynx_%28G1%29 tfwiki] [http://www.tfu.info/1986/Autobot/SkyLynx/skylynx.htm tfu]
 |}
 
-= Neo G1 =
+= Neo G1 - Autobots =
 {|
 ! G1 Name
 ! Alternate Mode
@@ -676,6 +678,20 @@
 | TODO
 |
 |-
+|
+|
+| TODO
+|
+|-
+
+= Neo G1 - Decepticons =
+{|
+! G1 Name
+! Alternate Mode
+! Neo G1 Figure
+! Links
+|-
+
 |
 |
 | TODO

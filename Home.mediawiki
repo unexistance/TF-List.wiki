@@ -29,17 +29,17 @@
 | TODO / DOTM Sidearm Sideswipe / CHUG Sunstreaker
 |
 |-
-| Ironhide
+| '''Ironhide'''
 | Car 02 Black Nissan Onebox Van
 | '''DOTM Voyager Ironhide'''
 |
 |-
-| N/A
+| '''N/A'''
 | Car 03 Police Countach
 | '''RID Prowl''' [http://www.cliffbee.com/reviews/machalert.php review]
 |
 |-
-| Ratchet
+| '''Ratchet'''
 | Car 04 Ambulance Nissan Onebox Van
 | '''TFA Deluxe Ratchet''' / iGear PP-05 Medical Specialist
 |
@@ -64,12 +64,12 @@
 | ROTF Hoist / TFTM Longarm 
 |
 |-
-| Skidz
+| '''Skidz'''
 | Car 09 Blue/Black/Red Honda City Turbo
 | '''Energon Towline'''
 |
 |-
-| Inferno
+| '''Inferno'''
 | Car 10 Red Mitsubishi Fuso Firetruck
 | '''CHUG Inferno'''
 | [http://tfwiki.net/wiki/Inferno_%28G1%29 tfwiki]
@@ -79,7 +79,7 @@
 | Cybertron Smokescreen
 |
 |-
-| Hound
+| '''Hound'''
 | Car 12 J59 Jeep
 | '''CHUG Hound'''
 |
@@ -89,37 +89,37 @@
 | TODO / CHUG Prowl
 |
 |-
-| Jazz
+| '''Jazz'''
 | Car 14 Porsche 935 Turbo
 | '''CHUG Jazz'''
 |
 |-
-| Sideswipe
+| '''Sideswipe'''
 | Car 15 Red / Yellow / Black New Countach LP500S
-| ROTF Sideswipe
+| '''ROTF Sideswipe''' mod
 |
 |-
-| Mirage
+| '''Mirage'''
 | Car 16 Blue / Red F1 Ligier JS
 | '''KO Clear Electro Disruptor Mirage'''
 |
 |-
-| Optimus Prime
+| '''Optimus Prime'''
 | Car 17 Battle Convoy Freightliner FL86 COE
 | '''MP-10 Convoy 2.0''' [http://www.bilibala.me/2012/02/13/transformer-masterpiece-mp10-optimus-prime/ review]
 | 
 |-
-| Wheeljack
+| '''Wheeljack'''
 | Car 18 Lancia Stratos Turbo / Marlboor
 | '''CHUG Wheeljack''' [http://www.cliffbee.com/reviews/genwheeljack.php review] / '''TF:P Wheeljack'''
 |
 |-
-| Red Alert
+| '''Red Alert'''
 | Car 19 Police/Fire Countach
-| TODO / Cybertron Red Alert / Cybertron Hot Shot [http://en.wikipedia.org/wiki/Red_Alert_%28Transformers%29#Toys why] mod
+| TODO / Cybertron Red Alert / '''Cybertron Hot Shot''' [http://en.wikipedia.org/wiki/Red_Alert_%28Transformers%29#Toys why] mod
 |
 |-
-| Grapple
+| '''Grapple'''
 | Car 20 Yellow Mitsubishi Fuso Crane
 | '''CHUG Grapple''' [http://www.cliffbee.com/reviews/grappel.php review]
 |
@@ -159,7 +159,7 @@
 |
 |
 |-
-| Grimlock
+| '''Grimlock'''
 | Dino T-Rex
 | '''TFA Voyager Grimlock'''
 |
@@ -189,12 +189,12 @@
 |
 |
 |-
-| Scrapper
+| '''Scrapper'''
 | Construction Shovel-Dozer
 | '''TFC-03'''
 |
 |-
-| Bonecrusher
+| '''Bonecrusher'''
 | Construction Bulldozer
 | '''TFC 05'''
 |
@@ -204,17 +204,17 @@
 | TFC 01
 |
 |-
-| Hook
+| '''Hook'''
 | Construction Truck Crane
 | '''TFC 04'''
 |
 |-
-| Long Haul
+| '''Long Haul'''
 | Construction Dump Truck
 | '''TFC 02'''
 |
 |-
-| Mixmaster
+| '''Mixmaster'''
 | Construction Mixer
 | '''TFC 06'''
 |
@@ -229,7 +229,7 @@
 | TODO / MP 11
 | [http://www.tfu.info/1984/Decepticon/Starscream/starscream.htm tfu]
 |-
-| Thundercracker
+| '''Thundercracker'''
 | F15 Hyperspeed - Blue
 | '''iGear PP03L''' / ROTF Leader Starscream / 
 | [http://www.tfu.info/1984/Decepticon/Thundercracker/thundercracker.htm tfu]
@@ -239,17 +239,17 @@
 |
 |
 |-
-| Shrapnel
+| '''Shrapnel'''
 | Insecter Beetle
 | '''FP CA-03'''
 |
 |-
-| Kickback
+| '''Kickback'''
 | Insecter Grasshopper
 | '''FP CA-05'''
 |
 |-
-| Bombshell
+| '''Bombshell'''
 | Insecter Lamellicorns
 | '''FP CA-04'''
 |
@@ -323,7 +323,7 @@
 | TODO
 |
 |-
-| Drag Strip
+| '''Drag Strip'''
 | Yellow Tyrrell P34 Six-Wheeler				-   Stunticons
 | '''CHUG Drag Strip'''
 |
@@ -353,7 +353,7 @@
 | TODO
 |
 |-
-| Brawl
+| '''Brawl'''
 | Green Leopard 1 Tank						-   Combaticons
 | '''TFTM Leader Brawl'''
 |
@@ -378,7 +378,7 @@
 |
 |
 |-
-| Hot Spot
+| '''Hot Spot'''
 | Blue Fuso Fire Truck						-   Protectobots
 | '''RID Fire Convoy'''
 |
@@ -388,10 +388,10 @@
 | TODO
 |
 |-
-| Blades
+| '''Blades'''
 | Rescue Bell UH-1V Iroquois				-   Protectobots
 | '''CHUG Blades'''
-| TODO
+|
 |-
 | Groove
 | Police Bike								-   Protectobots
@@ -405,7 +405,6 @@
 |-
 
 |}
-
 == MicroMan ==
 {|
 
@@ -419,17 +418,17 @@
 | TODO / PE-01 FR / UN-20 FR
 |
 |-
-| Ravage
+| '''Ravage'''
 | MC-02 Jaguar '''Black''' / Blue
 | '''CHUG Ravage''' [http://www.cliffbee.com/reviews/henkeiravage.php review]
 |
 |-
-| Laserbeak
+| '''Laserbeak'''
 | MC-03 Condor '''Red''' / Black / Blue
 | '''CHUG Blockrock'''
 | [http://tfwiki.net/wiki/Laserbeak_%28G1%29 tfwiki] [http://www.tfu.info/1984/Decepticon/Laserbeak/laserbeak.htm tfu]
 |-
-| Cliffjumper
+| '''Cliffjumper'''
 | MC-04 MiniCAR Porsche 924 Turbo '''Red''' / Blue / Yellow
 | '''TF:P Cliffjumper''' [http://collecting-toys.blogspot.com/2012/02/transformers-prime-first-edition.html review]
 | [http://tfwiki.net/wiki/Cliffjumper_%28G1%29 tfwiki] [http://www.tfu.info/1984/Autobot/Cliffjumper/cliffjumper.htm tfu]
@@ -439,7 +438,7 @@
 | TODO
 |
 |-
-| Bumblebee / N/A / Glyph
+| '''Bumblebee''' / N/A / Glyph
 | MC-04 MiniCAR Volkswagen Beetle '''Yellow''' / Red / Blue
 | '''CHUG Bumblebee''' [http://www.cliffbee.com/reviews/clbee.php review] / TODO / P:RID Hotshot
 | 
@@ -449,12 +448,12 @@
 | TODO
 |
 |-
-| Brawn
+| '''Brawn'''
 | MC-04 MiniCAR Land Rover Defender
 | '''ROTF Brawn''' [http://www.cliffbee.com/reviews/rotfbrawn.php review]
 |
 |-
-| Windcharger / Tailgate
+| '''Windcharger''' / Tailgate
 | MC-04 MiniCAR Pontiac Firebird TransAm Red / White
 | '''CHUG Windcharger'''
 |
@@ -464,7 +463,7 @@
 | Cybertron Armorhide
 |
 |-
-| Reflector
+| '''Reflector'''
 | MC-05 MICROX
 | '''PE-11 Scouting Force X'''
 |
@@ -474,7 +473,7 @@
 | TODO / Real Gear Meantime
 |
 |-
-| Browning
+| '''Browning'''
 | MC-07 Gun M1910 Gold / Black
 | '''Legend Megatron'''
 |
@@ -499,12 +498,12 @@
 | TODO
 |
 |-
-| Megatron
+| '''Megatron'''
 | MC-12 Gun Walther P-38
 | '''TFA Leader Megatron''' [http://www.cliffbee.com/reviews/animleadermegatron.php review] / TODO
 |
 |-
-| Perceptor
+| '''Perceptor'''
 | MC-20 Black Microscope
 | '''CHUG Perceptor''' [http://www.cliffbee.com/reviews/genperceptor.php review]
 |
@@ -523,12 +522,12 @@
 | Yamato 1/60 Macross VF-1S Hikaru Ichijo
 | 
 |-
-| Roadbuster
+| '''Roadbuster'''
 | Dorvack Mugen Caliber
 | '''TFA Roadbuster Ultra Magnus'''
 |
 |-
-| Whirl
+| '''Whirl'''
 | Dorvack Ovelon Gazzette
 | '''DotM HA Whirl'''
 |
@@ -561,7 +560,7 @@
 ! Neo Pre-TF
 ! Links
 |-
-| Shockwave
+| '''Shockwave'''
 | ToyCo Astro Magnum
 | '''Energon Shockblast''' / KM-03 Cyclops
 | [http://tfwiki.net/wiki/Shockwave_%28G1%29 tfwiki] [http://www.tfu.info/1985/Decepticon/Shockwave/shockwave.htm tfu] 
@@ -595,7 +594,7 @@
 | See Diaclone Car 17 Battle Convoy above
 | 
 |-
-| Rodimus Prime
+| '''Rodimus Prime'''
 | Citroen CX Penthouse
 | '''CHUG Rodimus + FansProject Protector'''
 | [http://www.cooksux.com/2010/12/25/fp_protector/ review]
@@ -605,17 +604,17 @@
 | See Diaclone Cars above
 | [http://tfwiki.net/wiki/Diaclone#Car_Robots tfwiki]
 |-
-| Hotrod - S01
+| '''Hotrod''' - S01
 | Cybertronian Muscle Car
 | '''CHUG Rodimus'''
 |
 |-
-| Kup - S01
+| '''Kup - S01'''
 | Cybertronian Pickup Truck
 | '''CHUG Kup'''
 |
 |-
-| Blurr - S01
+| '''Blurr - S01'''
 | Cybertronian Hovercar
 | '''CHUG Blurr''' / Energon Blurr
 |
@@ -635,7 +634,7 @@
 | TODO / CHUG Cosmos
 |
 |-
-| Powerglide - Mini-Vehicle S02
+| '''Powerglide''' - Mini-Vehicle S02
 | A-10 Thunderbolt II
 | '''DOTM Powerglide'''
 |
@@ -645,14 +644,14 @@
 | TODO / iGear Spray
 |
 |-
-| Warpath - Mini-Vehicle S02
+| '''Warpath''' - Mini-Vehicle S02
 | M551 Sheridan Tank
 | '''CHUG Legend Warpath'''
 |
 |-
-| Wheelie - Mini-Vehicles S03
+| '''Wheelie''' - Mini-Vehicles S03
 | Cybertronian Car
-| '''CHUG Wheelie'''
+| '''CHUG Legend Wheelie'''
 |
 |-
 | Dinobots
@@ -690,7 +689,7 @@
 | TODO
 |
 |-
-| Chromia - Fembot
+| '''Chromia''' - Fembot
 | Cybertronian Van Blue
 | '''PRID Cyberverse Arcee'''
 |
@@ -705,7 +704,7 @@
 | TODO
 |
 |-
-| Arcee - Fembot
+| '''Arcee''' - Fembot
 | Cybertronian Car Pink
 | '''TFA Arcee'''
 |
@@ -755,7 +754,7 @@
 | See Takatoku Ovelon Gazette above
 |
 |-
-| Leadfoot - Wreckers
+| '''Leadfoot''' - Wreckers
 | F1 Racer
 | '''PCC Leadfoot'''
 |
@@ -770,7 +769,7 @@
 | See Diaclone Attack / Baku-Ten above
 |
 |-
-| Springer - Triple-Changer
+| '''Springer''' - Triple-Changer
 | Cybertronian AH-64 Apache / Armored Car
 | '''Energon Bulkhead''' / FP Warbot Defender
 |
@@ -795,10 +794,11 @@
 | TODO
 |
 |-
-|}
 
+|}
 = Neo G1 - Decepticons =
 {|
+
 ! G1 Name
 ! Alternate Mode
 ! Neo G1 Figure
@@ -810,7 +810,7 @@
 | See MicroMan MC-12 above
 |
 |-
-| Galvatron - Leader
+| '''Galvatron''' - Leader
 | Laser Cannon / Cybertronian Handgun
 | '''Energon Galvatron''' [http://www.cliffbee.com/reviews/engalvatron.php review]
 | [http://tfwiki.net/wiki/Galvatron_%28G1%29 tfwiki] [http://www.tfu.info/1986/Decepticon/Galvatron/galvatron.htm tfu]
@@ -825,7 +825,7 @@
 | TODO
 |
 |-
-| Battle Black Convoy - Tanker Truck
+| '''Battle Black Convoy''' - Tanker Truck
 | Western Star Truck
 | '''RiD Nemesis Prime'''
 |
@@ -935,7 +935,7 @@
 | TODO
 |
 |-
-| Astrotrain - Triple-Changers
+| '''Astrotrain''' - Triple-Changers
 | Space Shuttle / JNR D62 Steam Locomotive
 | '''Armada Jetfire''' [http://tfwiki.net/wiki/Astrotrain_%28Cybertron%29#Toys why]
 |

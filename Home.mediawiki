@@ -268,9 +268,16 @@
 |
 |
 |
+
 |}
 == Diaclone Jizai Gattai ==
 {|
+
+! G1 Name
+! Pre-TF Name
+! Neo Pre-TF
+! Links
+|-
 | Metroplex
 | City / Mobile Battle Station
 | TODO

@@ -225,12 +225,12 @@
 |
 |-
 | Starscream
-| Grey F15 Acrobat
+| F-15 Acrobat - Grey
 | TODO / MP 11
 | [http://www.tfu.info/1984/Decepticon/Starscream/starscream.htm tfu]
 |-
 | Thundercracker
-| Blue F15 Hyperspeed fighter
+| F15 Hyperspeed - Blue
 | '''iGear PP03L''' / ROTF Leader Starscream / 
 | [http://www.tfu.info/1984/Decepticon/Thundercracker/thundercracker.htm tfu]
 |-
@@ -432,13 +432,13 @@
 | TODO
 |
 |-
-| Bumblebee
+| Bumblebee / N/A / Glyph
 | MC-04 MiniCAR Volkswagen Beetle '''Yellow''' / Red / Blue
 | '''CHUG Bumblebee''' [http://www.cliffbee.com/reviews/clbee.php review] / TODO / P:RID Hotshot
 | 
 |-
-| Gears
-| MC-04 MiniCAR 4WD Off-road Blue
+| Gears / Swerve
+| MC-04 MiniCAR 4WD Off-road Blue / Red
 | TODO
 |
 |-
@@ -447,8 +447,8 @@
 | '''ROTF Brawn''' [http://www.cliffbee.com/reviews/rotfbrawn.php review]
 |
 |-
-| Windcharger
-| MC-04 MiniCAR Pontiac Firebird TransAm Red
+| Windcharger / Tailgate
+| MC-04 MiniCAR Pontiac Firebird TransAm Red / White
 | '''CHUG Windcharger'''
 |
 |-
@@ -547,7 +547,6 @@
 |
 
 |}
-
 == Misc ==
 {|
 ! G1 Name
@@ -569,14 +568,25 @@
 | Toybox unknown
 |  TODO
 | [http://tfwiki.net/wiki/Sky_Lynx_%28G1%29 tfwiki] [http://www.tfu.info/1986/Autobot/SkyLynx/skylynx.htm tfu]
-|}
 
+|}
 = Neo G1 - Autobots =
 {|
+
 ! G1 Name
 ! Alternate Mode
 ! Neo G1 Figure
 ! Links
+|-
+| Prima - Primes
+| N/A
+| TFTM Protoform Optimus Prime
+| 
+|-
+| Optimus Prime
+| Diaclone Car 17 Battle Convoy
+| See Diaclone Car 17 Battle Convoy above
+| 
 |-
 | Rodimus Prime
 | Citroen CX Penthouse
@@ -588,39 +598,189 @@
 | See Diaclone Cars above
 | [http://tfwiki.net/wiki/Diaclone#Car_Robots tfwiki]
 |-
-| Hotrod
+| Hotrod - S01
 | Cybertronian Muscle Car
 | '''CHUG Rodimus'''
 |
 |-
-| Kup
+| Kup - S01
 | Cybertronian Pickup Truck
 | '''CHUG Kup'''
 |
 |-
-| Springer
-| Cybertronian AH-64 Apache
+| Blurr - S01
+| Cybertronian Hovercar
+| '''CHUG Blurr''' / Energon Blurr
+|
+|-
+| Autobot Mini-Vehicles Season 1
+| MicroMan MiniCAR
+| See MicroMan MiniCAR above
+| [http://tfwiki.net/wiki/Micro_Change#1983 tfwiki]
+|-
+| Beachcomber - Mini-Vehicle S02
+| Dune Buggy
+| TODO
+|
+|-
+| Cosmos - Mini-Vehicle S02
+| UFO
+| TODO / CHUG Cosmos
+|
+|-
+| Powerglide - Mini-Vehicle S02
+| A-10 Thunderbolt II
+| '''DOTM Powerglide'''
+|
+|-
+| Seaspray - Mini-Vehicle S02
+| Hovercraft
+| TODO / iGear Spray
+|
+|-
+| Warpath - Mini-Vehicle S02
+| M551 Sheridan Tank
+| '''CHUG Legend Warpath'''
+|
+|-
+| Wheelie - Mini-Vehicles S03
+| Cybertronian Car
+| '''CHUG Wheelie'''
+|
+|-
+| Dinobots
+| Diaclone Dino
+| See Diaclone Dino above
+|
+|-
+| Jetfire - Air Guardian
+| Takatoku Super Valkyrie VF-1S
+| Macross VF-1J Hikaru [http://www.ebay.com.my/sch/?_nkw=vf+1j+60 ebay/my]
+|
+|-
+| Blaster - Communications
+| Radio
+| Device Label Blaster
+|
+|-
+| Perceptor - Scientist
+| MicroMan MC-20 Microscope
+| See MicroMan MC-20 above
+|
+|-
+| Sky Lynx - Lieutenant Commander
+| ToyBox
+| See ToyBox above
+|
+|-
+| The Last Autobot
+| Space Cruiser
+| CHUG Vector Prime
+|
+|-
+| Elita-One - Fembot Commander
+| Cybertronian Car Pink
+| TODO
+|
+|-
+| Chromia - Fembot
+| Cybertronian Van Blue
+| '''PRID Cyberverse Arcee'''
+|
+|-
+| Firestar - Fembot
+| Cybertronian Pickup Red
+| TODO
+|
+|-
+| Moonracer - Fembot
+| Cybertronian Car Green
+| TODO
+|
+|-
+| Arcee - Fembot
+| Cybertronian Car Pink
+| '''TFA Arcee'''
+|
+|-
+| Glyph - Fembot
+| MicroMan MC-04 Volkwagon Blue
+| See MicroMan MC-04 Volkwagon Blue
+|
+|-
+| Superion - Aerialbots Combiner
+| Diaclone Jizai Gattai
+| See Diaclone Jizai Gattai
+|
+|-
+| Defensor - Protectobots Combiner
+| Diaclone Jizai Gattai
+| See Diaclone Jizai Gattai
+|
+|-
+| Computron - Technobots Combiner
+| Diaclone Jizai Gattai
+| See Diaclone Jizai Gattai
+|
+|-
+| Ultra Magnus - Wreckers Leader
+| Diaclone Powered Convoy
+| See Diaclone Powered Convoy above
+|
+|-
+| Impactor - Wreckers
+| Cybertronian Tank w/ Drill
+| TODO
+|
+|-
+| Inferno - Wreckers
+| Diaclone Car 10
+| See Diaclone Car 10 above
+|
+|-
+| Roadbuster - Wreckers
+| Takatoku Dorvack Mugen Calibur
+| See Takatoku Dorvack Mugen Calibur above
+|
+|-
+| Whirl - Wreckers
+| Takatoku Ovelon Gazette
+| See Takatoku Ovelon Gazette above
+|
+|-
+| Leadfoot - Wreckers
+| F1 Racer
+| '''PCC Leadfoot'''
+|
+|-
+| Topspin - Wreckers
+| Diaclone Attack / Baku-Ten
+| See Diaclone Attack / Baku-Ten above
+|
+|-
+| Twin Twist - Wreckers
+| Diaclone Attack / Baku-Ten
+| See Diaclone Attack / Baku-Ten above
+|
+|-
+| Springer - Triple-Changer
+| Cybertronian AH-64 Apache / Armored Car
 | '''Energon Bulkhead''' / FP Warbot Defender
 |
 |-
-| Topspin
-| 
+| Broadside - Triple-Changer
+| F18 Hornet / Nimitz Aircraft Carrier
 | TODO
 |
 |-
-| Roadbuster
-|
+| Sandstorm - Triple-Changer
+| Dune Buggy / Sikorsky S-61
 | TODO
 |
 |-
-|
-|
-| TODO
-|
-|-
-|
-|
-| TODO
+| Fortress Maximus - Headmasters
+| City-Fortess / Battle Station
+| RID Brave Max
 |
 |-
 |
@@ -628,61 +788,7 @@
 | TODO
 |
 |-
-|
-|
-| TODO
-|
-|-
-|
-|
-| TODO
-|
-|-
-|
-|
-| TODO
-|
-|-
-|
-|
-| TODO
-|
-|-
-|
-|
-| TODO
-|
-|-
-|
-|
-| TODO
-|
-|-
-|
-|
-| TODO
-|
-|-
-|
-|
-| TODO
-|
-|-
-|
-|
-| TODO
-|
-|-
-|
-|
-| TODO
-|
-|-
-|
-|
-| TODO
-|
-|-
+|}
 
 = Neo G1 - Decepticons =
 {|
@@ -692,68 +798,168 @@
 ! Links
 |-
 
+| Megatron - Leader
+| MicroMan MC-12
+| See MicroMan MC-12 above
 |
+|-
+| Galvatron - Leader
+| Laser Cannon / Cybertronian Handgun
+| '''Energon Galvatron''' [http://www.cliffbee.com/reviews/engalvatron.php review]
+| [http://tfwiki.net/wiki/Galvatron_%28G1%29 tfwiki] [http://www.tfu.info/1986/Decepticon/Galvatron/galvatron.htm tfu]
+|-
+| Shockwave - Military Ops Commander
+| ToyCo Astro Magnum
+| See ToyCo Astro Magnum above
 |
+|-
+| Lord Straxus - Polyhex Governor
+| Mobile Cannon
 | TODO
 |
 |-
+| Battle Black Convoy - Tanker Truck
+| Western Star Truck
+| '''RiD Nemesis Prime'''
 |
+|-
+| Starscream - Air Commander - Seekers S01
+| Diaclone F-15 Jet Grey
+| See Diaclone F-15 Jet Acrobat above
 |
+|-
+| Thundercracker - Seekers S01
+| Diaclone F-15 Jet Blue
+| See Diaclone F-15 Jet Blue above
+|
+|-
+| Skywarp - Seekers S01
+| F-15 Eagle Black
+| TODO / MPM Starscream re-paint
+|
+|-
+| Sunstorm - Seekers S01
+| F-15 Eagle Yellow
 | TODO
 |
 |-
-|
-|
+| Acid Storm - Seekers S01
+| F-15 Eagle Dark Green
 | TODO
 |
 |-
+| Thrust - Seekers S02
+| Modified F-15 VTOL Red w/ Silver Wings [http://www.tf-1.com/articles/eurous/earlyjets/ejmystery1a.jpg pic]
+| TODO / iGear Coneheads
 |
+|-
+| Dirge - Seekers S02
+| Modified F-15 Dark Blue w/ Gold Wings [http://www.tf-1.com/articles/eurous/earlyjets/ejmystery2a.jpg pic]
+| TODO / iGear Coneheads
 |
+|-
+| Ramjet - Seekers S02
+| Modified F-15 Grey w/ Maroon Wings [http://www.tf-1.com/articles/eurous/earlyjets/ejmystery3a.jpg pic]
+| TODO / iGear Coneheads
+|
+|-
+| Cyclonus - Jets S03
+| Cybertronian Fighter Jets
+| TODO / BM Ultra Jetstorm
+| 
+|-
+| Scourge - Jets S03
+| Cybertronian Flying Hovercraft
+| TODO
+| 
+|-
+| Soundwave - Communications
+| MicroMan MC-10
+| See MicroMan MC-10 above
+|
+|-
+| Reflector - Reconnaisance
+| MicroMan MC-05
+| See MicroMan MC-05 above
+|
+|-
+| Nightbird - Ninja Drone
+| Human-built Ninja-bot
 | TODO
 |
 |-
+| Trypticon
+| Batle-City / T-Rex
+| TODO / G1 Trypticon / Build
 |
+|-
+| Shrapnel - Electronic Warfare
+| Diaclone Insecter
+| See Diaclone Insecter above
 |
+|-
+| Kickback - Espionage
+| Diaclone Insecter
+| See Diaclone Insecter above
+|
+|-
+| Bombshell - Psychological Warfare
+| Diaclone Insecter
+| See Diaclone Insecter above
+|
+|-
+| Devastator - Constructicons Combiner
+| Diaclone Jizai Gattai
+| See Diaclone Jizai Gattai above
+|
+|-
+| Menasor - Stucticons Combiner
+| Diaclone Jizai Gattai
+| See Diaclone Jizai Gattai above
+|
+|-
+| Bruticus - Combaticons Combiner
+| Diaclone Jizai Gattai
+| See Diaclone Jizai Gattai above
+|
+|-
+| Blitzwing - Triple-Changers
+| MiG-25 Jet / Type-74 Battle Tank
 | TODO
 |
 |-
+| Astrotrain - Triple-Changers
+| Space Shuttle / JNR D62 Steam Locomotive
+| '''Armada Jetfire''' [http://tfwiki.net/wiki/Astrotrain_%28Cybertron%29#Toys why]
 |
-|
+|-
+| Octane - Triple-Changers
+| Tank Truck / KC-135 Stratotanker
 | TODO
 |
 |-
+| Sixshot - Six-Changer
+| Jet / Armored Car / Ramming tank / Wolf / Laser Pistol
+| TODO / G1 Sixshot / MMC Hexatron
 |
-|
+|-
+| Blitzwing - Triple-Changers
+| MiG-25 Jet / Type-74 Battle Tank
 | TODO
 |
 |-
-|
-|
+| Runamuck - Battlerchargers
+| Pontiac Trans-Am White
 | TODO
 |
 |-
-|
-|
-| TODO
-|
-|-
-|
-|
-| TODO
+| Runabout - Battlerchargers
+| Lotus Esprit Black
+| TODO / PRID Vehicon
 |
 |-
-|
-|
-| TODO
-|
-|-
-|
-|
-| TODO
-|
-|-
-|
-|
+| 
+| 
 | TODO
 |
 |-

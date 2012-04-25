@@ -736,7 +736,7 @@
 |-
 | Impactor - Wreckers
 | Cybertronian Tank w/ Drill
-| TODO
+| CHUG Countdown
 |
 |-
 | Inferno - Wreckers
@@ -963,6 +963,11 @@
 | Runabout - Battlerchargers
 | Lotus Esprit Black
 | TODO / PRID Vehicon
+|
+|-
+| Scorponok - Headmasters
+| Scorpion / City
+| TODO / Dark Scorponok
 |
 |-
 | 

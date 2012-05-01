@@ -75,7 +75,7 @@
 | [http://tfwiki.net/wiki/Inferno_%28G1%29 tfwiki]
 |-
 | Smokescreen
-| Car 11 Rally Nissan 280ZX
+| Car 11 [http://www.tf-1.com/articles/pretf/smokesample/smokedia2.jpg Rally] Nissan 280ZX Turbo
 | Cybertron Smokescreen
 |
 |-
@@ -90,7 +90,7 @@
 |
 |-
 | '''Jazz'''
-| Car 14 Porsche 935 Turbo
+| Car 14 [http://www.tf-1.com/articles/pretf/joustrapor_template.html Porsche] 935 Turbo
 | '''CHUG Jazz'''
 |
 |-
@@ -125,14 +125,14 @@
 |
 |-
 | Road Rage
-| Car 21 [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall16.jpg Red] / Blue / [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] Corvette Stingray
-| CHUG Tracks / TODO / [http://tfsource.com/blog/wp-content/uploads/2012/04/xforeign6.jpg TODO]
+| Car 21 [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall16.jpg Red] / [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] Corvette Stingray
+| CHUG Tracks
 |
 |-
 | Ultra Magnus
-| Powered Convoy Freightliner FL86 COE Car Carrier
+| [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg Powered] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg Convoy] Freightliner FL86 COE Car Carrier
 | TODO / New MP ??
-| [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg PIC] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg PIC]
+| 
 |-
 |
 |
@@ -150,7 +150,7 @@
 | [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm tfu]
 |-
 | Downshift
-| White Doublechanger Toyota Celica Supra
+| White Doublechanger Toyota Celica XX(Supra)
 | TODO
 | [http://www.tfu.info/1985/Autobot/Downshift/downshift.htm tfu]
 |-
@@ -260,12 +260,12 @@
 |
 |-
 | Overcharge
-| [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin036.jpg Triplechanger] White MiG-25 / Green Mitsubishi Type 74 tank
+| [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin036.jpg Triplechanger] Jet-Type White MiG-25 / Green Mitsubishi Type 74 tank
 | TODO
 |
 |-
 | N/A
-| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother12.jpg Triplechanger] Heli Type
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother12.jpg Triplechanger] Heli-Type
 |
 |
 

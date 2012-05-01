@@ -25,7 +25,7 @@
 |
 |-
 | Sunstreaker
-| Car 01 Red Countach LP500S
+| Car 01 [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg Red] Countach LP500S
 | TODO / DOTM Sidearm Sideswipe / CHUG Sunstreaker
 |
 |-
@@ -35,7 +35,7 @@
 |
 |-
 | '''N/A'''
-| Car 03 Police Countach
+| Car 03 [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia19.jpg Police] Countach
 | '''RID Prowl''' [http://www.cliffbee.com/reviews/machalert.php review]
 |
 |-
@@ -45,32 +45,32 @@
 |
 |-
 | Trailbreaker
-| Car 05 Black/Blue/Yellow Toyota Hilux 4WD
+| Car 05 [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg Black] / [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg Blue] / [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia24.jpg Yellow] Toyota Hilux 4WD
 | TODO / Cybertron Overhaul [http://tfwiki.net/wiki/Trailbreaker_%28G1%29#Other_attempts why] | TFA Ratchet modded
 |
 |-
 | Crosscut
-| Car 06 Silver/Red Honda City R
-| TODO
-|
+| Car 06 [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin020.jpg Red] / [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin020.jpg Silver] Honda City R
+| TODO / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia45.jpg TODO]
+| [http://tfsource.com/blog/diaclone-car-robots-part-2/ README]
 |-
 | Bluestreak
-| Car 07 Blue/Black-hood Nissan 280ZX
+| Car 07 [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia18.jpg Blue] / [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg Silver] Nissan 280ZX
 | TODO / Cybertron Hot Shot re-color Silver
 |
 |-
 | Hoist
-| Car 08 Red/Blue Toyota Hilux Wrecker
+| Car 08 [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg Red] / [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg Blue] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign5.jpg Green] Toyota Hilux Wrecker
 | ROTF Hoist / TFTM Longarm 
 |
 |-
 | '''Skidz'''
-| Car 09 Blue/Black/Red Honda City Turbo
-| '''Energon Towline'''
-|
+| Car 09 Black / Red / Blue Honda City Turbo
+| [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg TODO ]/ TODO / '''Energon Towline'''
+| [http://tfsource.com/blog/diaclone-car-robots-part-2/ README]
 |-
 | '''Inferno'''
-| Car 10 Red Mitsubishi Fuso Firetruck
+| Car 10 [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish27.jpg Red] Mitsubishi Fuso Firetruck
 | '''CHUG Inferno'''
 | [http://tfwiki.net/wiki/Inferno_%28G1%29 tfwiki]
 |-
@@ -80,12 +80,12 @@
 |
 |-
 | '''Hound'''
-| Car 12 J59 Jeep
+| Car 12 J59 [http://tfsource.com/blog/wp-content/uploads/2012/01/xforeign25.jpg Jeep]
 | '''CHUG Hound'''
 |
 |-
 | Prowl
-| Car 13 Police Nissan 280ZX
+| Car 13 [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia40.jpg Police] Nissan 280ZX
 | TODO / CHUG Prowl
 |
 |-
@@ -95,59 +95,59 @@
 |
 |-
 | '''Sideswipe'''
-| Car 15 Red / Yellow / Black New Countach LP500S
+| Car 15 Red / [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin026.jpg Yellow] / [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg Black] New Countach LP500S
 | '''ROTF Sideswipe''' mod
 |
 |-
 | '''Mirage'''
-| Car 16 Blue / Red F1 Ligier JS
+| Car 16 [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish19.jpg Blue] / [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg Red] F1 Ligier JS
 | '''KO Clear Electro Disruptor Mirage'''
 |
 |-
 | '''Optimus Prime'''
-| Car 17 Battle Convoy Freightliner FL86 COE
+| Car [http://tfsource.com/blog/wp-content/uploads/2011/11/xdia53.jpg 17] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign23.jpg Battle] Convoy Freightliner FL86 COE
 | '''MP-10 Convoy 2.0''' [http://www.bilibala.me/2012/02/13/transformer-masterpiece-mp10-optimus-prime/ review]
 | 
 |-
 | '''Wheeljack'''
-| Car 18 Lancia Stratos Turbo / Marlboor
+| Car 18 Lancia Stratos Turbo / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboor]
 | '''CHUG Wheeljack''' [http://www.cliffbee.com/reviews/genwheeljack.php review] / '''TF:P Wheeljack'''
 |
 |-
 | '''Red Alert'''
-| Car 19 Police/Fire Countach
+| Car 19 [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin015.jpg Police] / Fire Countach
 | TODO / Cybertron Red Alert / '''Cybertron Hot Shot''' [http://en.wikipedia.org/wiki/Red_Alert_%28Transformers%29#Toys why] mod
 |
 |-
 | '''Grapple'''
-| Car 20 Yellow Mitsubishi Fuso Crane
+| Car 20 [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish15.jpg Yellow] Mitsubishi Fuso Crane
 | '''CHUG Grapple''' [http://www.cliffbee.com/reviews/grappel.php review]
 |
 |-
 | Road Rage
-| Car 21 Red/Blue Corvette Stingray
-| CHUG Tracks
+| Car 21 [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall16.jpg Red] / Blue / [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] Corvette Stingray
+| CHUG Tracks / TODO / [http://tfsource.com/blog/wp-content/uploads/2012/04/xforeign6.jpg TODO]
 |
 |-
 | Ultra Magnus
 | Powered Convoy Freightliner FL86 COE Car Carrier
 | TODO / New MP ??
-| 
+| [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg PIC] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg PIC]
 |-
 |
 |
 |
 |
-|-
-| Overdrive
-| Red Doublechanger Ferrari BB Diablo
-| TODO
-| [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm tfu]
 |-
 | Camshaft
-| Grey Doublechanger Mazda Savanna RX7
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother15.jpg Grey] Doublechanger Mazda Savanna RX-7
 | TODO
 | [http://www.tfu.info/1985/Autobot/Camshaft/camshaft.htm tfu]
+|-
+| Overdrive
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother24.jpg Red] Doublechanger Ferrari BB Diablo
+| TODO
+| [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm tfu]
 |-
 | Downshift
 | White Doublechanger Toyota Celica Supra
@@ -175,12 +175,12 @@
 |
 |-
 | Snarl
-| Dino Stegosaurus
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother7.jpg Dino] Stegosaurus
 | TODO
 |
 |-
 | Swoop
-| Dino Pteranodon
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother6.jpg Dino] Pteranodon
 | TODO
 |
 |-
@@ -190,7 +190,7 @@
 |
 |-
 | '''Scrapper'''
-| Construction Shovel-Dozer
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg Construction] Shovel-Dozer
 | '''TFC-03'''
 |
 |-
@@ -225,12 +225,12 @@
 |
 |-
 | Starscream
-| F-15 Acrobat - Grey
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign9.jpg F-15] Acrobat - Grey
 | TODO / MP 11
 | [http://www.tfu.info/1984/Decepticon/Starscream/starscream.htm tfu]
 |-
 | '''Thundercracker'''
-| F15 Hyperspeed - Blue
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother9.jpg F-15] Hyperspeed - Blue
 | '''iGear PP03L''' / ROTF Leader Starscream / 
 | [http://www.tfu.info/1984/Decepticon/Thundercracker/thundercracker.htm tfu]
 |-
@@ -240,17 +240,17 @@
 |
 |-
 | '''Shrapnel'''
-| Insecter Beetle
+| Insecter [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin037.jpg Beetle]
 | '''FP CA-03'''
 |
 |-
 | '''Kickback'''
-| Insecter Grasshopper
+| Insecter [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin037.jpg Grasshopper]
 | '''FP CA-05'''
 |
 |-
 | '''Bombshell'''
-| Insecter Lamellicorns
+| Insecter [http://tfsource.com/blog/wp-content/uploads/2011/10/xother19.jpg Lamellicorns]
 | '''FP CA-04'''
 |
 |-
@@ -260,12 +260,12 @@
 |
 |-
 | Overcharge
-| Triplechanger White MiG-25 / Green Mitsubishi Type 74 tank
+| [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin036.jpg Triplechanger] White MiG-25 / Green Mitsubishi Type 74 tank
 | TODO
 |
 |-
-|
-|
+| N/A
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother12.jpg Triplechanger] Heli Type
 |
 |
 
@@ -434,12 +434,12 @@
 | [http://tfwiki.net/wiki/Cliffjumper_%28G1%29 tfwiki] [http://www.tfu.info/1984/Autobot/Cliffjumper/cliffjumper.htm tfu]
 |-
 | Bumper
-| MC-04 MiniCAR Familia 1500 XG Yellow / Red / Blue
+| MC-04 MiniCAR Familia 1500 XG Yellow / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg Red] / Blue
 | TODO
 |
 |-
 | '''Bumblebee''' / N/A / Glyph
-| MC-04 MiniCAR Volkswagen Beetle '''Yellow''' / Red / Blue
+| MC-04 MiniCAR Volkswagen Beetle '''Yellow''' / Red / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg Blue]
 | '''CHUG Bumblebee''' [http://www.cliffbee.com/reviews/clbee.php review] / TODO / P:RID Hotshot
 | 
 |-
@@ -464,7 +464,7 @@
 |
 |-
 | '''Reflector'''
-| MC-05 MICROX
+| [http://tfsource.com/blog/wp-content/uploads/2011/12/xPaperwork7.jpg MC-05] MICROX
 | '''PE-11 Scouting Force X'''
 |
 |-
@@ -474,7 +474,7 @@
 |
 |-
 | '''Browning'''
-| MC-07 Gun M1910 Gold / Black
+| MC-07 Gold / [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun05.jpg Black] Gun M1910 
 | '''Legend Megatron'''
 |
 |-
@@ -494,17 +494,17 @@
 |
 |-
 | N/A
-| MC-11 Gun S&W 44Magnum
+| [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun08.jpg MC-11] Gun S&W 44Magnum
 | TODO
 |
 |-
 | '''Megatron'''
-| MC-12 Gun Walther P-38
+| [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun11.jpg MC-12] Gun Walther P-38 / [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 U.N.C.L.E
 | '''TFA Leader Megatron''' [http://www.cliffbee.com/reviews/animleadermegatron.php review] / TODO
 |
 |-
 | '''Perceptor'''
-| MC-20 Black Microscope
+| MC-20 [http://tfsource.com/blog/wp-content/uploads/2012/01/xGiGMC3.jpg Black] Microscope
 | '''CHUG Perceptor''' [http://www.cliffbee.com/reviews/genperceptor.php review]
 |
 

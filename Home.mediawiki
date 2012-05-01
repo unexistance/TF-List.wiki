@@ -189,33 +189,33 @@
 |
 |
 |-
-| '''Scrapper'''
-| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg Construction] Shovel-Dozer
-| '''TFC-03'''
-|
-|-
 | '''Bonecrusher'''
-| Construction Bulldozer
+| Orange Construction Bulldozer
 | '''TFC 05'''
 |
 |-
 | Scavenger
-| Construction Power-Shovel
+| Orange Construction Power-Shovel
 | TFC 01
 |
 |-
+| '''Scrapper'''
+| Orange [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg Construction] Shovel-Dozer
+| '''TFC-03'''
+|
+|-
 | '''Hook'''
-| Construction Truck Crane
+| Red / Blue Construction Truck Crane
 | '''TFC 04'''
 |
 |-
 | '''Long Haul'''
-| Construction Dump Truck
+| Red Construction Dump Truck
 | '''TFC 02'''
 |
 |-
 | '''Mixmaster'''
-| Construction Mixer
+| Red / Blue Construction Mixer
 | '''TFC 06'''
 |
 |-

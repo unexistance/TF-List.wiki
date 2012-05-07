@@ -55,7 +55,7 @@
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README]
 |-
 | Bluestreak
-| Car 07 [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia18.jpg Blue] / [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg Silver] Nissan 280ZX
+| Car [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA001 07] [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia18.jpg Blue] / [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg Silver] Nissan 280ZX
 | TODO / Cybertron Hot Shot re-color Silver
 |
 |-
@@ -65,7 +65,7 @@
 |
 |-
 | '''Skidz'''
-| Car 09 Black / Red / '''Blue''' Honda City Turbo
+| Car 09 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 Black] / Red / '''Blue''' Honda City Turbo
 | [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg TODO ]/ TODO / '''Energon Towline'''
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README]
 |-
@@ -110,7 +110,7 @@
 | 
 |-
 | '''Wheeljack'''
-| Car 18 Lancia Stratos Turbo / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboor]
+| Car 18 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA023 Lancia] Stratos Turbo / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboor]
 | '''CHUG Wheeljack''' [http://www.cliffbee.com/reviews/genwheeljack.php review] / '''TF:P Wheeljack'''
 |
 |-
@@ -160,12 +160,12 @@
 |
 |-
 | '''Grimlock'''
-| Dino T-Rex
+| Dinosaur Robo [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA012b T-Rex]
 | '''TFA Voyager Grimlock'''
 |
 |-
 | Slag
-| Dino Triceratops
+| Dinosaur Robo [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA013a Triceratops]
 | TODO
 |
 |-
@@ -195,12 +195,12 @@
 |
 |-
 | Scavenger
-| Orange Construction Power-Shovel
+| Orange Construction [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA032 Power-Shovel]
 | TFC 01
 |
 |-
 | '''Scrapper'''
-| Orange [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg Construction] Shovel-Dozer
+| Orange [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg Construction] [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA005a Tractor-Shovel]
 | '''TFC-03'''
 |
 |-

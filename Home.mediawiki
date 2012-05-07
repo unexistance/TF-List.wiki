@@ -509,7 +509,7 @@
 |
 
 |}
-== Takatoku ==
+== [http://toyboxdx.com/datafiles/data/takatoku2/catalogs.php Takatoku] ==
 {|
 
 ! G1 Name
@@ -523,32 +523,32 @@
 | 
 |-
 | '''Roadbuster'''
-| Dorvack Mugen Calibur VV-54 AR
+| [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] Mugen Calibur [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155calibur.jpg VV-54] AR
 | '''TFA Roadbuster Ultra Magnus'''
 |
 |-
 | '''Whirl'''
-| Dorvack Ovelon Gazzette VH-64 MR
+| [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] Ovelon Gazzette [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155gazette.jpg VH-64] MR
 | '''DotM HA Whirl'''
 |
 |-
 | Barrage
-| Beetras Beet-Gadol
+| [http://toyboxdx.com/datafiles/data/takatoku2/beetras.php Beetras] [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/gadolmobile.jpg Beet-Gadol]
 | TODO
 |
 |-
 | Chop Shop
-| Beetras Beet-Gugal
+| Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/gugalattacker.jpg Beet-Gugal]
 | TODO
 |
 |-
 | Ransack
-| Beetras Beet-Vadam
+| Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/vadam.jpg Beet-Vadam]
 | TODO
 |
 |-
 | Venom
-| Beetras Beet-Zaguna
+| Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/zegunaattacker.jpg Beet-Zaguna]
 | TODO
 |
 

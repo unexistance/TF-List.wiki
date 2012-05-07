@@ -509,7 +509,7 @@
 |
 
 |}
-== [http://toyboxdx.com/datafiles/data/takatoku2/catalogs.php Takatoku] ==
+== [http://toyboxdx.com/datafiles/data/takatoku2/ Takatoku] ==
 {|
 
 ! G1 Name

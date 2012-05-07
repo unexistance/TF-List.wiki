@@ -523,12 +523,12 @@
 | 
 |-
 | '''Roadbuster'''
-| Dorvack Mugen Caliber
+| Dorvack Mugen Calibur VV-54 AR
 | '''TFA Roadbuster Ultra Magnus'''
 |
 |-
 | '''Whirl'''
-| Dorvack Ovelon Gazzette
+| Dorvack Ovelon Gazzette VH-64 MR
 | '''DotM HA Whirl'''
 |
 |-

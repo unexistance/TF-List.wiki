@@ -509,7 +509,7 @@
 |
 
 |}
-== [ Takatoku] ==
+== Takatoku ==
 {|
 
 ! G1 Name

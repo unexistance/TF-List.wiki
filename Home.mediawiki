@@ -59,7 +59,7 @@
 | TODO / Cybertron Hot Shot re-color Silver
 |
 |-
-| Hoist
+| '''Hoist'''
 | Car 08 [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg Red] / '''[http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg Blue]''' / [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign5.jpg Green] Toyota Hilux Wrecker
 | TODO / '''TFTM Longarm''' / TODO
 |
@@ -774,10 +774,10 @@
 | See Diaclone Powered Convoy above
 |
 |-
-| Impactor - Wreckers
-| Cybertronian Tank w/ Drill
-| CHUG Countdown
-|
+| '''Impactor''' - Wreckers
+| Cybertronian Tank w/ Drill / [http://en.wikipedia.org/wiki/R-400_Oka R-400] Oka
+| '''Cybertron Defense Red Alert'''
+| [http://tfwiki.net/wiki/Red_Alert_%28Armada%29#Cybertron tfwiki]
 |-
 | Inferno - Wreckers
 | Diaclone Car 10

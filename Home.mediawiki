@@ -61,7 +61,7 @@
 |-
 | '''Hoist'''
 | Car 08 [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg Red] / '''[http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg Blue]''' / [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign5.jpg Green] Toyota Hilux Wrecker
-| TODO / '''TFTM Longarm''' / TODO
+| TODO / '''TFTM Longarm''' / RID [http://tfwiki.net/wiki/Hoist_%28G1%29#Universe_.282003.29 X-Brawn]
 |
 |-
 | '''Skidz'''

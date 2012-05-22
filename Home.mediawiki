@@ -429,38 +429,38 @@
 | [http://tfwiki.net/wiki/Laserbeak_%28G1%29 tfwiki] [http://www.tfu.info/1984/Decepticon/Laserbeak/laserbeak.htm tfu]
 |-
 | '''Cliffjumper'''
-| MC-04 MiniCAR Porsche 924 Turbo '''Red''' / Blue / Yellow
+| MC-04 MiniCAR-01 Porsche 924 Turbo '''Red''' / Blue / Yellow
 | '''TF:P Cliffjumper''' [http://collecting-toys.blogspot.com/2012/02/transformers-prime-first-edition.html review]
 | [http://tfwiki.net/wiki/Cliffjumper_%28G1%29 tfwiki] [http://www.tfu.info/1984/Autobot/Cliffjumper/cliffjumper.htm tfu]
 |-
-| Bumper
-| MC-04 MiniCAR Familia 1500 XG Yellow / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg Red] / Blue
+| Bumper / Bumblejumper
+| MC-04 MiniCAR-02 Mazda (Familia 1500 XG | 323) Yellow / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg Red] / Blue
 | TODO
-|
+| [http://www.cliffbee.com/reviews/bj.php review]
 |-
 | '''Bumblebee''' / N/A / Glyph
-| MC-04 MiniCAR Volkswagen Beetle '''Yellow''' / Red / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg Blue]
+| MC-04 MiniCAR-03 Volkswagen Beetle '''Yellow''' / Red / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg Blue]
 | '''CHUG Bumblebee''' [http://www.cliffbee.com/reviews/clbee.php review] / TODO / P:RID Hotshot
 | 
 |-
 | Gears / Swerve
-| MC-04 MiniCAR 4WD Off-road Blue / Red
+| MC-04 MiniCAR-04 4WD Off-road Blue / Red
 | TODO
 |
 |-
 | '''Brawn'''
-| MC-04 MiniCAR Land Rover Defender
+| MC-04 MiniCAR-05 Land Rover Defender
 | '''ROTF Brawn''' [http://www.cliffbee.com/reviews/rotfbrawn.php review]
 |
 |-
 | '''Windcharger''' / Tailgate
-| MC-04 MiniCAR Pontiac Firebird TransAm Red / White
-| '''CHUG Windcharger'''
+| MC-04 MiniCAR-06 Pontiac Firebird TransAm Red / White
+| TODO / '''CHUG Windcharger'''
 |
 |-
 | Huffer
-| MC-04 MiniCAR COE Semi Truck Yellow
-| Cybertron Armorhide
+| MC-04 MiniCAR-07 COE Semi Truck Yellow
+| TODO / Cybertron Armorhide
 |
 |-
 | '''Reflector'''

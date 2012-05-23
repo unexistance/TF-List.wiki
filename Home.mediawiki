@@ -479,12 +479,12 @@
 |
 |-
 | N/A
-| MC-08 Battlebike HG90 [http://www.microforever.com/MC08&MC09.htm image]
+| MC-08 Battlebike [http://www.microforever.com/MC08&MC09.htm HG90]
 | TODO
 |
 |-
 | N/A
-| MC-09 Heli XL120 [http://www.microforever.com/MC08&MC09.htm image]
+| MC-09 Heli [http://www.microforever.com/MC08&MC09.htm XL120]
 | TODO
 |
 |-

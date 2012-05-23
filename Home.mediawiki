@@ -101,7 +101,7 @@
 |-
 | '''Mirage'''
 | Car 16 [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish19.jpg Blue] / [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg Red] F1 Ligier JS
-| TODO / MW Mirage / '''KO Clear Electro Disruptor Mirage''' / CHUG Mirage
+| TODO / RM Mirage / '''KO Clear Electro Disruptor Mirage''' / CHUG Mirage
 | Red = repaint
 |-
 | '''Optimus Prime'''

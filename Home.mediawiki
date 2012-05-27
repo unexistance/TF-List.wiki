@@ -490,7 +490,7 @@
 |-
 | Soundwave
 | MC-10 Cassette Man
-| TODO / FT-02 Acoustic Wave / Music Label Soundwave
+| MP-13 Soundwave
 |
 |-
 | N/A

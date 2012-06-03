@@ -534,7 +534,7 @@
 |-
 | Barrage
 | [http://toyboxdx.com/datafiles/data/takatoku2/beetras.php Beetras] [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/gadolmobile.jpg Beet-Gadol]
-| TODO
+| Energon [http://tfwiki.net/wiki/Insecticon_%28Energon%29 Insecticon]
 |
 |-
 | Chop Shop

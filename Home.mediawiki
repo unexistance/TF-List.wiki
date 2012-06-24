@@ -25,7 +25,7 @@
 |
 |-
 | Sunstreaker
-| Car 01 [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg Red] Countach LP500S
+| Car 01 [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg Red] Countach LP500S Super Tuning
 | TODO / DOTM Sidearm Sideswipe / CHUG Sunstreaker / FOC Sideswipe
 | Head is super-important
 |-
@@ -46,7 +46,7 @@
 |-
 | Trailbreaker
 | Car 05 [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg Black] / [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg Blue] / [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia24.jpg Yellow] Toyota Hilux 4WD
-| TODO / Cybertron Overhaul [http://tfwiki.net/wiki/Trailbreaker_%28G1%29#Other_attempts why] | TFA Ratchet modded
+| TODO / TFA Ratchet modded
 |
 |-
 | Crosscut
@@ -65,7 +65,7 @@
 |
 |-
 | '''Skidz'''
-| Car 09 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 Black] / Red / '''Blue''' Honda City Turbo
+| Car 09 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 Black] / '''Blue''' Honda City Turbo
 | [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg TODO ]/ TODO / '''Energon Towline'''
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README]
 |-
@@ -413,34 +413,34 @@
 ! Neo Pre-TF
 ! Links
 |-
-| Frenzy
-| MC-01 Micross Black-Red / Blue
+| Frenzy / Rumble
+| MC-01 Micross Blue / Red
 | TODO / PE-01 FR / UN-20 FR
 |
 |-
-| '''Ravage'''
+| '''Ravage''' / Howlback
 | MC-02 Jaguar '''Black''' / Blue
-| '''CHUG Ravage''' [http://www.cliffbee.com/reviews/henkeiravage.php review]
+| '''CHUG Ravage''' [http://www.cliffbee.com/reviews/henkeiravage.php review] / TODO
 |
 |-
-| '''Laserbeak'''
-| MC-03 Condor '''Red''' / Black / Blue
+| '''Laserbeak''' / Garboil
+| MC-03 Condor Black / Blue
 | '''CHUG Blockrock'''
 | [http://tfwiki.net/wiki/Laserbeak_%28G1%29 tfwiki] [http://www.tfu.info/1984/Decepticon/Laserbeak/laserbeak.htm tfu]
 |-
-| '''Cliffjumper'''
+| '''Cliffjumper''' / TODO / TODO
 | MC-04 MiniCAR-01 Porsche 924 Turbo '''Red''' / Blue / Yellow
-| '''TF:P Cliffjumper''' [http://collecting-toys.blogspot.com/2012/02/transformers-prime-first-edition.html review]
+| '''TF:P [http://collecting-toys.blogspot.com/2012/02/transformers-prime-first-edition.html Cliffjumper]''' / TODO / TODO
 | [http://tfwiki.net/wiki/Cliffjumper_%28G1%29 tfwiki] [http://www.tfu.info/1984/Autobot/Cliffjumper/cliffjumper.htm tfu]
 |-
-| Bumper / Bumblejumper
+| Bumper / TODO / TODO
 | MC-04 MiniCAR-02 Mazda Familia 1500 XG Yellow / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg Red] / Blue
 | TODO
 | [http://www.cliffbee.com/reviews/bj.php review]
 |-
-| '''Bumblebee''' / N/A / Glyph
+| '''Bumblebee''' / TODO / '''Glyph'''
 | MC-04 MiniCAR-03 Volkswagen Beetle '''Yellow''' / Red / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg Blue]
-| '''CHUG Bumblebee''' [http://www.cliffbee.com/reviews/clbee.php review] / TODO / P:RID Hotshot
+| '''CHUG Bumblebee''' [http://www.cliffbee.com/reviews/clbee.php review] / TODO / '''P:RID Hotshot'''
 | 
 |-
 | Gears / Swerve
@@ -499,13 +499,18 @@
 |
 |-
 | '''Megatron'''
-| [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun11.jpg MC-12] Gun Walther P-38 / [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 U.N.C.L.E
+| [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun11.jpg MC-12] Gun Walther P-38 Gray / Black / [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 U.N.C.L.E
 | '''TFA Leader Megatron''' [http://www.cliffbee.com/reviews/animleadermegatron.php review] / TODO
 |
 |-
-| '''Perceptor'''
-| MC-20 [http://tfsource.com/blog/wp-content/uploads/2012/01/xGiGMC3.jpg Black] Microscope
+| Magnificus / '''Perceptor'''
+| MC-20 [http://tfsource.com/blog/wp-content/uploads/2012/01/xGiGMC3.jpg Black] / Red Microscope
 | '''CHUG Perceptor''' [http://www.cliffbee.com/reviews/genperceptor.php review]
+|
+|-
+| Blaster
+| MC-21 Blue / Red AM Radio
+| TODO / Device Label Blaster
 |
 
 |}
@@ -696,7 +701,7 @@
 |-
 | Dinobots
 | Diaclone Dino
-| See Diaclone Dino above
+| See Diaclone Dino
 |
 |-
 | Jetfire - Air Guardian
@@ -705,13 +710,13 @@
 |
 |-
 | Blaster - Communications
-| Radio
-| Device Label Blaster
+| Microman MC-21 AM Radio
+| See MicroMan MC-21
 |
 |-
 | Perceptor - Scientist
 | MicroMan MC-20 Microscope
-| See MicroMan MC-20 above
+| See MicroMan MC-20
 |
 |-
 | Sky Lynx - Lieutenant Commander

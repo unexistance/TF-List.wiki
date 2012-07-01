@@ -36,7 +36,7 @@
 |-
 | '''N/A'''
 | Car 03 [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia19.jpg Police] Countach
-| '''RID Prowl''' [http://www.cliffbee.com/reviews/machalert.php review]
+| '''RID [http://www.cliffbee.com/reviews/machalert.php Prowl]'''
 |
 |-
 | '''Ratchet'''
@@ -106,12 +106,12 @@
 |-
 | '''Optimus Prime'''
 | Car [http://tfsource.com/blog/wp-content/uploads/2011/11/xdia53.jpg 17] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign23.jpg Battle] Convoy Freightliner FL86 COE
-| '''MP-10 Convoy 2.0''' [http://www.bilibala.me/2012/02/13/transformer-masterpiece-mp10-optimus-prime/ review]
+| '''MP-10 Convoy [http://www.bilibala.me/2012/02/13/transformer-masterpiece-mp10-optimus-prime/ 2.0]'''
 | 
 |-
 | '''Wheeljack'''
 | Car 18 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA023 Lancia] Stratos Turbo / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboor]
-| '''CHUG Wheeljack''' [http://www.cliffbee.com/reviews/genwheeljack.php review] / '''TF:P Wheeljack'''
+| '''[http://www.cliffbee.com/reviews/genwheeljack.php CHUG] Wheeljack''' / '''[http://www.cooksux.com/2012/03/13/tfprid_wheeljack/ TF:P] Wheeljack'''
 |
 |-
 | '''Red Alert'''
@@ -121,7 +121,7 @@
 |-
 | '''Grapple'''
 | Car 20 [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish15.jpg Yellow] Mitsubishi Fuso Crane
-| '''CHUG Grapple''' [http://www.cliffbee.com/reviews/grappel.php review]
+| '''[http://www.cliffbee.com/reviews/grappel.php CHUG] Grapple'''
 |
 |-
 | Road Rage
@@ -415,12 +415,12 @@
 |-
 | Frenzy / Rumble
 | MC-01 Micross Blue / Red
-| TODO / PE-01 FR / UN-20 FR
+| TODO / MP-13 / PE-01 FR / UN-20 FR
 |
 |-
 | '''Ravage''' / Howlback
 | MC-02 Jaguar '''Black''' / Blue
-| '''CHUG Ravage''' [http://www.cliffbee.com/reviews/henkeiravage.php review] / TODO
+| '''[http://www.cliffbee.com/reviews/henkeiravage.php CHUG] Ravage''' / MP-13 / TODO
 |
 |-
 | '''Laserbeak''' / Garboil
@@ -434,13 +434,13 @@
 | [http://tfwiki.net/wiki/Cliffjumper_%28G1%29 tfwiki] [http://www.tfu.info/1984/Autobot/Cliffjumper/cliffjumper.htm tfu]
 |-
 | Bumper / TODO / TODO
-| MC-04 MiniCAR-02 Mazda Familia 1500 XG Yellow / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg Red] / Blue
+| MC-04 MiniCAR-02 Mazda Familia 1500 XG [http://www.cliffbee.com/reviews/bj.php Yellow] / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg Red] / Blue
 | TODO
-| [http://www.cliffbee.com/reviews/bj.php review]
+|
 |-
 | '''Bumblebee''' / TODO / '''Glyph'''
 | MC-04 MiniCAR-03 Volkswagen Beetle '''Yellow''' / Red / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg Blue]
-| '''CHUG Bumblebee''' [http://www.cliffbee.com/reviews/clbee.php review] / TODO / '''P:RID Hotshot'''
+| '''[http://www.cliffbee.com/reviews/clbee.php CHUG] Bumblebee''' / TODO / '''P:RID Hotshot'''
 | 
 |-
 | Gears / Swerve
@@ -450,7 +450,7 @@
 |-
 | '''Brawn'''
 | MC-04 MiniCAR-05 Land Rover Defender
-| '''ROTF Brawn''' [http://www.cliffbee.com/reviews/rotfbrawn.php review]
+| '''[http://www.cliffbee.com/reviews/rotfbrawn.php ROTF] Brawn'''
 |
 |-
 | '''Windcharger''' / Tailgate
@@ -500,12 +500,12 @@
 |-
 | '''Megatron'''
 | [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun11.jpg MC-12] Gun Walther P-38 Gray / Black / [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 U.N.C.L.E
-| '''TFA Leader Megatron''' [http://www.cliffbee.com/reviews/animleadermegatron.php review] / TODO
+| '''[http://www.cliffbee.com/reviews/animleadermegatron.php TFA] Leader Megatron''' / MP 2.0 / TODO
 |
 |-
 | Magnificus / '''Perceptor'''
 | MC-20 [http://tfsource.com/blog/wp-content/uploads/2012/01/xGiGMC3.jpg Black] / Red Microscope
-| '''CHUG Perceptor''' [http://www.cliffbee.com/reviews/genperceptor.php review]
+| TODO / '''[http://www.cliffbee.com/reviews/genperceptor.php CHUG] Perceptor'''
 |
 |-
 | '''Blaster'''
@@ -641,8 +641,8 @@
 |-
 | '''Rodimus Prime'''
 | Citroen CX Penthouse
-| '''CHUG Rodimus + FansProject Protector'''
-| [http://www.cooksux.com/2010/12/25/fp_protector/ review]
+| '''CHUG Rodimus + [http://www.cooksux.com/2010/12/25/fp_protector/ FP] Protector'''
+| 
 |-
 | Autobot Cars Season 1 & 2
 | Diaclone Cars 
@@ -857,7 +857,7 @@
 |-
 | '''Galvatron''' - Leader
 | Laser Cannon / Cybertronian Handgun
-| '''Energon Galvatron''' [http://www.cliffbee.com/reviews/engalvatron.php review]
+| '''Energon [http://www.cliffbee.com/reviews/engalvatron.php Galvatron]'''
 | [http://tfwiki.net/wiki/Galvatron_%28G1%29 tfwiki] [http://www.tfu.info/1986/Decepticon/Galvatron/galvatron.htm tfu]
 |-
 | Shockwave - Military Ops Commander

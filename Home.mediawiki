@@ -290,27 +290,27 @@
 |-
 | Silverbolt
 | White Concorde SST - Aerialbots
-| TODO
+| TODO / TFC Uranus Project
 |
 |-
 | Air Raid
 | Black F-15C Eagle	- Aerialbots
-| TODO
+| TODO / TFC Uranus Project
 |
 |-
 | Fireflight
 | Red F-4B Phantom II - Aerialbots
-| TODO
+| TODO / TFC Uranus Project
 |
 |-
 | Skydive
 | Blue F-16C Fighting Falcon - Aerialbots
-| TODO
+| TODO / TFC Uranus Project
 |
 |-
 | Slingshot
 | White Sea AV-8B Harrier II VTOL - Aerialbots
-| TODO
+| TODO / TFC Uranus Project
 |
 |-
 |
@@ -539,17 +539,17 @@
 |-
 | Barrage
 | [http://toyboxdx.com/datafiles/data/takatoku2/beetras.php Beetras] [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/gadolmobile.jpg Beet-Gadol]
-| Energon [http://tfwiki.net/wiki/Insecticon_%28Energon%29 Insecticon]
+| FOC Insecticon / Energon [http://tfwiki.net/wiki/Insecticon_%28Energon%29 Insecticon]
 |
 |-
 | Chop Shop
 | Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/gugalattacker.jpg Beet-Gugal]
-| TODO / [http://www.sector70.com/forum/photo.aspx?albumid=2946&apage=1&asort=6 custom]
+| TODO / FOC Insecticon / [http://www.sector70.com/forum/photo.aspx?albumid=2946&apage=1&asort=6 custom]
 |
 |-
 | Ransack
 | Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/vadam.jpg Beet-Vadam]
-| TODO / [http://www.sector70.com/forum/photo.aspx?albumid=2945&apage=1&asort=6 custom]
+| TODO / FOC Insecticon / [http://www.sector70.com/forum/photo.aspx?albumid=2945&apage=1&asort=6 custom]
 |
 |-
 | Venom

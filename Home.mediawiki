@@ -508,9 +508,9 @@
 | '''CHUG Perceptor''' [http://www.cliffbee.com/reviews/genperceptor.php review]
 |
 |-
-| Blaster
+| '''Blaster'''
 | MC-21 Blue / Red AM Radio
-| TODO / Device Label Blaster
+| '''[http://www.cliffbee.com/reviews/deviceblaster.php Device] Label Blaster'''
 |
 
 |}
@@ -816,12 +816,12 @@
 |-
 | '''Springer''' - Triple-Changer
 | Cybertronian AH-64 Apache / Armored Car
-| '''Energon Bulkhead''' / FP Warbot Defender
+| '''Energon Bulkhead'''
 |
 |-
 | Broadside - Triple-Changer
 | F18 Hornet / Nimitz Aircraft Carrier
-| TODO
+| TODO / [http://www.tfw2005.com/transformers-news/3rd-party-unlicensed-41/fansproject-warbot-assaulter-prototype-photos-175371/ FP] Assaulter
 |
 |-
 | Sandstorm - Triple-Changer

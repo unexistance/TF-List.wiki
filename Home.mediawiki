@@ -40,7 +40,7 @@
 |-
 | Gears / Swerve
 | MC-04 MiniCAR-04 4WD Off-road Blue / Red
-| TODO
+| TODO / AM-17 Swerve
 |
 |-
 | '''Brawn'''

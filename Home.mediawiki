@@ -33,7 +33,7 @@
 | TODO
 |
 |-
-| '''Bumblebee''' / TODO / '''Glyph'''
+| '''Bumblebee''' / [http://tfwiki.net/wiki/Volks Volks] / '''Glyph'''
 | MC-04 MiniCAR-03 Volkswagen Beetle '''Yellow''' / Red / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg Blue]
 | '''[http://www.cliffbee.com/reviews/clbee.php CHUG] Bumblebee''' / TODO / '''P:RID Hotshot'''
 | 

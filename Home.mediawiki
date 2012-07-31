@@ -218,9 +218,9 @@
 | '''MP-10 Convoy [http://www.bilibala.me/2012/02/13/transformer-masterpiece-mp10-optimus-prime/ 2.0]'''
 | 
 |-
-| '''Wheeljack'''
+| '''Wheeljack''' / Slicer
 | Car 18 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA023 Lancia] Stratos Turbo / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboor]
-| '''[http://www.cliffbee.com/reviews/genwheeljack.php CHUG] Wheeljack''' / '''[http://www.cooksux.com/2012/03/13/tfprid_wheeljack/ TF:P] Wheeljack'''
+| '''[http://www.cliffbee.com/reviews/genwheeljack.php CHUG] Wheeljack''' / '''[http://www.cooksux.com/2012/03/13/tfprid_wheeljack/ TF:P] Wheeljack''' / Energon Wheejack
 |
 |-
 | Clampdown / '''Red Alert'''
@@ -537,9 +537,9 @@
 | '''DotM HA Whirl'''
 |
 |-
-| Barrage
+| '''Barrage'''
 | [http://toyboxdx.com/datafiles/data/takatoku2/beetras.php Beetras] [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/gadolmobile.jpg Beet-Gadol]
-| FOC Insecticon / Energon [http://tfwiki.net/wiki/Insecticon_%28Energon%29 Insecticon]
+| FOC Insecticon / Energon '''[http://tfwiki.net/wiki/Insecticon_%28Energon%29 Insecticon]'''
 | [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture3305-beetras.html image]
 |-
 | Chop Shop

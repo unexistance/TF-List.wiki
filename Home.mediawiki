@@ -917,12 +917,12 @@
 |-
 | '''Cyclonus''' - Jets S03
 | Cybertronian Fighter Jets
-| BM Ultra Jetstorm
+| '''BM Ultra Jetstorm'''
 | 
 |-
 | Scourge - Jets S03
 | Cybertronian Flying Hovercraft
-| TODO
+| TODO / TFTM 2007 Leader Megatron
 | 
 |-
 | Soundwave - Communications

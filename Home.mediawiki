@@ -218,9 +218,9 @@
 | '''MP-10 Convoy [http://www.bilibala.me/2012/02/13/transformer-masterpiece-mp10-optimus-prime/ 2.0]'''
 | 
 |-
-| '''Wheeljack''' / Slicer
+| '''Wheeljack''' / '''Slicer'''
 | Car 18 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA023 Lancia] Stratos Turbo / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboor]
-| '''[http://www.cliffbee.com/reviews/genwheeljack.php CHUG] Wheeljack''' / '''[http://www.cooksux.com/2012/03/13/tfprid_wheeljack/ TF:P] Wheeljack''' / Energon Wheejack
+| '''[http://www.cliffbee.com/reviews/genwheeljack.php CHUG] Wheeljack''' / '''[http://www.cooksux.com/2012/03/13/tfprid_wheeljack/ TF:P] Wheeljack''' / '''Energon Wheejack'''
 |
 |-
 | Clampdown / '''Red Alert'''

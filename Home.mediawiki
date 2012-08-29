@@ -44,7 +44,7 @@
 |
 |-
 | '''Brawn'''
-| MC-04 MiniCAR-05 Land Rover Defender
+| Green MC-04 MiniCAR-05 Land Rover Defender
 | '''[http://www.cliffbee.com/reviews/rotfbrawn.php ROTF] Brawn'''
 |
 |-
@@ -54,7 +54,7 @@
 |
 |-
 | Huffer
-| MC-04 MiniCAR-07 COE Semi Truck Yellow
+| Yellow MC-04 MiniCAR-07 COE Semi-Truck
 | TBD
 |
 |-
@@ -69,7 +69,7 @@
 |
 |-
 | '''Browning''' <br /> N/A
-| Gold <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun05.jpg Black] MC-07 Gun M1910 
+| Gold MC-07 Gun M1910 <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun05.jpg Black] MC-07 Gun M1910 
 | '''Legend Megatron''' <br /> TBD
 |
 |-
@@ -168,9 +168,9 @@
 | Cybertron Hot Shot re-color <br /> TBD
 | [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA001 image]
 |-
-| '''Hoist'''
+| N/A<br />N/A<br />'''Hoist'''
 | [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg Red] Car-08 Toyota Hilux Wrecker <br /> '''[http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg Blue]''' Car-08 Toyota Hilux Wrecker <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign5.jpg Green] Car-08 Toyota Hilux Wrecker
-| TBD / '''TFTM Longarm''' / RID [http://tfwiki.net/wiki/Hoist_%28G1%29#Universe_.282003.29 X-Brawn]
+| TBD <br /> '''TFTM Longarm''' <br /> RID [http://tfwiki.net/wiki/Hoist_%28G1%29#Universe_.282003.29 X-Brawn]
 |
 |-
 | '''Skidz'''
@@ -218,7 +218,7 @@
 | '''MP-10 Convoy [http://www.bilibala.me/2012/02/13/transformer-masterpiece-mp10-optimus-prime/ 2.0]'''
 | 
 |-
-| '''Wheeljack''' <br /> '''Marlboor Wheeljack''' <br /> '''Slicer'''
+| '''Wheeljack''' <br /> '''Marlboor''' <br /> '''Slicer'''
 | [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA023 Rally] Car-18 Lancia Stratos Turbo <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboro] Car-18 Lancia Stratos Turbo <br /> Blue Car-18 Lancia Stratos Turbo
 | '''[http://www.cliffbee.com/reviews/genwheeljack.php CHUG] Wheeljack''' / '''[http://www.cooksux.com/2012/03/13/tfprid_wheeljack/ TF:P] Wheeljack''' / '''Energon Wheejack'''
 |

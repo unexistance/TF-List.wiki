@@ -63,14 +63,14 @@
 | '''PE-11 Scouting Force X'''
 |
 |-
-| N/A
+| N/A <br /> N/A <br /> N/A <br /> N/A
 | Gold MC-06 WatchRobo  <br /> Black MC-06 WatchRobo <br /> Blue MC-06 WatchRobo <br /> Metal MC-06 WatchRobo
-| Real Gear Meantime <br />TBD<br />TBD<br />
+| Real Gear Meantime <br />TBD<br />TBD<br />TBD
 |
 |-
 | '''Browning''' <br /> N/A
 | Gold <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun05.jpg Black] MC-07 Gun M1910 
-| '''Legend Megatron''' / TBD
+| '''Legend Megatron''' <br /> TBD
 |
 |-
 | N/A
@@ -93,12 +93,12 @@
 | TBD
 |
 |-
-| '''Megatron'''
+| '''Megatron''' <br /> N/A <br /> N/A
 | Gray MC-12 Gun Walther P-38 <br /> Black MC-12 Gun Walther P-38 <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 U.N.C.L.E
 | '''[http://www.cliffbee.com/reviews/animleadermegatron.php TFA] Leader Megatron''' <br /> MP 2.0 <br /> TBD
 | [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun11.jpg image]
 |-
-| Magnificus / '''Perceptor'''
+| Magnificus <br /> '''Perceptor'''
 | [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5591-mc-20-micro-scope-final-display.html Black] MC-20 Microscope <br /> Red MC-20 Microscope
 | TBD <br /> '''[http://www.cliffbee.com/reviews/genperceptor.php CHUG] Perceptor'''
 |
@@ -134,114 +134,114 @@
 |
 |-
 | Sunstreaker
-| Car 01 [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg Red] Countach LP500S Super Tuning
+| [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg Red] Car-01 Countach LP500S Super Tuning (1978 MicroMan Cosmo Countach)
 | TBD / DOTM Sidearm Sideswipe / CHUG Sunstreaker / FOC Sideswipe
 | Head is super-important
 |-
-| '''Ironhide'''
-| Car 02 [http://www.toyarchive.com/Diaclone/Diakron/DK2.html Black] / [http://www.ntfa.net/forums/lofiversion/index.php?t5081.html Red] Nissan Onebox Van
-| '''DOTM Voyager Ironhide''' / TBD
+| '''Ironhide''' <br /> N/A
+| [http://www.toyarchive.com/Diaclone/Diakron/DK2.html Black] Car-02 Nissan Onebox Van <br /> [http://www.ntfa.net/forums/lofiversion/index.php?t5081.html Red] Car-02 Nissan Onebox Van
+| '''DOTM Voyager Ironhide''' <br /> TBD
 |
 |-
 | '''Spinout'''
-| Car 03 [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia19.jpg Police] Countach
+| [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia19.jpg Police] Car-03 Countach
 | '''RID [http://www.cliffbee.com/reviews/machalert.php Prowl]'''
 | Police Sunstreaker
 |-
 | '''Ratchet'''
-| Car 04 Ambulance Nissan Onebox Van
-| iGear PP-05 Medical Specialist
+| Ambulance Car-04 Nissan Onebox Van
+| iGear PP-05M
 |
 |-
-| '''Trailbreaker'''
-| Car 05 [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg Black] / [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg Blue] / [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia24.jpg Yellow] Toyota Hilux 4WD
+| '''Trailbreaker''' <br />N/A<br />N/A
+| [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg Black] Car-05 Toyota Hilux 4WD <br /> [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg Blue] Car-05 Toyota Hilux 4WD<br /> [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia24.jpg Yellow] Car-05 Toyota Hilux 4WD
 | TFA Ratchet / TBD / TBD
 |
 |-
-| Crosscut
-| Car 06 [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5747-honda-city-r-sticker-sunroof-variants.html Red] / [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin020.jpg Silver] Honda City R
-| TBD / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia45.jpg TBD]
+| Crosscut <br /> N/A
+| [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin020.jpg Silver] Car-06 Honda City R <br /> [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5747-honda-city-r-sticker-sunroof-variants.html Red] Car-06 Honda City R
+| TBD <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia45.jpg TBD]
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README]
 |-
-| Bluestreak
-| Car [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA001 07] [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia18.jpg Blue] / [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg Silver] Nissan 280ZX
-| Cybertron Hot Shot re-color Silver
-|
+| '''Bluestreak''' <br /> N/A
+| [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia18.jpg Blue]+Silver-hood Car-07 Nissan 280ZX <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg Silver]+Black-hood Car-07 Nissan 280ZX
+| Cybertron Hot Shot re-color <br /> TBD
+| [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA001 image]
 |-
 | '''Hoist'''
-| Car 08 [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg Red] / '''[http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg Blue]''' / [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign5.jpg Green] Toyota Hilux Wrecker
+| [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg Red] Car-08 Toyota Hilux Wrecker <br /> '''[http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg Blue]''' Car-08 Toyota Hilux Wrecker <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign5.jpg Green] Car-08 Toyota Hilux Wrecker
 | TBD / '''TFTM Longarm''' / RID [http://tfwiki.net/wiki/Hoist_%28G1%29#Universe_.282003.29 X-Brawn]
 |
 |-
 | '''Skidz'''
-| Car 09 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 Black] / '''Blue''' Honda City Turbo
-| [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg TBD] / '''Energon Towline'''
+| '''Blue''' Car-09 Honda City Turbo <br /> [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 Black] Car-09 Honda City Turbo
+| '''Energon Towline''' <br /> [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg TBD]
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README]
 |-
-| '''Inferno'''
-| Car 10 [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish27.jpg Red] Mitsubishi Fuso Firetruck
-| '''CHUG Inferno'''
+| '''Inferno''' <br /> Artfire
+| [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish27.jpg Red]-cab Car-10 Mitsubishi Fuso Firetruck <br /> White-cab Car-10 Mitsubishi Fuso Firetruck
+| '''CHUG Inferno''' <br /> TBD
 | [http://tfwiki.net/wiki/Inferno_%28G1%29 tfwiki]
 |-
 | Smokescreen
-| Car 11 [http://www.tf-1.com/articles/pretf/smokesample/smokedia2.jpg Rally] Nissan 280ZX Turbo
+| [http://www.tf-1.com/articles/pretf/smokesample/smokedia2.jpg Rally] Car-11 Nissan 280ZX Turbo
 | Cybertron Smokescreen
 |
 |-
-| '''Hound'''
-| Car 12 Astron 2000 J59 [http://www.tf-1.com/articles/pretf/joustrajeep_template.html Jeep]
-| '''CHUG Hound'''
+| '''Hound''' <br /> Detritus
+| [http://www.tf-1.com/articles/pretf/joustrajeep_template.html Green] Car-12 Astron 2000 J59 Jeep <br /> Desert Car-12 Astron 2000 J59 Jeep
+| '''CHUG Hound''' <br /> TBD
 |
 |-
 | Prowl
-| Car 13 [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia40.jpg Police] Nissan 280ZX
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia40.jpg Police] Car-13 Nissan 280ZX
 | TBD / CHUG Prowl
 |
 |-
-| '''Jazz'''
-| Car 14 [http://www.tf-1.com/articles/pretf/joustrapor_template.html Porsche] 935 Turbo
-| '''CHUG Jazz'''
+| '''Jazz''' <br /> Stepper
+| [http://www.tf-1.com/articles/pretf/joustrapor_template.html Racing] Car-14 Porsche 935 Turbo <br /> White Car-14 Porsche 935 Turbo
+| '''CHUG Jazz''' / TBD
 |
 |-
-| '''Sideswipe''' / Tigertrack / Deepcover
-| Car 15 '''Red''' / [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin026.jpg Yellow] / [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg Black] New Countach LP500S
-| TBD / '''ROTF Sideswipe''' mod / FOC Sideswipe
+| '''Sideswipe''' <br /> Tigertrack <br /> Deepcover
+| '''Red''' Car-15 New Countach LP500S <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin026.jpg Yellow] Car-15 New Countach LP500S <br /> [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg Black] Car-15 New Countach LP500S
+| TBD <br /> '''ROTF Sideswipe''' mod <br /> FOC Sideswipe
 |
 |-
-| Mirage
-| Car 16 [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish19.jpg Blue] / [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg Red] F1 Ligier JS
-| RM Mirage / CHUG Mirage
-| Red = repaint
+| Mirage <br /> N/A
+| [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish19.jpg Blue] Car-16 Ford F1 Ligier JS11 <br /> [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg Red] Ford F1 Ligier JS11
+| RM Mirage <br /> CHUG Mirage
+|
 |-
 | '''Optimus Prime'''
-| Car 17 [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign23.jpg Battle] [http://www.tfw2005.com/boards/members/shakira-70141-albums-tfw-members-diaclone-s-pre-tf-s-picture1508-bens-battle-convoy-2.jpg Convoy] Freightliner FL86 COE
+| Red-cab Car-17 [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign23.jpg Battle] [http://www.tfw2005.com/boards/members/shakira-70141-albums-tfw-members-diaclone-s-pre-tf-s-picture1508-bens-battle-convoy-2.jpg Convoy] Freightliner FL86 COE
 | '''MP-10 Convoy [http://www.bilibala.me/2012/02/13/transformer-masterpiece-mp10-optimus-prime/ 2.0]'''
 | 
 |-
-| '''Wheeljack''' / '''Slicer'''
-| Car 18 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA023 Lancia] Stratos Turbo / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboor]
+| '''Wheeljack''' <br /> '''Marlboor Wheeljack''' <br /> '''Slicer'''
+| [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA023 Rally] Car-18 Lancia Stratos Turbo <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboro] Car-18 Lancia Stratos Turbo <br /> Blue Car-18 Lancia Stratos Turbo
 | '''[http://www.cliffbee.com/reviews/genwheeljack.php CHUG] Wheeljack''' / '''[http://www.cooksux.com/2012/03/13/tfprid_wheeljack/ TF:P] Wheeljack''' / '''Energon Wheejack'''
 |
 |-
-| Clampdown / '''Red Alert'''
-| Car 19 [http://www.tf-1.com/articles/pretf/policeswipe_template.html Police] / [http://www.tf-1.com/articles/pretf/policeswipe_template.html Fire] Countach
-| '''Cybertron Red Alert''' repaint / Cybertron Hot Shot / TBD
-| Police / Fire-Chief Sideswipe
+| Clampdown <br /> '''Red Alert'''
+| [http://www.tf-1.com/articles/pretf/policeswipe_template.html Police] Car-19 New Countach <br /> [http://www.tf-1.com/articles/pretf/policeswipe_template.html Fire]-chief New Countach
+| TBD <br /> '''Cybertron Red Alert''' repaint
+| Police Sideswipe <br /> Fire-Chief Sideswipe
 |-
-| '''Grapple'''
-| Car 20 [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish15.jpg Yellow] Mitsubishi Fuso Crane
-| '''[http://www.cliffbee.com/reviews/grappel.php CHUG] Grapple'''
+| '''Grapple''' <br /> Roadhauler
+| [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish15.jpg Yellow] Car-20 Mitsubishi Fuso Crane <br /> Green Car-20 Mitsubishi Fuso Crane
+| '''[http://www.cliffbee.com/reviews/grappel.php CHUG] Grapple''' <br /> TBD
 |
 |-
-| Road Rage
-| Car 21 [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall16.jpg Red] / [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] Corvette Stingray
-| CHUG Tracks
-| [http://www.ebay.com.my/sch/?_nkw=transformers+tracks ebay/my]
+| Road Rage <br /> N/A <br /> Tracks
+| [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall16.jpg Red] Car-21 Corvette Stingray <br /> [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] Car-21 Corvette Stingray <br /> Blue Car-21 Corvette Stingray
+| CHUG Tracks <br /> TBD <br /> TBD
+|
 |-
 | Ultra Magnus
-| [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg Powered] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg Convoy] Freightliner FL86 COE Car [http://www.cliffbee.com/reviews/poweredconvoy.php Carrier] + Powered [http://www.ebay.com.my/sch/?_nkw=hardtop Buggy]
+| Blue-cab [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg Powered] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg Convoy] Freightliner FL86 COE Car [http://www.cliffbee.com/reviews/poweredconvoy.php Carrier] + Powered Buggy
 | MP 2.0 / TFTM Nightwatch Leader Prime
-| Type : Normal (Grey-plastic trailer-bed) : Mekki (white trailer side panels w/ chrome bed) : Deluxe (mekki trailer w/ red mirage & black sideswipe)
+| Normal = Grey-plastic trailer-bed <br /> Mekki = White trailer side-panels + Chrome trailer-bed <br /> Deluxe = Mekki trailer + Black Car-15 + Red Car-16
 |-
 |
 |

@@ -9,38 +9,38 @@
 ! Links
 |-
 | Frenzy <br /> Rumble
-| MC-01 Micross Blue / Red
-| MP-13 / PE-01 FR / UN-20 FR
+| Blue MC-01 Micross<br /> Red MC-01 Micross
+| MP-13 <br /> PE-01 FR / UN-20 FR
 |
 |-
 | '''Ravage'''<br />Howlback
-| MC-02 Jaguar '''Black''' / Blue
-| '''[http://www.cliffbee.com/reviews/henkeiravage.php CHUG] Ravage''' / MP-13
+| '''Black''' MC-02 Jaguar <br /> Blue MC-02 Jaguar
+| '''[http://www.cliffbee.com/reviews/henkeiravage.php CHUG] Ravage''' <br /> MP-13
 |
 |-
-| '''Laserbeak''' / Garboil
-| MC-03 Condor Black / Blue
-| '''CHUG Blockrock''' / MP-13
+| '''Laserbeak''' <br /> Garboil
+| Black MC-03 Condor <br />Blue MC-03 Condor
+| '''CHUG Blockrock''' <br /> MP-13
 | [http://tfwiki.net/wiki/Laserbeak_%28G1%29 tfwiki] [http://www.tfu.info/1984/Decepticon/Laserbeak/laserbeak.htm tfu]
 |-
-| '''Cliffjumper''' / Carrera / Hubcap
-| MC-04 MiniCAR-01 Porsche 924 Turbo '''Red''' / Blue / Yellow
-| '''TF:P [http://collecting-toys.blogspot.com/2012/02/transformers-prime-first-edition.html Cliffjumper]''' / TBD / TBD
+| '''Cliffjumper''' <br /> Carrera <br /> Hubcap
+| '''Red''' MC-04 MiniCAR-01 Porsche 924 Turbo <br /> Blue MC-04 MiniCAR-01 Porsche 924 Turbo <br /> Yellow MC-04 MiniCAR-01 Porsche 924 Turbo
+| '''TF:P [http://collecting-toys.blogspot.com/2012/02/transformers-prime-first-edition.html Cliffjumper]''' <br /> TBD <br /> TBD
 | [http://tfwiki.net/wiki/Cliffjumper_%28G1%29 tfwiki] [http://www.tfu.info/1984/Autobot/Cliffjumper/cliffjumper.htm tfu]
 |-
-| Bumper / TODO / [http://tfwiki.net/wiki/Sedan_%28Robocar%29 Sedan]
-| MC-04 MiniCAR-02 Mazda Familia 1500 XG [http://www.cliffbee.com/reviews/bj.php Yellow] / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg Red] / Blue
+| Bumper <br /> TBD <br /> [http://tfwiki.net/wiki/Sedan_%28Robocar%29 Sedan]
+| [http://www.cliffbee.com/reviews/bj.php Yellow] MC-04 MiniCAR-02 Mazda Familia 1500 XG <br /> [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg Red] MC-04 MiniCAR-02 Mazda Familia 1500 XG <br /> Blue MC-04 MiniCAR-02 Mazda Familia 1500 XG
 | TBD
 |
 |-
-| '''Bumblebee''' / [http://tfwiki.net/wiki/Volks Volks] / '''Glyph'''
-| MC-04 MiniCAR-03 Volkswagen Beetle '''Yellow''' / Red / [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg Blue]
-| '''[http://www.cliffbee.com/reviews/clbee.php CHUG] Bumblebee''' / TBD / '''P:RID Hotshot'''
+| '''Bumblebee''' <br /> [http://tfwiki.net/wiki/Volks Volks] <br /> '''Glyph'''
+| '''Yellow''' MC-04 MiniCAR-03 Volkswagen Beetle <br /> Red MC-04 MiniCAR-03 Volkswagen Beetle <br /> [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg Blue] MC-04 MiniCAR-03 Volkswagen Beetle
+| '''[http://www.cliffbee.com/reviews/clbee.php CHUG] Bumblebee''' <br /> TBD <br /> '''P:RID Hotshot'''
 | 
 |-
-| Gears / Swerve
-| MC-04 MiniCAR-04 4WD Off-road Blue / Red
-| TBD / AM-17 Swerve
+| Gears <br /> Swerve
+| Blue MC-04 MiniCAR-04 4WD Off-road <br /> Red MC-04 MiniCAR-04 4WD Off-road
+| TBD <br /> AM-17 Swerve
 |
 |-
 | '''Brawn'''
@@ -48,9 +48,9 @@
 | '''[http://www.cliffbee.com/reviews/rotfbrawn.php ROTF] Brawn'''
 |
 |-
-| Windcharger / Tailgate
-| MC-04 MiniCAR-06 Pontiac Firebird TransAm Red / White
-| TBD / TBD
+| Windcharger <br /> Tailgate
+| Red MC-04 MiniCAR-06 Pontiac Firebird TransAm <br /> White MC-04 MiniCAR-06 Pontiac Firebird TransAm
+| TBD <br /> TBD
 |
 |-
 | Huffer
@@ -64,13 +64,13 @@
 |
 |-
 | N/A
-| MC-06 WatchRobo Gold / Black / Blue / Metal
-| Real Gear Meantime
+| Gold MC-06 WatchRobo  <br /> Black MC-06 WatchRobo <br /> Blue MC-06 WatchRobo <br /> Metal MC-06 WatchRobo
+| Real Gear Meantime <br />TBD<br />TBD<br />
 |
 |-
-| '''Browning'''
-| MC-07 Gold / [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun05.jpg Black] Gun M1910 
-| '''Legend Megatron'''
+| '''Browning''' <br /> N/A
+| Gold <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun05.jpg Black] MC-07 Gun M1910 
+| '''Legend Megatron''' / TBD
 |
 |-
 | N/A
@@ -84,7 +84,7 @@
 |
 |-
 | Soundwave
-| MC-10 Cassette Man w/ Black-Red MC-01
+| MC-10 Cassette Man + Black-Red MC-01
 | MP-13 Soundwave
 |
 |-
@@ -94,19 +94,19 @@
 |
 |-
 | '''Megatron'''
-| [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun11.jpg MC-12] Gun Walther P-38 Gray / Black / [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 U.N.C.L.E
-| '''[http://www.cliffbee.com/reviews/animleadermegatron.php TFA] Leader Megatron''' / MP 2.0
-|
+| Gray MC-12 Gun Walther P-38 <br /> Black MC-12 Gun Walther P-38 <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 U.N.C.L.E
+| '''[http://www.cliffbee.com/reviews/animleadermegatron.php TFA] Leader Megatron''' <br /> MP 2.0 <br /> TBD
+| [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun11.jpg image]
 |-
 | Magnificus / '''Perceptor'''
-| MC-20 [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5591-mc-20-micro-scope-final-display.html Black] / Red Microscope
-| TBD / '''[http://www.cliffbee.com/reviews/genperceptor.php CHUG] Perceptor'''
+| [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5591-mc-20-micro-scope-final-display.html Black] MC-20 Microscope <br /> Red MC-20 Microscope
+| TBD <br /> '''[http://www.cliffbee.com/reviews/genperceptor.php CHUG] Perceptor'''
 |
 |-
-| '''Blaster''' / Twincast
-| MC-21 '''Red''' / Blue AM [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5760-mc-21-micro-change-radio-robot-temporary-display.html Radio]
-| '''[http://www.cliffbee.com/reviews/deviceblaster.php Device] Label Blaster''' / FOC Voyager Soundwave
-|
+| '''Blaster''' <br /> Twincast
+| '''Red''' MC-21 AM Radio <br /> Blue MC-21 AM Radio
+| '''[http://www.cliffbee.com/reviews/deviceblaster.php Device] Label Blaster''' <br /> FOC Voyager Soundwave
+| [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5760-mc-21-micro-change-radio-robot-temporary-display.html image]
 
 |}
 == Diaclone ==

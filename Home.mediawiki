@@ -133,9 +133,9 @@
 |
 |
 |-
-| Sunstreaker
+| '''Sunstreaker'''
 | [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg Red] Car-01 Countach LP500S Super Tuning (1978 MicroMan Cosmo Countach)
-| TBD / DOTM Sidearm Sideswipe / CHUG Sunstreaker / FOC Sideswipe
+| TBD / '''ROTF Sideswipe''' / CHUG Sunstreaker / FOC Sideswipe
 | Head is super-important
 |-
 | Ironhide <br /> N/A
@@ -164,7 +164,7 @@
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README]
 |-
 | '''Bluestreak''' <br /> N/A
-| [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia18.jpg Blue]+Silver-hood Car-07 Nissan 280ZX <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg Silver]+Black-hood Car-07 Nissan 280ZX
+| [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia18.jpg Blue]+Black-hood Car-07 Nissan 280ZX <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg Silver]+Black-hood Car-07 Nissan 280ZX
 | Cybertron Hot Shot re-color <br /> TBD
 | [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA001 image]
 |-
@@ -173,9 +173,9 @@
 | TBD <br /> '''TFTM Longarm''' <br /> RID [http://tfwiki.net/wiki/Hoist_%28G1%29#Universe_.282003.29 X-Brawn]
 |
 |-
-| '''Skidz'''
-| '''Blue''' Car-09 Honda City Turbo <br /> [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 Black] Car-09 Honda City Turbo
-| '''Energon Towline''' <br /> [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg TBD]
+| '''Skidz''' <br /> N/A <br />N/A
+| '''Blue''' Car-09 Honda City Turbo <br /> [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 Black] Car-09 Honda City Turbo <br /> Red Car-09 Honda City Turbo
+| '''Energon Towline''' <br /> [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg TBD]<br />TBD
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README]
 |-
 | '''Inferno''' <br /> Artfire
@@ -184,7 +184,7 @@
 | [http://tfwiki.net/wiki/Inferno_%28G1%29 tfwiki]
 |-
 | Smokescreen
-| [http://www.tf-1.com/articles/pretf/smokesample/smokedia2.jpg Rally] Car-11 Nissan 280ZX Turbo
+| [http://www.tf-1.com/articles/pretf/smokesample/smokedia2.jpg Racing] Car-11 Nissan Fairlady 280ZX Turbo
 | Cybertron Smokescreen
 |
 |-
@@ -203,9 +203,9 @@
 | '''CHUG Jazz''' / TBD
 |
 |-
-| '''Sideswipe''' <br /> Tigertrack <br /> Deepcover
-| '''Red''' Car-15 New Countach LP500S <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin026.jpg Yellow] Car-15 New Countach LP500S <br /> [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg Black] Car-15 New Countach LP500S
-| TBD <br /> '''ROTF Sideswipe''' mod <br /> FOC Sideswipe
+| Sideswipe <br /> '''Tigertrack''' <br /> Deepcover
+| Red Car-15 New Countach LP500S <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin026.jpg Yellow] Car-15 New Countach LP500S <br /> [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg Black] Car-15 New Countach LP500S
+| MP-12 <br /> '''DOTM Rally Sideswipe''' <br /> FOC Sideswipe
 |
 |-
 | Mirage <br /> N/A

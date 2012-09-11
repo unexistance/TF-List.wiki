@@ -1,12 +1,15 @@
 = Neo Pre-Transformers Character List Guide =
 
-== MicroMan ==
 {|
-
-! G1 Name
-! Pre-TF Name
-! Neo Pre-TF
-! Links
+!colspan=4|MicroMan
+|
+|
+|
+|-
+| G1 Name
+| Pre-TF Name
+| Neo Pre-TF
+| Links
 |-
 | Frenzy <br /> Rumble
 | Blue MC-01 Micross<br /> Red MC-01 Micross

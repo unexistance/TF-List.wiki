@@ -2,9 +2,6 @@
 
 {|
 !rowspan=4|MicroMan
-|
-|
-|
 |-
 | G1 Name
 | Pre-TF Name

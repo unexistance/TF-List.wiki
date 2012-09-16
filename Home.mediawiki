@@ -108,10 +108,8 @@
 | '''[http://www.cliffbee.com/reviews/deviceblaster.php Device] Label Blaster''' <br /> FOC Voyager Soundwave
 | [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5760-mc-21-micro-change-radio-robot-temporary-display.html image]
 
-|}
-== Diaclone ==
-{|
-
+!colspan="4"|Diaclone
+|-
 ! G1 Name
 ! Pre-TF Name
 ! Neo Pre-TF

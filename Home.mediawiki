@@ -38,7 +38,7 @@
 |-
 | '''Bumblebee''' <br /> [http://tfwiki.net/wiki/Volks Volks] <br /> '''Glyph'''
 | '''Yellow''' MC-04 MiniCAR-03 Volkswagen Beetle <br /> Red MC-04 MiniCAR-03 Volkswagen Beetle <br /> [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg Blue] MC-04 MiniCAR-03 Volkswagen Beetle
-| '''[http://www.cliffbee.com/reviews/clbee.php CHUG] Bumblebee''' <br /> TBD <br /> '''P:RID Hotshot'''
+| '''[http://www.cliffbee.com/reviews/clbee.php CHUG] Bumblebee''' <br /> TFTM Cliffjumper <br /> '''P:RID Hotshot'''
 | 
 |-
 | Gears <br /> Swerve

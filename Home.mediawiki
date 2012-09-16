@@ -1,7 +1,7 @@
 = Neo Pre-Transformers Character List Guide =
 
 {|
-!colspan=4|MicroMan
+!rowspan=4|MicroMan
 |
 |
 |

@@ -1,7 +1,7 @@
 = Neo Pre-Transformers Character List Guide =
 
 {|
-!rowspan=4|MicroMan
+!colspan=4|MicroMan
 |-
 | G1 Name
 | Pre-TF Name

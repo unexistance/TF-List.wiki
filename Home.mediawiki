@@ -107,11 +107,11 @@
 | '''Red''' MC-21 AM Radio <br /> Blue MC-21 AM Radio
 | '''[http://www.cliffbee.com/reviews/deviceblaster.php Device] Label Blaster''' <br /> FOC Voyager Soundwave
 | [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5760-mc-21-micro-change-radio-robot-temporary-display.html image]
-|-
 
+|-
 !colspan="4"|Diaclone
-
 |-
+
 ! G1 Name
 ! Pre-TF Name
 ! Neo Pre-TF
@@ -378,9 +378,9 @@
 | TBD
 |
 
-|}
-== Diaclone Jizai Gattai ==
-{|
+|-
+!colspan="4"|Diaclone Jizai Gattai
+|-
 
 ! G1 Name
 ! Pre-TF Name
@@ -513,9 +513,9 @@
 |
 |-
 
-|}
-== Takatoku ==
-{|
+|-
+!colspan="4"|Takatoku
+|-
 
 ! G1 Name
 ! Pre-TF Name
@@ -557,9 +557,10 @@
 | TBD
 | [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture3305-beetras.html image]
 
-|}
-== Misc ==
-{|
+|-
+!colspan="4"|Miscellaneous
+|-
+
 ! G1 Name
 ! Pre-TF Name
 ! Neo Pre-TF
@@ -580,9 +581,9 @@
 |  TBD
 | [http://tfwiki.net/wiki/Sky_Lynx_%28G1%29 tfwiki] [http://www.tfu.info/1986/Autobot/SkyLynx/skylynx.htm tfu]
 
-|}
-= TransTech / Alternity =
-{|
+|-
+!colspan="4"|TransTech / Alternity
+|-
 
 ! Name
 ! Alternate Mode
@@ -635,9 +636,9 @@
 |
 |-
 
-|}
-= Neo G1 - Autobots =
-{|
+|-
+!colspan="4"|Neo G1 - Autobots
+|-
 
 ! G1 Name
 ! Alternate Mode
@@ -865,9 +866,9 @@
 |
 |-
 
-|}
-= Neo G1 - Decepticons =
-{|
+|-
+!colspan="4"|Neo G1 - Decepticons
+|-
 
 ! G1 Name
 ! Alternate Mode

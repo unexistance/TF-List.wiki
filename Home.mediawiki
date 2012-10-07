@@ -10,18 +10,18 @@
 |-
 | Frenzy <br /> Rumble
 | Blue MC-01 Micross<br /> Red MC-01 Micross
-| MP-13 <br /> PE-01 FR / UN-20 FR
+| FOC Voy Soundwave / Soundblaster <br /> MP-15 Rumble
 | <br /> [http://www.microforever.com/MC10cassetteman.htm packaging]
 |-
-| '''Ravage'''<br />Howlback
-| '''Black''' MC-02 Jaguar <br /> Blue MC-02 Jaguar
-| '''[http://www.cliffbee.com/reviews/henkeiravage.php CHUG] Ravage''' <br /> MP-13
-|
+| Ravage<br />'''Howlback'''
+| Black MC-02 Jaguar <br /> Blue MC-02 Jaguar
+| MP-15 Ravage <br /> repainted '''[http://www.cliffbee.com/reviews/henkeiravage.php CHUG] Ravage'''
+| <br /> [http://tfwiki.net/wiki/Howlback tfwiki] [http://www.tfu.info/2005/Destron/Howlback/howlback.htm tfu]
 |-
-| '''Laserbeak''' <br /> Garboil
-| '''Black''' MC-03 Condor <br />Blue MC-03 Condor
-| '''CHUG Blockrock''' <br /> MP-13
-| [http://tfwiki.net/wiki/Laserbeak_%28G1%29 tfwiki] [http://www.tfu.info/1984/Decepticon/Laserbeak/laserbeak.htm tfu]
+| Laserbeak <br /> '''Garboil'''
+| Black MC-03 Condor <br />'''Blue''' MC-03 Condor
+| MP-13 <br /> repaint '''CHUG Blockrock'''
+| [http://tfwiki.net/wiki/Laserbeak_%28G1%29 tfwiki] [http://www.tfu.info/1984/Decepticon/Laserbeak/laserbeak.htm tfu]<br />[http://tfwiki.net/wiki/Garboil_%28G1%29 tfwiki] [http://www.tfu.info/2005/Destron/Garboil/garboil.htm tfu]
 |-
 | '''Cliffjumper''' <br /> Carrera <br /> Hubcap
 | '''Red''' MC-04 MiniCAR-01 Porsche 924 Turbo <br /> Blue MC-04 MiniCAR-01 Porsche 924 Turbo <br /> Yellow MC-04 MiniCAR-01 Porsche 924 Turbo

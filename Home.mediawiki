@@ -11,7 +11,7 @@
 | Frenzy <br /> Rumble
 | Blue MC-01 Micross<br /> Red MC-01 Micross
 | MP-13 <br /> PE-01 FR / UN-20 FR
-|
+| <br /> [http://www.microforever.com/MC10cassetteman.htm packaging]
 |-
 | '''Ravage'''<br />Howlback
 | '''Black''' MC-02 Jaguar <br /> Blue MC-02 Jaguar
@@ -86,7 +86,7 @@
 | Soundwave
 | MC-10 Cassette Man + Black-Red MC-01
 | MP-13 Soundwave
-|
+| [http://www.microforever.com/MC10cassetteman.htm packaging]
 |-
 | N/A
 | [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun08.jpg MC-11] Gun S&W 44Magnum

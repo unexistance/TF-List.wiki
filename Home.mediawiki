@@ -30,7 +30,7 @@
 |-
 | Bumper <br /> TBD <br /> [http://tfwiki.net/wiki/Sedan_%28Robocar%29 Sedan]
 | [http://www.cliffbee.com/reviews/bj.php Yellow] MC-04 MiniCAR-02 Mazda Familia 1500 XG <br /> [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg Red] MC-04 MiniCAR-02 Mazda Familia 1500 XG <br /> Blue MC-04 MiniCAR-02 Mazda Familia 1500 XG
-| TBD
+| TBD <br /> TBD <br /> TBD
 |
 |-
 | '''Bumblebee''' <br /> [http://tfwiki.net/wiki/Volks Volks] <br /> '''Glyph'''

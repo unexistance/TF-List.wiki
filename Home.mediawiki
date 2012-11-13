@@ -3,10 +3,10 @@
 {| class="wikitable"
 !colspan="4"|MicroMan
 |-
-| G1 Name
-| Pre-TF Name
-| Neo Pre-TF
-| Links
+| Generation One
+| Pre-G1
+| Neo-MicroMan
+| Notes
 |-
 | Frenzy <br /> Rumble
 | Blue MC-01 Micross<br /> Red MC-01 Micross
@@ -112,10 +112,10 @@
 !colspan="4"|Diaclone
 |-
 
-! G1 Name
-! Pre-TF Name
-! Neo Pre-TF
-! Links / Remarks
+! Generation One
+! Pre-G1
+! Neo-Diaclone
+! Notes
 |-
 
 | Twin twist
@@ -303,7 +303,7 @@
 | '''TFC 05'''
 |
 |-
-| Scavenger
+| '''Scavenger'''
 | Orange Construction [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA032 Power-Shovel]
 | TFC 01
 |
@@ -382,14 +382,14 @@
 !colspan="4"|Diaclone Jizai Gattai
 |-
 
-! G1 Name
-! Pre-TF Name
-! Neo Pre-TF
-! Links
+! Generation One
+! Pre-G1
+! Neo-Diaclone
+! Notes
 |-
 | Metroplex
 | City / Mobile Battle Station
-| TODO
+| TBD
 |
 |-
 |
@@ -399,27 +399,27 @@
 |-
 | Silverbolt
 | White Concorde SST - Aerialbots
-| TODO / TFC Uranus Project
+| TFC Uranos
 |
 |-
 | Air Raid
 | Black F-15C Eagle	- Aerialbots
-| TODO / TFC Uranus Project
+| TFC Uranos
 |
 |-
 | Fireflight
 | Red F-4B Phantom II - Aerialbots
-| TODO / TFC Uranus Project
+| TFC Uranos
 |
 |-
 | Skydive
 | Blue F-16C Fighting Falcon - Aerialbots
-| TODO / TFC Uranus Project
+| TFC Uranos
 |
 |-
 | Slingshot
 | White Sea AV-8B Harrier II VTOL - Aerialbots
-| TODO / TFC Uranus Project
+| TFC Uranos
 |
 |-
 |
@@ -429,27 +429,27 @@
 |-
 | Motormaster
 | Black Kenworth K100 Aerodyne			-   Stunticons
-| TODO
+| TBD | TFC?
 |
 |-
 | '''Drag Strip'''
 | Yellow Tyrrell P34 Six-Wheeler				-   Stunticons
-| '''CHUG Drag Strip'''
+| '''CHUG Drag Strip''' | TFC?
 |
 |-
 | Dead End
 | Maroon Porsche 928						-   Stunticons
-| TODO
+| TBD | TFC?
 |
 |-
 | Wildrider
 | Black Ferrari 308 GTB						-   Stunticons
-| TODO
+| TBD | TFC?
 |
 |-
 | Breakdown
 | White Lamborghini Countach				-   Stunticons
-| TODO
+| TBD | TFC?
 |
 |-
 |
@@ -459,27 +459,27 @@
 |-
 | Onslaught
 | Blue Anti Aircraft Truck						-   Combaticons
-| TODO
+| TBD | TFC?
 |
 |-
 | '''Brawl'''
 | Green Leopard 1 Tank						-   Combaticons
-| '''TFTM Leader Brawl'''
+| '''TFTM Leader Brawl''' | TFC?
 |
 |-
 | Blast Off
 | Black Space Shuttle						-   Combaticons
-| TODO
+| TBD | TFC?
 |
 |-
 | Swindle
 | Tan FMC XR311 Infantry Support			-   Combaticons
-| TODO / TFA Swindle
+| TBD / TFA Swindle | TFC?
 |
 |-
 | Vortex
 | Black SH-2G Super Seasprite Heli			-   Combaticons
-| TODO
+| TBD | TFC?
 |
 |-
 |
@@ -489,27 +489,27 @@
 |-
 | '''Hot Spot'''
 | Blue Fuso Fire Truck						-   Protectobots
-| '''RID Fire Convoy'''
+| '''RID Fire Convoy''' | TFC?
 |
 |-
 | Streetwise
 | Police Nissan 300ZX Turbo				-   Protectobots
-| TODO
+| TBD | TFC?
 |
 |-
 | '''Blades'''
 | Rescue Bell UH-1V Iroquois				-   Protectobots
-| '''CHUG Blades'''
+| '''CHUG Blades''' | TFC?
 |
 |-
 | Groove
 | Police Bike								-   Protectobots
-| TODO
+| TBD | TFC?
 |
 |-
 | First Aid
 | Ambulance Toyota Town Ace				-   Protectobots
-| TODO
+| TBD | TFC?
 |
 |-
 
@@ -517,10 +517,10 @@
 !colspan="4"|Takatoku
 |-
 
-! G1 Name
-! Pre-TF Name
-! Neo Pre-TF
-! [http://toyboxdx.com/datafiles/data/takatoku2/ Links]
+! Generation One
+! Pre-G1
+! Neo-Takatoku
+! [http://toyboxdx.com/datafiles/data/takatoku2/ Notes]
 |-
 | Jetfire
 | Red Macross Super Valkyrie VF-1S
@@ -561,10 +561,10 @@
 !colspan="4"|Miscellaneous
 |-
 
-! G1 Name
-! Pre-TF Name
-! Neo Pre-TF
-! Links
+! Generation One
+! Pre-G1
+! Neo-G1
+! Notes
 |-
 | '''Shockwave'''
 | [ToyCo http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture1101-toyco-astro-magnum.html] Astro Magnum
@@ -595,9 +595,9 @@
 | '''WW Titanium Optimus Prime'''
 | 
 |-
-| Megatronus
+| '''Megatronus'''
 | Cybertronian Tank
-| WW Titanium The Fallen
+| '''WW Titanium The Fallen'''
 | 
 |-
 | '''Convoy'''
@@ -640,9 +640,9 @@
 !colspan="4"|Neo G1 - Autobots
 |-
 
-! G1 Name
+! Generation One
 ! Alternate Mode
-! Neo G1 Figure
+! Neo-G1
 ! Links
 |-
 | Prima - Primes
@@ -702,7 +702,7 @@
 |-
 | Seaspray - Mini-Vehicle S02
 | Hovercraft
-| TBD
+| TBD / CHUG Seaspray
 |
 |-
 | '''Warpath''' - Mini-Vehicle S02
@@ -850,9 +850,9 @@
 | RID Brave Max
 |
 |-
-| Nightbeat - Headmasters
+| '''Nightbeat''' - Headmasters
 | Sports car
-| Energon Hot Shot
+| '''Energon Hot Shot'''
 |
 |-
 |
@@ -870,10 +870,10 @@
 !colspan="4"|Neo G1 - Decepticons
 |-
 
-! G1 Name
+! Generation One
 ! Alternate Mode
-! Neo G1 Figure
-! Links
+! Neo-G1
+! Notes
 |-
 
 | Megatron - Leader
@@ -928,17 +928,17 @@
 |-
 | Thrust - Seekers S02
 | Modified F-15 VTOL Red w/ Silver Wings [http://www.tf-1.com/articles/eurous/earlyjets/ejmystery1a.jpg pic]
-| TODO / iGear Coneheads
+| TBD / iGear Coneheads
 |
 |-
 | Dirge - Seekers S02
 | Modified F-15 Dark Blue w/ Gold Wings [http://www.tf-1.com/articles/eurous/earlyjets/ejmystery2a.jpg pic]
-| TODO / iGear Coneheads
+| TBD / iGear Coneheads
 |
 |-
 | Ramjet - Seekers S02
 | Modified F-15 Grey w/ Maroon Wings [http://www.tf-1.com/articles/eurous/earlyjets/ejmystery3a.jpg pic]
-| TODO / iGear Coneheads
+| TBD / iGear Coneheads
 |
 |-
 | '''Cyclonus''' - Jets S03
@@ -968,7 +968,7 @@
 |-
 | Trypticon
 | Batle-City / T-Rex
-| TODO / G1 Trypticon / Build
+| TBD / G1 Trypticon / Build
 |
 |-
 | Shrapnel - Electronic Warfare
@@ -1043,7 +1043,7 @@
 |-
 | 
 | 
-| TODO
+| TBD
 |
 |-
 

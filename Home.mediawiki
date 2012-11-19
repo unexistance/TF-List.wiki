@@ -200,7 +200,7 @@
 |-
 | '''Jazz''' <br /> Stepper
 | [http://www.tf-1.com/articles/pretf/joustrapor_template.html Racing] Car-14 Porsche 935 Turbo <br /> White Car-14 Porsche 935 Turbo
-| '''CHUG Jazz''' / TBD
+| '''CHUG Jazz''' <br /> TBD
 |
 |-
 | Sideswipe <br /> '''Tigertrack''' <br /> Deepcover
@@ -208,9 +208,9 @@
 | MP-12 <br /> '''DOTM Rally Sideswipe''' <br /> FOC Sideswipe
 |
 |-
-| Mirage <br /> N/A
+| '''Mirage''' <br /> N/A
 | [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish19.jpg Blue] Car-16 Ford F1 Ligier JS11 <br /> [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg Red] Ford F1 Ligier JS11
-| RM Mirage <br /> CHUG Mirage
+| '''RM Mirage''' <br /> '''CHUG Mirage'''
 |
 |-
 | '''Optimus Prime'''
@@ -598,7 +598,7 @@
 | '''Megatronus'''
 | Cybertronian Tank
 | '''WW Titanium The Fallen'''
-| 
+| [http://www.cliffbee.com/reviews/fallen.php review]
 |-
 | '''Convoy'''
 | A-01 Nissan GTR - Ultimate Metal Silver

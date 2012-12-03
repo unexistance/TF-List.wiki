@@ -593,12 +593,17 @@
 | '''Optronix'''
 | Cybertronian Truck
 | '''WW Titanium Optimus Prime'''
-| 
+| [http://www.cliffbee.com/reviews/prime6.php review]
 |-
 | '''Megatronus'''
 | Cybertronian Tank
 | '''WW Titanium The Fallen'''
 | [http://www.cliffbee.com/reviews/fallen.php review]
+|-
+| '''Cheetor''' 
+| Cheetah
+| '''Titanium Cheetor'''
+| [http://www.cliffbee.com/reviews/cheetor6.php review]
 |-
 | '''Convoy'''
 | A-01 Nissan GTR - Ultimate Metal Silver

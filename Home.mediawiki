@@ -1,5 +1,3 @@
-= Neo Pre-Transformers Character List Guide =
-
 {| class="wikitable"
 !colspan="4"|MicroMan
 |-

@@ -7,53 +7,53 @@
 | Notes
 |-
 | Frenzy <br /> Rumble
-| Blue MC-01 Micross <br /> Red MC-01 Micross
+| MC-01 Micross : BLUE <br /> MC-01 Micross : RED
 | FOC Blue Disk <br /> MP-15 Rumble
-| <br /> [http://www.microforever.com/MC10cassetteman.htm packaging]
+| <br /> [http://www.microforever.com/MC10cassetteman.htm MC-10 Packaging]
 |-
 | Ravage <br />'''Howlback'''
-| Black MC-02 Jaguar <br /> Blue MC-02 Jaguar
-| MP-15 Ravage <br /> repainted '''[http://www.cliffbee.com/reviews/henkeiravage.php CHUG] Ravage'''
-| <br /> [http://tfwiki.net/wiki/Howlback tfwiki] [http://www.tfu.info/2005/Destron/Howlback/howlback.htm tfu]
+| MC-02 Jaguar : BLACK <br /> MC-02 Jaguar : BLUE
+| MP-15 Ravage <br /> '''[http://www.cliffbee.com/reviews/henkeiravage.php CHUG] Ravage'''
+| 
 |-
 | Laserbeak <br /> '''Garboil'''
-| Black MC-03 Condor <br />'''Blue''' MC-03 Condor
-| MP-13 <br /> repaint '''CHUG Blockrock'''
-| [http://tfwiki.net/wiki/Laserbeak_%28G1%29 tfwiki] [http://www.tfu.info/1984/Decepticon/Laserbeak/laserbeak.htm tfu]<br />[http://tfwiki.net/wiki/Garboil_%28G1%29 tfwiki] [http://www.tfu.info/2005/Destron/Garboil/garboil.htm tfu]
+| MC-03 Condor : BLACK <br /> MC-03 Condor : '''BLUE'''
+| MP-13 <br /> '''CHUG Blockrock'''
+| Orange:Buzzsaw / Red:Laserbeak?
 |-
 | '''Cliffjumper''' <br /> Carrera <br /> Hubcap
-| '''Red''' MC-04 MiniCAR-01 Porsche 924 Turbo <br /> Blue MC-04 MiniCAR-01 Porsche 924 Turbo <br /> Yellow MC-04 MiniCAR-01 Porsche 924 Turbo
-| '''TF:P [http://collecting-toys.blogspot.com/2012/02/transformers-prime-first-edition.html Cliffjumper]''' <br /> TBD <br /> TBD
-| [http://tfwiki.net/wiki/Cliffjumper_%28G1%29 tfwiki] [http://www.tfu.info/1984/Autobot/Cliffjumper/cliffjumper.htm tfu]
+| MC-04 Porsche 924 Turbo : '''RED''' <br /> MC-04 Porsche 924 Turbo : BLUE <br /> MC-04 Porsche 924 Turbo : YELLOW
+| '''TF:P [http://collecting-toys.blogspot.com/2012/02/transformers-prime-first-edition.html Cliffjumper]''' <br /> Any BB Repaints? <br /> Any BB repaints?
+| 
 |-
-| Bumper <br /> TBD <br /> [http://tfwiki.net/wiki/Sedan_%28Robocar%29 Sedan]
-| [http://www.cliffbee.com/reviews/bj.php Yellow] MC-04 MiniCAR-02 Mazda Familia 1500 XG <br /> [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg Red] MC-04 MiniCAR-02 Mazda Familia 1500 XG <br /> Blue MC-04 MiniCAR-02 Mazda Familia 1500 XG
-| TBD <br /> TBD <br /> TBD
+| Cliffbee <br /> ... <br /> Bumper
+| MC-04 Mazda 323 : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg RED] <br /> MC-04 Mazda 323 : BLUE <br /> MC-04 Mazda 323 : [http://www.cliffbee.com/reviews/bj.php YELLOW]
+| ... / Any BB repaints <br /> ... / Any BB repaints <br /> ... / Any BB repaints
 |
 |-
-| '''Bumblebee''' <br /> [http://tfwiki.net/wiki/Volks Volks] <br /> '''Glyph'''
-| '''Yellow''' MC-04 MiniCAR-03 Volkswagen Beetle <br /> Red MC-04 MiniCAR-03 Volkswagen Beetle <br /> [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg Blue] MC-04 MiniCAR-03 Volkswagen Beetle
-| '''[http://www.cliffbee.com/reviews/clbee.php CHUG] Bumblebee''' <br /> TFTM Cliffjumper <br /> '''P:RID Hotshot'''
+| [http://tfwiki.net/wiki/Volks Volks] <br /> '''Glyph''' <br /> '''Bumblebee'''
+| MC-04 Volkswagen Beetle : RED <br /> MC-04 Volkswagen Beetle : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg BLUE] <br /> MC-04 Volkswagen Beetle : '''YELLOW'''
+| TFTM Cliffjumper <br /> '''P:RID Hotshot''' <br /> '''[http://www.cliffbee.com/reviews/clbee.php CHUG] Bumblebee''' 
 | 
 |-
 | Gears <br /> Swerve
-| Blue MC-04 MiniCAR-04 4WD Off-road <br /> Red MC-04 MiniCAR-04 4WD Off-road
-| TBD <br /> AM-17 Swerve
+| MC-04 4WD Off-road : BLUE <br /> MC-04 4WD Off-road : RED
+| TFTM Offroad Ironhide <br /> AM-17 Swerve
 |
 |-
 | '''Brawn'''
-| Green MC-04 MiniCAR-05 Land Rover Defender
+| MC-04 Land Rover Defender : GREEN
 | '''[http://www.cliffbee.com/reviews/rotfbrawn.php ROTF] Brawn'''
 |
 |-
 | Windcharger <br /> Tailgate
-| Red MC-04 MiniCAR-06 Pontiac Firebird TransAm <br /> White MC-04 MiniCAR-06 Pontiac Firebird TransAm
-| TBD <br /> TBD
+| MC-04 Pontiac Firebird TransAm : RED <br /> MC-04 Pontiac Firebird TransAm : WHITE
+| ... <br /> ...
 |
 |-
 | Huffer
-| Yellow MC-04 MiniCAR-07 COE Semi-Truck
-| TBD
+| MC-04 COE Semi-Truck : YELLOW
+| ...
 |
 |-
 | '''Reflector'''
@@ -61,24 +61,9 @@
 | '''PE-11 Scouting Force X'''
 |
 |-
-| N/A <br /> N/A <br /> N/A <br /> N/A
-| Gold MC-06 WatchRobo  <br /> Black MC-06 WatchRobo <br /> Blue MC-06 WatchRobo <br /> Metal MC-06 WatchRobo
-| Real Gear Meantime <br />TBD<br />TBD<br />TBD
-|
-|-
 | '''Browning''' <br /> N/A
 | Gold MC-07 Gun M1910 <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun05.jpg Black] MC-07 Gun M1910 
-| '''Legend Megatron''' <br /> TBD
-|
-|-
-| N/A
-| MC-08 Battlebike [http://www.microforever.com/MC08&MC09.htm HG90]
-| TBD
-|
-|-
-| N/A
-| MC-09 Heli [http://www.microforever.com/MC08&MC09.htm XL120]
-| TBD
+| '''Legend Megatron''' <br /> ...
 |
 |-
 | Soundwave
@@ -88,17 +73,17 @@
 |-
 | N/A
 | [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun08.jpg MC-11] Gun S&W 44Magnum
-| TBD
+| ...
 |
 |-
 | '''Megatron''' <br /> N/A <br /> N/A
 | Gray MC-12 Gun Walther P-38 <br /> Black MC-12 Gun Walther P-38 <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 U.N.C.L.E
-| '''[http://www.cliffbee.com/reviews/animleadermegatron.php TFA] Leader Megatron''' <br /> MP 2.0 <br /> TBD
+| '''[http://www.cliffbee.com/reviews/animleadermegatron.php TFA] Leader Megatron''' <br /> MP 2.0 <br /> ...
 | [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun11.jpg image]
 |-
 | Magnificus <br /> '''Perceptor'''
 | [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5591-mc-20-micro-scope-final-display.html Black] MC-20 Microscope <br /> Red MC-20 Microscope
-| TBD <br /> '''[http://www.cliffbee.com/reviews/genperceptor.php CHUG] Perceptor'''
+| ... <br /> '''[http://www.cliffbee.com/reviews/genperceptor.php CHUG] Perceptor'''
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-microman-microchange-picture5591-mc-20-micro-scope-final-display.html image]
 
 |-
@@ -128,12 +113,12 @@
 |-
 | '''Sunstreaker'''
 | [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg Red] Car-01 Countach LP500S Super Tuning (1978 MicroMan Cosmo Countach)
-| TBD / '''ROTF Sideswipe''' / CHUG Sunstreaker / FOC Sideswipe
+| ... / '''ROTF Sideswipe''' / CHUG Sunstreaker / FOC Sideswipe
 | Head is super-important
 |-
 | '''Ironhide''' <br /> N/A
 | [http://www.toyarchive.com/Diaclone/Diakron/DK2.html Black] Car-02 Nissan Onebox Van <br /> [http://www.ntfa.net/forums/lofiversion/index.php?t5081.html Red] Car-02 Nissan Onebox Van
-| '''Recon Ironhide''' <br /> TBD
+| '''Recon Ironhide''' <br /> ...
 |
 |-
 | '''Spinout'''
@@ -148,32 +133,32 @@
 |-
 | '''Trailbreaker''' <br />N/A<br />N/A
 | [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg Black] Car-05 Toyota Hilux 4WD <br /> [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg Blue] Car-05 Toyota Hilux 4WD<br /> [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia24.jpg Yellow] Car-05 Toyota Hilux 4WD
-| '''TFA Ratchet''' <br /> HeadRobots Big Road <br /> TBD
+| '''TFA Ratchet''' <br /> HeadRobots Big Road <br /> ...
 |
 |-
 | Crosscut <br /> N/A
 | [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin020.jpg Silver] Car-06 Honda City R <br /> [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5747-honda-city-r-sticker-sunroof-variants.html Red] Car-06 Honda City R
-| TBD <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia45.jpg TBD]
+| ... <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia45.jpg ...]
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README]
 |-
 | '''Bluestreak''' <br /> N/A
 | [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia18.jpg Blue]+Black-hood Car-07 Nissan 280ZX <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg Silver]+Black-hood Car-07 Nissan 280ZX
-| Cybertron Hot Shot re-color <br /> TBD
+| Cybertron Hot Shot re-color <br /> ...
 | [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA001 image]
 |-
 | N/A<br />N/A<br />'''Hoist'''
 | [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg Red] Car-08 Toyota Hilux Wrecker <br /> '''[http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg Blue]''' Car-08 Toyota Hilux Wrecker <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign5.jpg Green] Car-08 Toyota Hilux Wrecker
-| TBD <br /> '''TFTM Longarm''' <br /> RID [http://tfwiki.net/wiki/Hoist_%28G1%29#Universe_.282003.29 X-Brawn]
+| ... <br /> '''TFTM Longarm''' <br /> RID [http://tfwiki.net/wiki/Hoist_%28G1%29#Universe_.282003.29 X-Brawn]
 |
 |-
 | '''Skidz''' <br /> N/A <br />N/A
-| '''Blue''' Car-09 Honda City Turbo <br /> [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 Black] Car-09 Honda City Turbo <br /> Red Car-09 Honda City Turbo
-| '''Energon Towline''' <br /> [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg TBD]<br />TBD
+| Car-09 Honda City Hyper Turbo : BLUE <br /> Car-09 Honda City Hyper Turbo : [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 BLACK] <br /> Car-09 Honda City Hyper Turbo : RED
+| '''Energon Towline''' <br /> [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg ...]<br />...
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README]
 |-
 | '''Inferno''' <br /> Artfire
 | [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish27.jpg Red]-cab Car-10 Mitsubishi Fuso Firetruck <br /> White-cab Car-10 Mitsubishi Fuso Firetruck
-| '''CHUG Inferno''' <br /> TBD
+| '''CHUG Inferno''' <br /> ...
 | [http://tfwiki.net/wiki/Inferno_%28G1%29 tfwiki]
 |-
 | Smokescreen
@@ -183,17 +168,17 @@
 |-
 | '''Hound''' <br /> Detritus
 | [http://www.tf-1.com/articles/pretf/joustrajeep_template.html Green] Car-12 Astron 2000 J59 Jeep <br /> Desert Car-12 Astron 2000 J59 Jeep
-| '''CHUG Hound''' <br /> TBD
+| '''CHUG Hound''' <br /> ...
 |
 |-
 | Prowl
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia40.jpg Police] Car-13 Nissan 280ZX
-| TBD / CHUG Prowl
+| ... / CHUG Prowl
 |
 |-
 | '''Jazz''' <br /> Stepper
 | [http://www.tf-1.com/articles/pretf/joustrapor_template.html Racing] Car-14 Porsche 935 Turbo <br /> White Car-14 Porsche 935 Turbo
-| '''CHUG Jazz''' <br /> TBD
+| '''CHUG Jazz''' <br /> ...
 |
 |-
 | Sideswipe <br /> '''Tigertrack''' <br /> Deepcover
@@ -218,17 +203,17 @@
 |-
 | Clampdown <br /> '''Red Alert'''
 | [http://www.tf-1.com/articles/pretf/policeswipe_template.html Police] Car-19 New Countach <br /> [http://www.tf-1.com/articles/pretf/policeswipe_template.html Fire]-chief New Countach
-| TBD <br /> '''Cybertron Red Alert''' repaint
+| ... <br /> '''Cybertron Red Alert''' repaint
 | Police Sideswipe <br /> Fire-Chief Sideswipe
 |-
 | '''Grapple''' <br /> Roadhauler
 | [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish15.jpg Yellow] Car-20 Mitsubishi Fuso Crane <br /> Green Car-20 Mitsubishi Fuso Crane
-| '''[http://www.cliffbee.com/reviews/grappel.php CHUG] Grapple''' <br /> TBD
+| '''[http://www.cliffbee.com/reviews/grappel.php CHUG] Grapple''' <br /> ...
 |
 |-
 | Road Rage <br /> N/A <br /> Tracks
 | [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall16.jpg Red] Car-21 Corvette Stingray <br /> [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] Car-21 Corvette Stingray <br /> Blue Car-21 Corvette Stingray
-| CHUG Tracks <br /> TBD <br /> TBD
+| CHUG Tracks <br /> ... <br /> ...
 |
 |-
 | Ultra Magnus
@@ -243,17 +228,17 @@
 |-
 | Camshaft
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother15.jpg Grey] Doublechanger Mazda Savanna RX-7
-| TBD
+| ...
 | [http://www.tfu.info/1985/Autobot/Camshaft/camshaft.htm tfu]
 |-
 | Overdrive
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother24.jpg Red] Doublechanger Ferrari BB Diablo
-| TBD
+| ...
 | [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm tfu]
 |-
 | Downshift
 | White Doublechanger Toyota Celica XX(Supra)
-| TBD
+| ...
 | [http://www.tfu.info/1985/Autobot/Downshift/downshift.htm tfu]
 |-
 |
@@ -268,22 +253,22 @@
 |-
 | Slag
 | Dinosaur Robo [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA013a Triceratops]
-| TBD
+| ...
 |
 |-
 | Sludge
 | Dino Brontosaurus
-| TBD
+| ...
 |
 |-
 | Snarl
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother7.jpg Dino] Stegosaurus
-| TBD
+| ...
 |
 |-
 | Swoop
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother6.jpg Dino] Pteranodon
-| TBD
+| ...
 |
 |-
 |
@@ -363,12 +348,12 @@
 |-
 | Overcharge
 | [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin036.jpg Triplechanger] Jet-Type White MiG-25 / Green Mitsubishi Type 74 tank
-| TBD
+| ...
 |
 |-
 | N/A
 | [http://diaclone.net/orid/diatri/d092.html Triplechanger] Heli-Type
-| TBD
+| ...
 |
 
 |-
@@ -382,7 +367,7 @@
 |-
 | Metroplex
 | City / Mobile Battle Station
-| TBD
+| ...
 |
 |-
 |
@@ -422,7 +407,7 @@
 |-
 | Motormaster
 | Black Kenworth K100 Aerodyne			-   Stunticons
-| TBD | TFC?
+| ... | TFC?
 |
 |-
 | '''Drag Strip'''
@@ -432,17 +417,17 @@
 |-
 | Dead End
 | Maroon Porsche 928						-   Stunticons
-| TBD | TFC?
+| ... | TFC?
 |
 |-
 | Wildrider
 | Black Ferrari 308 GTB						-   Stunticons
-| TBD | TFC?
+| ... | TFC?
 |
 |-
 | Breakdown
 | White Lamborghini Countach				-   Stunticons
-| TBD | TFC?
+| ... | TFC?
 |
 |-
 |
@@ -452,7 +437,7 @@
 |-
 | Onslaught
 | Blue Anti Aircraft Truck						-   Combaticons
-| TBD | TFC?
+| ... | TFC?
 |
 |-
 | '''Brawl'''
@@ -462,17 +447,17 @@
 |-
 | Blast Off
 | Black Space Shuttle						-   Combaticons
-| TBD | TFC?
+| ... | TFC?
 |
 |-
 | Swindle
 | Tan FMC XR311 Infantry Support			-   Combaticons
-| TBD / TFA Swindle | TFC?
+| ... / TFA Swindle | TFC?
 |
 |-
 | Vortex
 | Black SH-2G Super Seasprite Heli			-   Combaticons
-| TBD | TFC?
+| ... | TFC?
 |
 |-
 |
@@ -487,7 +472,7 @@
 |-
 | Streetwise
 | Police Nissan 300ZX Turbo				-   Protectobots
-| TBD | TFC?
+| ... | TFC?
 |
 |-
 | '''Blades'''
@@ -497,12 +482,12 @@
 |-
 | Groove
 | Police Bike								-   Protectobots
-| TBD | TFC?
+| ... | TFC?
 |
 |-
 | First Aid
 | Ambulance Toyota Town Ace				-   Protectobots
-| TBD | TFC?
+| ... | TFC?
 |
 |-
 
@@ -537,17 +522,17 @@
 |-
 | Chop Shop
 | Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/gugalattacker.jpg Beet-Gugal]
-| TBD / FOC Insecticon / [http://www.sector70.com/forum/photo.aspx?albumid=2946&apage=1&asort=6 custom] / FP Armored Battalion
+| ... / FOC Insecticon / [http://www.sector70.com/forum/photo.aspx?albumid=2946&apage=1&asort=6 custom] / FP Armored Battalion
 | [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture3305-beetras.html image]
 |-
 | Ransack
 | Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/vadam.jpg Beet-Vadam]
-| TBD / FOC Insecticon / [http://www.sector70.com/forum/photo.aspx?albumid=2945&apage=1&asort=6 custom] / FP Armored Battalion
+| ... / FOC Insecticon / [http://www.sector70.com/forum/photo.aspx?albumid=2945&apage=1&asort=6 custom] / FP Armored Battalion
 |
 |-
 | Venom
 | Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/zegunaattacker.jpg Beet-Zaguna]
-| TBD / FP Armored Battalion
+| ... / FP Armored Battalion
 | [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture3305-beetras.html image]
 
 |-
@@ -566,12 +551,12 @@
 |-
 | Omega Supreme
 | Toybox Mechabot-1
-|  TBD
+|  ...
 | [http://tfwiki.net/wiki/Omega_Supreme_%28G1%29 tfwiki] [http://www.tfu.info/1985/Autobot/OmegaSupreme/OmegaSupreme.htm tfu]
 |-
 | Sky Lynx
 | Toybox unknown
-|  TBD
+|  ...
 | [http://tfwiki.net/wiki/Sky_Lynx_%28G1%29 tfwiki] [http://www.tfu.info/1986/Autobot/SkyLynx/skylynx.htm tfu]
 
 |-
@@ -690,27 +675,27 @@
 |-
 | Cosmos - Mini-Vehicle S02
 | UFO
-| TBD
+| ...
 |
 |-
 | '''Powerglide''' - Mini-Vehicle S02
 | A-10 Thunderbolt II
-| '''DOTM Powerglide''' / TBD
+| '''DOTM Powerglide''' / ...
 |
 |-
 | Seaspray - Mini-Vehicle S02
 | Hovercraft
-| TBD / CHUG Seaspray
+| ... / CHUG Seaspray
 |
 |-
 | '''Warpath''' - Mini-Vehicle S02
 | M551 Sheridan Tank
-| '''CHUG Legend Warpath''' / TBD
+| '''CHUG Legend Warpath''' / ...
 |
 |-
 | '''Wheelie''' - Mini-Vehicles S03
 | Cybertronian Car
-| '''CHUG Legend Wheelie''' / TBD
+| '''CHUG Legend Wheelie''' / ...
 |
 |-
 | Dinobots
@@ -745,7 +730,7 @@
 |-
 | Elita-One - Fembot Commander
 | Cybertronian Car Pink
-| TBD
+| ...
 |
 |-
 | '''Chromia''' - Fembot
@@ -755,12 +740,12 @@
 |-
 | Firestar - Fembot
 | Cybertronian Pickup Red
-| TBD
+| ...
 |
 |-
 | Moonracer - Fembot
 | Cybertronian Car Green
-| TBD
+| ...
 |
 |-
 | '''Arcee''' - Fembot
@@ -840,7 +825,7 @@
 |-
 | Sandstorm - Triple-Changer
 | Dune Buggy / Sikorsky S-61
-| TBD
+| ...
 |
 |-
 | Fortress Maximus - Headmasters
@@ -855,12 +840,12 @@
 |-
 |
 |
-| TBD
+| ...
 |
 |-
 |
 |
-| TBD
+| ...
 |
 |-
 
@@ -891,7 +876,7 @@
 |-
 | Lord Straxus - Polyhex Governor
 | Mobile Cannon
-| TBD
+| ...
 |
 |-
 | '''Battle Black Convoy''' - Tanker Truck
@@ -916,27 +901,27 @@
 |-
 | Sunstorm - Seekers S01
 | F-15 Eagle Yellow
-| TBD
+| ...
 |
 |-
 | Acid Storm - Seekers S01
 | F-15 Eagle Dark Green
-| TBD
+| ...
 |
 |-
 | Thrust - Seekers S02
 | Modified F-15 VTOL Red w/ Silver Wings [http://www.tf-1.com/articles/eurous/earlyjets/ejmystery1a.jpg pic]
-| TBD / iGear Coneheads
+| ... / iGear Coneheads
 |
 |-
 | Dirge - Seekers S02
 | Modified F-15 Dark Blue w/ Gold Wings [http://www.tf-1.com/articles/eurous/earlyjets/ejmystery2a.jpg pic]
-| TBD / iGear Coneheads
+| ... / iGear Coneheads
 |
 |-
 | Ramjet - Seekers S02
 | Modified F-15 Grey w/ Maroon Wings [http://www.tf-1.com/articles/eurous/earlyjets/ejmystery3a.jpg pic]
-| TBD / iGear Coneheads
+| ... / iGear Coneheads
 |
 |-
 | '''Cyclonus''' - Jets S03
@@ -961,12 +946,12 @@
 |-
 | Nightbird - Ninja Drone
 | Human-built Ninja-bot
-| TBD
+| ...
 |
 |-
 | Trypticon
 | Batle-City / T-Rex
-| TBD / G1 Trypticon / Build
+| ... / G1 Trypticon / Build
 |
 |-
 | Shrapnel - Electronic Warfare
@@ -1001,7 +986,7 @@
 |-
 | Blitzwing - Triple-Changers
 | MiG-25 Jet / Type-74 Battle Tank
-| TBD
+| ...
 |
 |-
 | '''Astrotrain''' - Triple-Changers
@@ -1011,7 +996,7 @@
 |-
 | Octane - Triple-Changers
 | Tank Truck / KC-135 Stratotanker
-| TBD
+| ...
 |
 |-
 | Sixshot - Six-Changer
@@ -1021,7 +1006,7 @@
 |-
 | Blitzwing - Triple-Changers
 | MiG-25 Jet / Type-74 Battle Tank
-| TBD
+| ...
 |
 |-
 | '''Runamuck''' - Battlechargers
@@ -1041,7 +1026,7 @@
 |-
 | 
 | 
-| TBD
+| ...
 |
 |-
 

@@ -38,7 +38,7 @@
 |-
 | Gears <br /> '''Swerve'''
 | MC-04 4WD Off-road : BLUE <br /> MC-04 4WD Off-road : RED
-| TFTM Offroad Ironhide <br /> AM-17 Swerve
+| TFTM Offroad Ironhide <br /> AM-17 '''Swerve'''
 |
 |-
 | '''Brawn'''
@@ -71,14 +71,14 @@
 | MP-13 Soundwave
 | [http://www.microforever.com/MC10cassetteman.htm packaging]
 |-
-| '''Megatron''' <br /> N/A <br /> N/A
-| Gray MC-12 Gun Walther P-38 <br /> Black MC-12 Gun Walther P-38 <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 U.N.C.L.E
+| '''Megatron'''
+| MC-12 Gun Walther P-38 : GRAY <br /> MC-12 Gun Walther P-38 : BLACK <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 U.N.C.L.E
 | '''[http://www.cliffbee.com/reviews/animleadermegatron.php TFA] Leader Megatron''' <br /> MP 2.0 <br /> ...
 | [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun11.jpg image]
 |-
 | Magnificus <br /> '''Perceptor'''
-| [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5591-mc-20-micro-scope-final-display.html Black] MC-20 Microscope <br /> Red MC-20 Microscope
-| ... <br /> '''[http://www.cliffbee.com/reviews/genperceptor.php CHUG] Perceptor'''
+| MC-20 Microscope : [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5591-mc-20-micro-scope-final-display.html BLACK] <br /> MC-20 Microscope : RED
+| ... / G1 Magnificus <br /> '''[http://www.cliffbee.com/reviews/genperceptor.php CHUG] Perceptor'''
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-microman-microchange-picture5591-mc-20-micro-scope-final-display.html image]
 
 |-
@@ -92,87 +92,87 @@
 |-
 
 | Twin twist <br /> Topspin
-| Baku-Ten Tank-Type <br /> Baku-Ten Jet Type
+| Baku-Ten Attack-Robo Drill-Type <br /> Baku-Ten Jet-Type
 | [http://cdn.tfw2005.com/transformers-news/attach/3/9/4/7/1/TRANSFORMERS_Generations_TwinTwist_VH_1342235963.jpg FOC] TwinTwist <br /> [http://cdn.tfw2005.com/transformers-news/attach/3/9/4/7/1/TRANSFORMERS_Generations_TopSpin_VH_1342235963.jpg FOC] Top Spin
-| Attack Robo
+| [http://diaclone.net/orid/diabaku/d059.html diaclone.net] <br /> [http://diaclone.net/orid/diabaku/d058.html diaclone.net]
 |-
 | '''Sunstreaker'''
 | Car-01 Countach LP500S Super Tuning : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg RED]
-| ... / '''Sidearm Sideswipe (Deluxe, 2011)'''
+| ... / ROTF Swerve (Deluxe, 2009)
 | Head is super-important / 1978 MicroMan Cosmo Countach
 |-
 | '''Ironhide'''
-| Car-02 Nissan Onebox Van : [http://www.toyarchive.com/Diaclone/Diakron/DK2.html BLACK]
+| Car-02 Onebox Cherry Vanette : [http://www.toyarchive.com/Diaclone/Diakron/DK2.html BLACK]
 | '''Recon Ironhide (Voyager, 2009)''' <br />
 |
 |-
 | '''Spinout'''
-| [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia19.jpg Police] Car-03 Countach
+| Car-03 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia19.jpg PATROL]
 | ... / '''RID [http://www.cliffbee.com/reviews/machalert.php Prowl]'''
 | Police Car-01 Sunstreaker
 |-
 | '''Ratchet'''
-| Ambulance Car-04 Nissan Onebox Van
+| Car-04 Onebox : AMBULANCE
 | iGear PP-05M
 | [http://www.tf-1.com/articles/pretf/joustraamb/jambDia1.jpg box] [http://www.tf-1.com/articles/pretf/joustraamb/jambDia2.jpg content]
 |-
 | '''Trailbreaker''' <br /> N/A <br /> N/A
-| Car-05 Toyota Hilux 4WD : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLACK] <br /> Car-05 Toyota Hilux 4WD : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLUE] <br />  Car-05 Toyota Hilux 4WD : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia24.jpg YELLOW]
+| Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLACK] <br /> Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLUE] <br />  Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia24.jpg YELLOW]
 | '''TFA Ratchet''' <br /> HeadRobots Big Road <br /> ...
 |
 |-
 | Crosscut <br /> N/A
-| Car-06 Honda City R : SILVER <br /> Car-06 Honda City R : [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5747-honda-city-r-sticker-sunroof-variants.html RED]
+| Car-06 Honda City-R : SILVER <br /> Car-06 Honda City-R : [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5747-honda-city-r-sticker-sunroof-variants.html RED]
 | ... <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia45.jpg ...]
-| [http://tfwiki.net/w2/images2/4/4f/DiacloneSkids.jpg image]
+| [http://diaclone.net/orid/dia041/index.html diaclone.net]
 |-
 | '''Bluestreak''' <br /> N/A
-| [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia18.jpg Blue]+Black-hood Car-07 Nissan 280ZX <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg Silver]+Black-hood Car-07 Nissan 280ZX
+| Car-07 FairladyZ 280Z TBar Roof: BLUE <br /> Car-07 FairladyZ 280Z TBar Roof : [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg SILVER]
 | Cybertron Hot Shot re-color <br /> ...
-| [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA001 image]
+| [http://diaclone.net/orid/dia042/index.html diaclone.net] [http://1.bp.blogspot.com/-CeHxsxcth9A/Tc4PqnhGyzI/AAAAAAAAFTA/YYJU2HN5DGU/s1600/P1060858.jpg box]
 |-
-| N/A<br />N/A<br />'''Hoist'''
-| [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg Red] Car-08 Toyota Hilux Wrecker <br /> '''[http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg Blue]''' Car-08 Toyota Hilux Wrecker <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign5.jpg Green] Car-08 Toyota Hilux Wrecker
+| ... <br /> ... <br />'''Hoist'''
+| Car-08 4WD Hilux Wrecker Type : [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg RED] <br /> Car-08 4WD Hilux Wrecker Type : '''[http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg BLUE]''' <br /> Car-08 4WD Hilux Wrecker Type : [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign5.jpg GREEN]
 | ... <br /> '''TFTM Longarm''' <br /> RID [http://tfwiki.net/wiki/Hoist_%28G1%29#Universe_.282003.29 X-Brawn]
-|
+| [http://diaclone.net/orid/dia043/index.html diaclone.net]
 |-
 | '''Skidz''' <br /> N/A <br />N/A
-| Car-09 Honda City Hyper Turbo : BLUE <br /> Car-09 Honda City Hyper Turbo : [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 BLACK] <br /> Car-09 Honda City Hyper Turbo : RED
+| Car-09 City Hyper Turbo : BLUE <br /> Car-09 City Hyper Turbo : [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 BLACK] <br /> Car-09 City Hyper Turbo : RED
 | '''Energon Towline''' <br /> [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg ...]<br />...
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README]
 |-
-| '''Inferno''' <br /> Artfire
-| [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish27.jpg Red]-cab Car-10 Mitsubishi Fuso Firetruck <br /> White-cab Car-10 Mitsubishi Fuso Firetruck
-| '''CHUG Inferno''' <br /> ...
-| [http://tfwiki.net/wiki/Inferno_%28G1%29 tfwiki]
+| '''Inferno'''
+| Car-10 Fire Truck Long Ladder Type : [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish27.jpg RED]
+| '''CHUG Inferno'''
+| [http://diaclone.net/orid/dia045/index.html diaclone.net]
 |-
-| Smokescreen
-| [http://www.tf-1.com/articles/pretf/smokesample/smokedia2.jpg Racing] Car-11 Nissan Fairlady 280ZX Turbo
+| '''Smokescreen'''
+| Car-11 FairladyZ [http://www.tf-1.com/articles/pretf/smokesample/smokedia2.jpg Racing]-Type 280ZX Turbo
 | Cybertron Smokescreen
-|
+| Electramotive Racing #83 by Don Devendorf
 |-
 | '''Hound''' <br /> Detritus
-| [http://www.tf-1.com/articles/pretf/joustrajeep_template.html Green] Car-12 Astron 2000 J59 Jeep <br /> Desert Car-12 Astron 2000 J59 Jeep
+| Car-12 J59 Jeep : [http://www.tf-1.com/articles/pretf/joustrajeep_template.html GREEN] <br /> Car-12 J59 Jeep : DESERT
 | '''CHUG Hound''' <br /> ...
-|
+| Model : Astron 2000 J59 <br /> [http://diaclone.net/orid/dia047/index.html diaclone.net]
 |-
 | Prowl
-| [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia40.jpg Police] Car-13 Nissan 280ZX
+| Car-13 [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia40.jpg Police] Car FairladyZ
 | ... / CHUG Prowl
 |
 |-
-| '''Jazz''' <br /> Stepper
-| [http://www.tf-1.com/articles/pretf/joustrapor_template.html Racing] Car-14 Porsche 935 Turbo <br /> White Car-14 Porsche 935 Turbo
-| '''CHUG Jazz''' <br /> ...
+| '''Jazz'''
+| [http://www.tf-1.com/articles/pretf/joustrapor_template.html Racing] Car-14 Porsche 935 Turbo
+| CHUG Jazz
 |
 |-
 | Sideswipe <br /> '''Tigertrack''' <br /> Deepcover
-| Red Car-15 New Countach LP500S <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin026.jpg Yellow] Car-15 New Countach LP500S <br /> [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg Black] Car-15 New Countach LP500S
-| MP-12 <br /> '''DOTM Rally Sideswipe''' <br /> FOC Sideswipe
-|<br /><br />[http://www.tfw2005.com/boards/radicons-customs/720390-diaclone-masterpiece-mp-12-deep-cover.html mp-12 repaints]
+| Car-15 Countach LP500S : RED <br /> Car-15 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin026.jpg YELLOW] <br /> Car-15 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg BLACK]
+| MP-12 <br /> '''DOTM Sidearm Sideswipe (Deluxe, 2011)''' <br /> ...
+| [http://diaclone.net/orid/dia050/index.html diaclone.net] <br /><br />[http://www.tfw2005.com/boards/radicons-customs/720390-diaclone-masterpiece-mp-12-deep-cover.html mp-12] 
 |-
-| '''Mirage''' <br /> N/A
-| [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish19.jpg Blue] Car-16 Ford F1 Ligier JS11 <br /> [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg Red] Ford F1 Ligier JS11
+| '''Mirage''' <br /> '''...'''
+| Car-16 Ligier JS11 F-1 : [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish19.jpg BLUE] <br /> Car-16 Ligier JS11 F-1 : [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg RED]
 | '''RM Mirage''' <br /> '''CHUG Mirage'''
 |
 |-

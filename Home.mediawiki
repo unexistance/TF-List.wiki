@@ -36,7 +36,7 @@
 | TFTM Cliffjumper <br /> '''P:RID Hotshot''' <br /> '''[http://www.cliffbee.com/reviews/clbee.php CHUG] Bumblebee''' 
 | 
 |-
-| Gears <br /> Swerve
+| Gears <br /> '''Swerve'''
 | MC-04 4WD Off-road : BLUE <br /> MC-04 4WD Off-road : RED
 | TFTM Offroad Ironhide <br /> AM-17 Swerve
 |
@@ -97,13 +97,13 @@
 | Attack Robo
 |-
 | '''Sunstreaker'''
-| [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg Red] Car-01 Countach LP500S Super Tuning (1978 MicroMan Cosmo Countach)
+| Car-01 Countach LP500S Super Tuning : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg RED]
 | ... / '''Sidearm Sideswipe (Deluxe, 2011)'''
-| Head is super-important
+| Head is super-important / 1978 MicroMan Cosmo Countach
 |-
-| '''Ironhide''' <br /> N/A
-| [http://www.toyarchive.com/Diaclone/Diakron/DK2.html Black] Car-02 Nissan Onebox Van <br /> [http://www.ntfa.net/forums/lofiversion/index.php?t5081.html Red] Car-02 Nissan Onebox Van
-| '''Recon Ironhide''' <br /> ...
+| '''Ironhide'''
+| Car-02 Nissan Onebox Van : [http://www.toyarchive.com/Diaclone/Diakron/DK2.html BLACK]
+| '''Recon Ironhide (Voyager, 2009)''' <br />
 |
 |-
 | '''Spinout'''
@@ -114,7 +114,7 @@
 | '''Ratchet'''
 | Ambulance Car-04 Nissan Onebox Van
 | iGear PP-05M
-|
+| [http://www.tf-1.com/articles/pretf/joustraamb/jambDia1.jpg box] [http://www.tf-1.com/articles/pretf/joustraamb/jambDia2.jpg content]
 |-
 | '''Trailbreaker''' <br /> N/A <br /> N/A
 | Car-05 Toyota Hilux 4WD : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLACK] <br /> Car-05 Toyota Hilux 4WD : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLUE] <br />  Car-05 Toyota Hilux 4WD : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia24.jpg YELLOW]
@@ -219,7 +219,7 @@
 | Overdrive
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother24.jpg Red] Doublechanger Ferrari BB Diablo
 | ...
-| [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm tfu]
+| [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm tfu] [http://www.tf-1.com/articles/pretf/ferraribb_template.html tf-1]
 |-
 | Downshift
 | White Doublechanger Toyota Celica XX(Supra)

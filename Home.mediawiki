@@ -17,7 +17,7 @@
 | 
 |-
 | Laserbeak <br /> '''Garboil'''
-| MC-03 Condor : BLACK <br /> MC-03 Condor : '''BLUE'''
+| MC-03 Condor : BLACK <br /> MC-03 Condor : BLUE
 | MP-13 <br /> '''CHUG Blockrock'''
 | Orange:Buzzsaw / Red:Laserbeak?
 |-
@@ -177,34 +177,34 @@
 |
 |-
 | '''Optimus Prime'''
-| Red-cab Car-17 [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign23.jpg Battle] [http://www.tfw2005.com/boards/members/shakira-70141-albums-tfw-members-diaclone-s-pre-tf-s-picture1508-bens-battle-convoy-2.jpg Convoy] Freightliner FL86 COE
+| Car-17 [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign23.jpg Battle] [http://www.tfw2005.com/boards/members/shakira-70141-albums-tfw-members-diaclone-s-pre-tf-s-picture1508-bens-battle-convoy-2.jpg Convoy]
 | '''MP-10 Convoy [http://www.bilibala.me/2012/02/13/transformer-masterpiece-mp10-optimus-prime/ 2.0]'''
-| 
+| model : Freightliner FL86 COE
 |-
-| '''Wheeljack''' <br /> '''Marlboor''' <br /> '''Slicer'''
-| [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA023 Rally] Car-18 Lancia Stratos Turbo <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboro] Car-18 Lancia Stratos Turbo <br /> Blue Car-18 Lancia Stratos Turbo
-| '''[http://www.cliffbee.com/reviews/genwheeljack.php CHUG] Wheeljack''' <br /> '''[http://www.cooksux.com/2012/03/13/tfprid_wheeljack/ TF:P] Wheeljack''' <br /> '''Energon Wheeljack'''
-|
+| '''Wheeljack''' <br /> '''Marlboor'''
+| Car-18 Lancia Stratos Turbo : Rally <br /> Car-18 Lancia Stratos Turbo : [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboro]
+| '''[http://www.cliffbee.com/reviews/genwheeljack.php CHUG] Wheeljack''' <br /> '''[http://www.cooksux.com/2012/03/13/tfprid_wheeljack/ TF:P] Wheeljack'''
+| 539 <br /> 598 / samurai-head
 |-
-| Clampdown <br /> '''Red Alert'''
-| [http://www.tf-1.com/articles/pretf/policeswipe_template.html Police] Car-19 New Countach <br /> [http://www.tf-1.com/articles/pretf/policeswipe_template.html Fire]-chief New Countach
-| ... <br /> '''Cybertron Red Alert''' repaint
-| Police Sideswipe <br /> Fire-Chief Sideswipe
+| '''[http://tfwiki.net/wiki/Clamp_Down Clampdown]'''
+| Car-19 New Countach LP500S : [http://www.tf-1.com/articles/pretf/policeswipe_template.html Police]
+| ... / '''Cybertron Red Alert'''
+| Sideswipe : PATROL
 |-
-| '''Grapple''' <br /> Roadhauler
-| [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish15.jpg Yellow] Car-20 Mitsubishi Fuso Crane <br /> Green Car-20 Mitsubishi Fuso Crane
-| '''[http://www.cliffbee.com/reviews/grappel.php CHUG] Grapple''' <br /> ...
-|
+| '''Grapple'''
+| Car-20 Truck Crane : [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish15.jpg YELLOW]
+| '''[http://www.cliffbee.com/reviews/grappel.php CHUG] Grapple'''
+| [http://diaclone.net/orid/dia055/index.html diaclone.net]
 |-
-| Road Rage <br /> N/A <br /> Tracks
-| [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall16.jpg Red] Car-21 Corvette Stingray <br /> [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] Car-21 Corvette Stingray <br /> Blue Car-21 Corvette Stingray
-| CHUG Tracks <br /> ... <br /> ...
-|
+| Road Rage
+| Car-21 Corvette Stingray : [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall16.jpg RED]
+| CHUG Tracks
+| [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] & Blue Variant exist
 |-
 | Ultra Magnus
 | Blue-cab [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg Powered] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg Convoy] Freightliner FL86 COE Car [http://www.cliffbee.com/reviews/poweredconvoy.php Carrier] + Powered Buggy
 | MP 2.0 / TFTM Nightwatch Leader Prime
-| Normal = Grey-plastic trailer-bed <br /> Mekki = White trailer side-panels + Chrome trailer-bed <br /> Deluxe = Mekki trailer + Black Car-15 + Red Car-16
+| [http://diaclone.net/orid/dia057/index.html diaclone.net] <br /> Normal = Grey-plastic trailer-bed <br /> Mekki = White trailer side-panels + Chrome trailer-bed <br /> Deluxe = Mekki trailer + Black Car-15 + Red Car-16
 |-
 |
 |
@@ -296,15 +296,10 @@
 |
 |
 |-
-| Starscream
-| [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign9.jpg F-15] Acrobat - [http://www.tfw2005.com/boards/members/shakira-70141-albums-tfw-members-diaclone-s-pre-tf-s-picture1466-diabliens-diaclone-jets.jpg Grey]
-| MP-11
-| [http://www.tfu.info/1984/Decepticon/Starscream/starscream.htm tfu]
-|-
-| '''Thundercracker'''
-| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother9.jpg F-15] Hyperspeed - [http://www.tfw2005.com/boards/members/shakira-70141-albums-tfw-members-diaclone-s-pre-tf-s-picture1466-diabliens-diaclone-jets.jpg Blue]
-| '''iGear PP03L''' + touch-ups
-| [http://www.tfu.info/1984/Decepticon/Thundercracker/thundercracker.htm tfu]
+| Starscream <br /> '''Thundercracker'''
+| JetRobo MD F-15 Eagle : Fighter Jet <br /> JetRobo MD F-15 Eagle : Acrobat Jet
+| MP-11 <br /> '''iGear PP03L'''
+| [http://diaclone.net/orid/diajet/index.html diaclone.net] / [http://www.tfw2005.com/boards/members/shakira-70141-albums-tfw-members-diaclone-s-pre-tf-s-picture1466-diabliens-diaclone-jets.jpg contents]
 |-
 |
 |

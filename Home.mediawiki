@@ -23,12 +23,12 @@
 |-
 | '''Cliffjumper''' <br /> [http://tfwiki.net/wiki/Carrera_(G1) Carrera] <br /> [http://tfwiki.net/wiki/Hubcap_(G1) Hubcap]
 | MC-04 Porsche 924 Turbo : '''RED''' <br /> MC-04 Porsche 924 Turbo : BLUE <br /> MC-04 Porsche 924 Turbo : YELLOW
-| '''TF:P [http://collecting-toys.blogspot.com/2012/02/transformers-prime-first-edition.html Cliffjumper]''' <br /> Any Blue Car <br /> Any Yellow Car
+| '''TF:P [http://collecting-toys.blogspot.com/2012/02/transformers-prime-first-edition.html Cliffjumper]''' <br /> ... Blue Car <br /> ... Yellow Car
 | 
 |-
 | Cliffbee <br /> ... <br /> Bumper
 | MC-04 Mazda 323 : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg RED] <br /> MC-04 Mazda 323 : BLUE <br /> MC-04 Mazda 323 : [http://www.cliffbee.com/reviews/bj.php YELLOW]
-| Any Red Car <br /> Any Blue Car <br /> Any Yellow Car
+| ... Red Car <br /> ... Blue Car <br /> ... Yellow Car
 |
 |-
 | [http://tfwiki.net/wiki/Volks Volks] <br /> '''Glyph''' <br /> '''Bumblebee'''
@@ -38,7 +38,7 @@
 |-
 | Gears <br /> '''Swerve'''
 | MC-04 4WD Off-road : BLUE <br /> MC-04 4WD Off-road : RED
-| TFTM Offroad Ironhide <br /> AM-17 '''Swerve'''
+| TFTM Offroad Ironhide <br /> '''AM-17 Swerve'''
 |
 |-
 | '''Brawn'''
@@ -53,7 +53,7 @@
 |-
 | Huffer
 | MC-04 COE Semi-Truck : YELLOW
-| ...
+| ... / Cybertron Deluxe Optimus
 |
 |-
 | '''Reflector'''
@@ -61,9 +61,9 @@
 | '''PE-11 Scouting Force X'''
 |
 |-
-| '''Browning''' <br /> N/A
+| '''Browning'''
 | MC-07 Gun M1910 : GOLD <br /> MC-07 Gun M1910 [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun05.jpg BLACK]
-| '''Legend Megatron''' <br /> ...
+| '''Legend Megatron'''
 |
 |-
 | Soundwave
@@ -91,14 +91,14 @@
 ! Notes
 |-
 
-| Twin twist <br /> Topspin
+| Twin Twist <br /> Topspin
 | Baku-Ten Attack-Robo Drill-Type <br /> Baku-Ten Jet-Type
 | [http://cdn.tfw2005.com/transformers-news/attach/3/9/4/7/1/TRANSFORMERS_Generations_TwinTwist_VH_1342235963.jpg FOC] TwinTwist <br /> [http://cdn.tfw2005.com/transformers-news/attach/3/9/4/7/1/TRANSFORMERS_Generations_TopSpin_VH_1342235963.jpg FOC] Top Spin
 | [http://diaclone.net/orid/diabaku/d059.html diaclone.net] <br /> [http://diaclone.net/orid/diabaku/d058.html diaclone.net]
 |-
 | '''Sunstreaker'''
 | Car-01 Countach LP500S Super Tuning : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg RED]
-| ... / ROTF Swerve (Deluxe, 2009)
+| ... / '''ROTF Swerve (Deluxe, 2009)'''
 | Head is super-important / 1978 MicroMan Cosmo Countach
 |-
 | '''Ironhide'''
@@ -108,12 +108,12 @@
 |-
 | '''Spinout'''
 | Car-03 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia19.jpg PATROL]
-| ... / '''RID [http://www.cliffbee.com/reviews/machalert.php Prowl]'''
+| '''RID [http://www.cliffbee.com/reviews/machalert.php Prowl]'''
 | Police Car-01 Sunstreaker
 |-
 | '''Ratchet'''
 | Car-04 Onebox : AMBULANCE
-| iGear PP-05M
+| '''iGear PP-05M'''
 | [http://www.tf-1.com/articles/pretf/joustraamb/jambDia1.jpg box] [http://www.tf-1.com/articles/pretf/joustraamb/jambDia2.jpg content]
 |-
 | '''Trailbreaker''' <br /> N/A <br /> N/A
@@ -131,12 +131,12 @@
 | Cybertron Hot Shot re-color <br /> ...
 | [http://diaclone.net/orid/dia042/index.html diaclone.net] [http://1.bp.blogspot.com/-CeHxsxcth9A/Tc4PqnhGyzI/AAAAAAAAFTA/YYJU2HN5DGU/s1600/P1060858.jpg box]
 |-
-| ... <br /> ... <br />'''Hoist'''
+| ... <br /> ... <br /> '''Hoist'''
 | Car-08 4WD Hilux Wrecker Type : [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg RED] <br /> Car-08 4WD Hilux Wrecker Type : '''[http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg BLUE]''' <br /> Car-08 4WD Hilux Wrecker Type : [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign5.jpg GREEN]
-| ... <br /> '''TFTM Longarm''' <br /> RID [http://tfwiki.net/wiki/Hoist_%28G1%29#Universe_.282003.29 X-Brawn]
+| ... <br /> '''TFTM Longarm''' <br /> RID [http://tfwiki.net/wiki/Hoist_(G1)#Universe_.282003.29 X-Brawn]
 | [http://diaclone.net/orid/dia043/index.html diaclone.net]
 |-
-| '''Skidz''' <br /> N/A <br />N/A
+| '''Skidz''' <br /> N/A <br /> N/A
 | Car-09 City Hyper Turbo : BLUE <br /> Car-09 City Hyper Turbo : [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 BLACK] <br /> Car-09 City Hyper Turbo : RED
 | '''Energon Towline''' <br /> [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg ...]<br />...
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README]
@@ -148,7 +148,7 @@
 |-
 | '''Smokescreen'''
 | Car-11 FairladyZ [http://www.tf-1.com/articles/pretf/smokesample/smokedia2.jpg Racing]-Type 280ZX Turbo
-| Cybertron Smokescreen
+| '''Cybertron Smokescreen'''
 | Electramotive Racing #83 by Don Devendorf
 |-
 | '''Hound''' <br /> Detritus
@@ -156,14 +156,14 @@
 | '''CHUG Hound''' <br /> ...
 | Model : Astron 2000 J59 <br /> [http://diaclone.net/orid/dia047/index.html diaclone.net]
 |-
-| Prowl
-| Car-13 [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia40.jpg Police] Car FairladyZ
-| ... / CHUG Prowl
+| '''Prowl'''
+| Car-13 Police Car FairladyZ : PATROL
+| ... / CHUG Prowl / '''Legends TFA Prowl'''
 |
 |-
 | '''Jazz'''
-| [http://www.tf-1.com/articles/pretf/joustrapor_template.html Racing] Car-14 Porsche 935 Turbo
-| CHUG Jazz
+| Car-14 Porsche 935 Turbo : [http://www.tf-1.com/articles/pretf/joustrapor_template.html RACING]
+| '''CHUG Jazz'''
 |
 |-
 | Sideswipe <br /> '''Tigertrack''' <br /> Deepcover
@@ -212,19 +212,19 @@
 |
 |-
 | Camshaft
-| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother15.jpg Grey] Doublechanger Mazda Savanna RX-7
+| DoubleChanger No. 1 Savanna RX-7 : [http://tfsource.com/blog/wp-content/uploads/2011/10/xother15.jpg GREY]
 | ...
 | [http://www.tfu.info/1985/Autobot/Camshaft/camshaft.htm tfu]
 |-
 | Overdrive
-| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother24.jpg Red] Doublechanger Ferrari BB Diablo
+| DoubleChanger No. 2 Ferrari BB : [http://tfsource.com/blog/wp-content/uploads/2011/10/xother24.jpg RED]
 | ...
 | [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm tfu] [http://www.tf-1.com/articles/pretf/ferraribb_template.html tf-1]
 |-
 | Downshift
-| White Doublechanger Toyota Celica XX(Supra)
+| DoubleChanger No. 3 Celica XX : WHITE
 | ...
-| [http://www.tfu.info/1985/Autobot/Downshift/downshift.htm tfu]
+| Model : Toyota Supra / [http://www.tfu.info/1985/Autobot/Downshift/downshift.htm tfu]
 |-
 |
 |
@@ -232,24 +232,24 @@
 |
 |-
 | '''Grimlock'''
-| Dinosaur Robo [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA012b T-Rex]
-| '''TFA Voyager Grimlock'''
-|
+| Dinosaur Robo 1 : Tyrannosaurus
+| ... / '''TFA Voyager Grimlock''' / FOC Voy Grimlock
+| [http://diaclone.net/orid/diadino/d086.html diaclone.net] | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 | Slag
-| Dinosaur Robo [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA013a Triceratops]
+| Dinosaur Robo 2 : Triceratops
 | ...
 |
 |-
 | Sludge
-| Dino Brontosaurus
+| Dinosaur Robo 3 : Brontosaurus
 | ...
 |
 |-
 | Snarl
-| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother7.jpg Dino] Stegosaurus
+| Dinosaur Robo 4 :  Stegosaurus
 | ...
-|
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother7.jpg content]
 |-
 | Swoop
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother6.jpg Dino] Pteranodon

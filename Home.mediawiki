@@ -164,7 +164,7 @@
 | '''Jazz'''
 | Car-14 Porsche 935 Turbo : [http://www.tf-1.com/articles/pretf/joustrapor_template.html RACING]
 | '''CHUG Jazz'''
-|
+| [http://johndones8.blogspot.com/2011/12/porsche-935-martini.html alt-mode]
 |-
 | Sideswipe <br /> '''Tigertrack''' <br /> Deepcover
 | Car-15 Countach LP500S : RED <br /> Car-15 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin026.jpg YELLOW] <br /> Car-15 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg BLACK]
@@ -184,7 +184,7 @@
 | '''Wheeljack''' <br /> '''Marlboor'''
 | Car-18 Lancia Stratos Turbo : Rally <br /> Car-18 Lancia Stratos Turbo : [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboro]
 | '''[http://www.cliffbee.com/reviews/genwheeljack.php CHUG] Wheeljack''' <br /> '''[http://www.cooksux.com/2012/03/13/tfprid_wheeljack/ TF:P] Wheeljack'''
-| 539 <br /> 598 / samurai-head
+| 539 <br /> [http://tfsource.com/blog/wp-content/uploads/2012/10/xpara01.jpg 598] / samurai-head
 |-
 | '''[http://tfwiki.net/wiki/Clamp_Down Clampdown]'''
 | Car-19 New Countach LP500S : [http://www.tf-1.com/articles/pretf/policeswipe_template.html Police]
@@ -194,7 +194,7 @@
 | '''Grapple'''
 | Car-20 Truck Crane : [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish15.jpg YELLOW]
 | '''[http://www.cliffbee.com/reviews/grappel.php CHUG] Grapple'''
-| [http://diaclone.net/orid/dia055/index.html diaclone.net]
+| [http://diaclone.net/orid/dia055/index.html diaclone.net] [http://tfsource.com/blog/wp-content/uploads/2012/10/xdia51.jpg box]
 |-
 | Road Rage
 | Car-21 Corvette Stingray : [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall16.jpg RED]
@@ -204,7 +204,7 @@
 | Ultra Magnus
 | Blue-cab [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg Powered] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg Convoy] Freightliner FL86 COE Car [http://www.cliffbee.com/reviews/poweredconvoy.php Carrier] + Powered Buggy
 | MP 2.0 / TFTM Nightwatch Leader Prime
-| [http://diaclone.net/orid/dia057/index.html diaclone.net] <br /> Normal = Grey-plastic trailer-bed <br /> Mekki = White trailer side-panels + Chrome trailer-bed <br /> Deluxe = Mekki trailer + Black Car-15 + Red Car-16
+| [http://diaclone.net/orid/dia057/index.html diaclone.net] <br /> Normal = Grey-plastic trailer-bed <br /> [http://tfsource.com/blog/wp-content/uploads/2012/10/xnews03.jpg Mekki] = White trailer side-panels + Chrome trailer-bed <br /> Deluxe = Mekki trailer + Black Car-15 + Red Car-16
 |-
 |
 |
@@ -234,27 +234,27 @@
 | '''Grimlock'''
 | Dinosaur Robo 1 : Tyrannosaurus
 | ... / '''TFA Voyager Grimlock''' / FOC Voy Grimlock
-| [http://diaclone.net/orid/diadino/d086.html diaclone.net] | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
+| [http://diaclone.net/orid/diadino/d086.html diaclone.net] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 | Slag
 | Dinosaur Robo 2 : Triceratops
 | ...
-|
+| / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 | Sludge
 | Dinosaur Robo 3 : Brontosaurus
 | ...
-|
+| / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 | Snarl
 | Dinosaur Robo 4 :  Stegosaurus
 | ...
-| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother7.jpg content]
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother7.jpg content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 | Swoop
-| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother6.jpg Dino] Pteranodon
+| Dinosaur Robo 5 : Pteranodon
 | ...
-|
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother6.jpg content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 |
 |
@@ -262,34 +262,34 @@
 |
 |-
 | '''Bonecrusher'''
-| Orange Construction Bulldozer
+| Construction Robo No. 1 Bulldozer : ORANGE
 | '''TFC 05'''
-|
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother1.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-
 | '''Scavenger'''
-| Orange Construction [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA032 Power-Shovel]
-| TFC 01
-|
+| Construction Robo No. 2 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA032 Power-Shovel] : ORANGE
+| '''TFC 01'''
+| [http://www.tfw2005.com/boards/members/shakira-70141-albums-diaclone-s-picture1092-diaclone-devastator-minty.jpg box] / [http://www.tfw2005.com/boards/members/shakira-70141-albums-diaclone-s-picture1112-diaclone-devastator-foam.jpg content]
 |-
 | '''Scrapper'''
-| Orange [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg Construction] [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA005a Tractor-Shovel]
+| Construction Robo No. 3 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA005a Tractor-Shovel] : ORANGE
 | '''TFC-03'''
-|
+| [http://home.earthlink.net/~dmalderman/ymc/coolstuff/gfx/devastator/MIBDiacloneDev.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-
 | '''Hook'''
-| Red / Blue Construction Truck Crane
+| Construction Robo No.4 Truck Crane : RED
 | '''TFC 04'''
-|
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother1.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-
 | '''Long Haul'''
-| Red Construction Dump Truck
+| Construction Robo No. 5 Dump Truck : RED
 | '''TFC 02'''
-|
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother1.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-
 | '''Mixmaster'''
-| Red / Blue Construction Mixer
+| Construction Robo No. 6 Mixer : RED
 | '''TFC 06'''
-|
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xother1.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-
 |
 |
@@ -299,7 +299,7 @@
 | Starscream <br /> '''Thundercracker'''
 | JetRobo MD F-15 Eagle : Fighter Jet <br /> JetRobo MD F-15 Eagle : Acrobat Jet
 | MP-11 <br /> '''iGear PP03L'''
-| [http://diaclone.net/orid/diajet/index.html diaclone.net] / [http://www.tfw2005.com/boards/members/shakira-70141-albums-tfw-members-diaclone-s-pre-tf-s-picture1466-diabliens-diaclone-jets.jpg contents]
+| [http://diaclone.net/orid/diajet/index.html diaclone.net] / [http://www.tfw2005.com/boards/members/shakira-70141-albums-tfw-members-diaclone-s-pre-tf-s-picture1466-diabliens-diaclone-jets.jpg contents] [http://tfsource.com/blog/wp-content/uploads/2011/10/xother8.jpg SS box]
 |-
 |
 |

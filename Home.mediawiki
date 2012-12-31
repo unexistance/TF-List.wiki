@@ -154,7 +154,7 @@
 | '''Hound''' <br /> Detritus
 | Car-12 J59 Jeep : [http://www.tf-1.com/articles/pretf/joustrajeep_template.html GREEN] <br /> Car-12 J59 Jeep : DESERT
 | '''CHUG Hound''' <br /> ...
-| Model : Astron 2000 J59 <br /> [http://diaclone.net/orid/dia047/index.html diaclone.net]
+| Model : Astron 2000 J59 <br /> [http://diaclone.net/orid/dia047/index.html diaclone.net] [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia43.jpg content]
 |-
 | '''Prowl'''
 | Car-13 Police Car FairladyZ : PATROL
@@ -177,14 +177,14 @@
 |
 |-
 | '''Optimus Prime'''
-| Car-17 [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign23.jpg Battle] [http://www.tfw2005.com/boards/members/shakira-70141-albums-tfw-members-diaclone-s-pre-tf-s-picture1508-bens-battle-convoy-2.jpg Convoy]
-| '''MP-10 Convoy [http://www.bilibala.me/2012/02/13/transformer-masterpiece-mp10-optimus-prime/ 2.0]'''
-| model : Freightliner FL86 COE
+| Car-17 Battle Convoy
+| '''Takara MP-10 Convoy [http://www.bilibala.me/2012/02/13/transformer-masterpiece-mp10-optimus-prime/ 2.0]''' + Gray Roller / Hasbro MP-10 + Blue Roller
+| model : Freightliner FL86 COE / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia54.jpg takara box] [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia53.jpg takara content] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign22.jpg joustra box] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign23.jpg joustra content]
 |-
 | '''Wheeljack''' <br /> '''Marlboor'''
 | Car-18 Lancia Stratos Turbo : Rally <br /> Car-18 Lancia Stratos Turbo : [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboro]
 | '''[http://www.cliffbee.com/reviews/genwheeljack.php CHUG] Wheeljack''' <br /> '''[http://www.cooksux.com/2012/03/13/tfprid_wheeljack/ TF:P] Wheeljack'''
-| 539 <br /> [http://tfsource.com/blog/wp-content/uploads/2012/10/xpara01.jpg 598] / samurai-head
+| 539 <br /> [http://tfsource.com/blog/wp-content/uploads/2012/10/xpara01.jpg 598] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia14.jpg samurai head]
 |-
 | '''[http://tfwiki.net/wiki/Clamp_Down Clampdown]'''
 | Car-19 New Countach LP500S : [http://www.tf-1.com/articles/pretf/policeswipe_template.html Police]
@@ -199,10 +199,10 @@
 | Road Rage
 | Car-21 Corvette Stingray : [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall16.jpg RED]
 | CHUG Tracks
-| [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] & Blue Variant exist
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia5.jpg box] <br />[http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] & Blue Variant exist
 |-
 | Ultra Magnus
-| Blue-cab [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg Powered] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg Convoy] Freightliner FL86 COE Car [http://www.cliffbee.com/reviews/poweredconvoy.php Carrier] + Powered Buggy
+| Blue-cab [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg Powered] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg Convoy] Freightliner FL86 COE Car [http://www.cliffbee.com/reviews/poweredconvoy.php Carrier] + Powered Buggy <br /> Powered Convoy DX
 | MP 2.0 / TFTM Nightwatch Leader Prime
 | [http://diaclone.net/orid/dia057/index.html diaclone.net] <br /> Normal = Grey-plastic trailer-bed <br /> [http://tfsource.com/blog/wp-content/uploads/2012/10/xnews03.jpg Mekki] = White trailer side-panels + Chrome trailer-bed <br /> Deluxe = Mekki trailer + Black Car-15 + Red Car-16
 |-

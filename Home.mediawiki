@@ -608,13 +608,73 @@
 ! Neo-G1
 ! Links
 |-
-| Prima - Primes
-| N/A
+| [http://tfwiki.net/wiki/Prima Prima] - Original 13
+| Cybertronian
 | TFTM Protoform Optimus Prime
 | 
 |-
+| [http://tfwiki.net/wiki/The_Fallen Megatronus] Prime - Original 13
+| Cybertronian
+| Titanium WW Fallen
+| 
+|-
+| [http://tfwiki.net/wiki/Alpha_Trion_(Prime) Alpha Trion] - Original 13
+| Cybertronian
+| ...
+| 
+|-
+| [http://tfwiki.net/wiki/Vector_Prime Vector Prime] - Original 13
+| Cybertronian
+| ...
+| 
+|-
+| [http://tfwiki.net/wiki/Nexus_Prime Nexus Prime] - Original 13
+| Cybertronian
+| ...
+| 
+|-
+| [http://tfwiki.net/wiki/Solus_Prime Solus Prime] - Original 13
+| Cybertronian
+| ...
+| 
+|-
+| [http://tfwiki.net/wiki/Liege_Maximo Leige Maximo] - Original 13
+| Cybertronian
+| ...
+| 
+|-
+| [http://tfwiki.net/wiki/Alchemist_Prime Alchemist Prime] - Original 13
+| Cybertronian
+| ...
+| 
+|-
+| [http://tfwiki.net/wiki/Amalgamous_Prime Amalgamous Prime] - Original 13
+| Cybertronian
+| ...
+| 
+|-
+| [http://tfwiki.net/wiki/Beast_Prime xxx] - Original 13
+| Cybertronian / First Beast-mode TF
+| ...
+| 
+|-
+| [http://tfwiki.net/wiki/Mini-Con_Prime xxx] - Original 13
+| Cybertronian / First Minicon TF
+| ...
+| 
+|-
+| xxx - Original 13
+| Cybertronian
+| ...
+| 
+|-
+| xxx - Original 13
+| Cybertronian
+| ...
+| 
+|-
 | Optimus Prime
-| Diaclone Car 17 Battle Convoy
+| COE Freightliner FL-86
 | See Diaclone Car 17 Battle Convoy above
 | 
 |-
@@ -623,11 +683,6 @@
 | '''CHUG Rodimus + [http://www.cooksux.com/2010/12/25/fp_protector/ FP] Protector'''
 | 
 |-
-| Autobot Cars Season 1 & 2
-| Diaclone Cars 
-| See Diaclone Cars above
-| [http://tfwiki.net/wiki/Diaclone#Car_Robots tfwiki]
-|-
 | '''Hotrod''' - S01
 | Cybertronian Muscle Car
 | '''CHUG Rodimus'''
@@ -635,7 +690,7 @@
 |-
 | '''Kup - S01'''
 | Cybertronian Pickup Truck
-| '''CHUG Kup''' + head
+| '''CHUG Kup''' + head / [http://www.flickr.com/photos/accardi1/sets/72157623246666083/ TFA] Cybertron OP
 |
 |-
 | '''Blurr - S01'''

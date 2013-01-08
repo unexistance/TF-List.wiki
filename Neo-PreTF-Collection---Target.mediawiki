@@ -28,7 +28,7 @@
 |-
 | Cliffbee <br /> ... <br /> Bumper
 | MC-04 Mazda 323 : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg RED] <br /> MC-04 Mazda 323 : BLUE <br /> MC-04 Mazda 323 : [http://www.cliffbee.com/reviews/bj.php YELLOW]
-| ... Red Car <br /> ... Blue Car <br /> ... Yellow Car
+| ... Red Car <br /> PRID Rumble  <br /> ... Yellow Car
 |
 |-
 | [http://tfwiki.net/wiki/Volks Volks] <br /> '''Glyph''' <br /> '''Bumblebee'''

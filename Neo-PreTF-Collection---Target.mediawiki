@@ -27,9 +27,9 @@
 | 
 |-
 | Cliffbee <br /> ... <br /> Bumper
-| MC-04 Mazda 323 : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg RED] <br /> MC-04 Mazda 323 : BLUE <br /> MC-04 Mazda 323 : [http://www.cliffbee.com/reviews/bj.php YELLOW]
+| MC-04 Mazda 1500XG : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg RED] <br /> MC-04 Mazda 1500XG : BLUE <br /> MC-04 Mazda 1500XG : [http://www.cliffbee.com/reviews/bj.php YELLOW]
 | ... Red Car <br /> PRID Rumble  <br /> ... Yellow Car
-|
+| [http://www.tf-1.com/articles/pretf/redbumper_template.html tf-1]
 |-
 | [http://tfwiki.net/wiki/Volks Volks] <br /> '''Glyph''' <br /> '''Bumblebee'''
 | MC-04 Volkswagen Beetle : RED <br /> MC-04 Volkswagen Beetle : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg BLUE] <br /> MC-04 Volkswagen Beetle : '''YELLOW'''

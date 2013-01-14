@@ -94,7 +94,7 @@
 | [http://www.cliffbee.com/reviews/fallen.php review]
 |-
 | '''Cheetor''' 
-| Cheetah
+| TechnoOrganic Cheetah
 | '''Titanium Cheetor'''
 | [http://www.cliffbee.com/reviews/cheetor6.php review]
 |-
@@ -202,42 +202,316 @@
 | '''Hasbro Generations Wheeljack (Deluxe, 2011)'''
 |
 |-
+| Skywarp
 | 
+| '''Hasbro Leader Starscream'''
+|
+|-
+| Starscream
+| 
+| Takara MP-11 Starscream / 
+|
+|-
+| Thundercracker
+| 
+| '''iGear PP03L Lightning'''
+|
+|-
+| Brawn
 | 
 | ... /  
 |
 |-
-| 
-| 
-| ... /  
-|
-|-
-| 
+| Bumblebee
 | 
 | ... /  
 |
 |-
-| 
-| 
-| ... /  
-|
-|-
-| 
+| Cliffjumper
 | 
 | ... /  
 |
 |-
-| 
-| 
-| ... /  
-|
-|-
-| 
+| Gears
 | 
 | ... /  
 |
 |-
+| Huffer
 | 
+| ... /  
+|
+|-
+| Soundwave
+| 
+| ... /  
+|
+|-
+| Buzzsaw
+| 
+| ... /  
+|
+|-
+| Frenzy
+| 
+| ... /  
+|
+|-
+| Laserbeak
+| 
+| ... /  
+|
+|-
+| Ravage
+| 
+| ... /  
+|
+|-
+| Rumble
+| 
+| ... /  
+|
+|-
+| Camshaft
+| 
+| ... /  
+|
+|-
+| Downshift
+| 
+| ... /  
+|
+|-
+| Overdrive
+| 
+| ... /  
+|
+|-
+
+!colspan="4"|Neo G1 - 1985
+|-
+! Name
+! Alternate Mode
+! Neo-G1
+! Notes
+
+|-
+| Jetfire
+| 
+| ... /  
+|
+|-
+| Shockwave
+| 
+| ... /  
+|
+|-
+| Bombshell
+| 
+| ... /  
+|
+|-
+| Kickback
+| 
+| ... /  
+|
+|-
+| Shrapnel
+| 
+| ... /  
+|
+|-
+| Grimlock
+| 
+| ... /  
+|
+|-
+| Slag
+| 
+| ... /  
+|
+|-
+| Snarl
+| 
+| ... /  
+|
+|-
+| Sludge
+| 
+| ... /  
+|
+|-
+| Swoop
+| 
+| ... /  
+|
+|-
+| Bonecrusher
+| 
+| ... /  
+|
+|-
+| Hook
+| 
+| ... /  
+|
+|-
+| Long Haul
+| 
+| ... /  
+|
+|-
+| Mixmaster
+| 
+| ... /  
+|
+|-
+| Scavenger
+| 
+| ... /  
+|
+|-
+| Scrapper
+| 
+| ... /  
+|
+|-
+| Grapple
+| 
+| ... /  
+|
+|-
+| Hoist
+| 
+| ... /  
+|
+|-
+| Inferno
+| 
+| ... /  
+|
+|-
+| Red Alert
+| 
+| ... /  
+|
+|-
+| Skids
+| 
+| ... /  
+|
+|-
+| Smokescreen
+| 
+| ... /  
+|
+|-
+| Tracks
+| 
+| ... /  
+|
+|-
+| Dirge
+| 
+| ... /  
+|
+|-
+| Ramjet
+| 
+| ... /  
+|
+|-
+| Thrust
+| 
+| ... /  
+|
+|-
+| Beachcomber
+| 
+| ... /  
+|
+|-
+| Cosmos
+| 
+| ... /  
+|
+|-
+| Powerglide
+| 
+| ... /  
+|
+|-
+| Seaspray
+| 
+| ... /  
+|
+|-
+| Warpath
+| 
+| ... /  
+|
+|-
+| Omega Supreme
+| 
+| ... /  
+|
+|-
+| Perceptor
+| 
+| ... /  
+|
+|-
+| Blaster
+| 
+| ... /  
+|
+|-
+| Topspin
+| 
+| ... /  
+|
+|-
+| Twintwist
+| 
+| ... /  
+|
+|-
+| Astrotrain
+| 
+| ... /  
+|
+|-
+| Blitzwing
+| 
+| ... /  
+|
+|-
+| Roadbuster
+| 
+| ... /  
+|
+|-
+| Whirl
+| 
+| ... /  
+|
+|-
+| Barrage
+| 
+| ... /  
+|
+|-
+| Chop Shop
+| 
+| ... /  
+|
+|-
+| Ransack
+| 
+| ... /  
+|
+|-
+| Venom
 | 
 | ... /  
 |
@@ -252,11 +526,6 @@
 | Citroen CX Penthouse
 | '''CHUG Rodimus + [http://www.cooksux.com/2010/12/25/fp_protector/ FP] Protector'''
 | 
-|-
-| Autobot Cars Season 1 & 2
-| Diaclone Cars 
-| See Diaclone Cars above
-| [http://tfwiki.net/wiki/Diaclone#Car_Robots tfwiki]
 |-
 | '''Hotrod''' - S01
 | Cybertronian Muscle Car

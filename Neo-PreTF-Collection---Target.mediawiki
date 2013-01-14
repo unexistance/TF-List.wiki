@@ -43,8 +43,8 @@
 |-
 | '''Brawn'''
 | MC-04 Land Rover Defender : GREEN
-| '''[http://www.cliffbee.com/reviews/rotfbrawn.php ROTF] Brawn'''
-|
+| ... / '''[http://www.cliffbee.com/reviews/rotfbrawn.php ROTF] Brawn'''
+| [http://www.ntfa.net/forums/lofiversion/index.php?t4529.html actual color]
 |-
 | Windcharger <br /> Tailgate
 | MC-04 Firebird TransAm : RED <br /> MC-04 Firebird TransAm : WHITE

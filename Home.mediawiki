@@ -2,13 +2,86 @@
 
 {| class="wikitable"
 
+!colspan="4"|Original 13
+|-
+| Name
+| Function
+| Toy
+| Notes
+|-
+| Prima
+| Leader of 13 / Warrior of Light
+| TFTM Protoform Optimus Prime
+| Matrix-hilted sword
+|-
+| '''Megatronus Prime'''
+| Guardian of Entropy / Warrior of Darkness
+| '''Titanium WW Fallen'''
+| Herald of Unicron, 'The Fallen'
+|-
+| Alpha Trion
+| Cybertron Chronicler / Cybertron civilization Co-founder
+| PRID Thundertron
+|
+|-
+| Vector Prime
+| Guardian of Space-Time
+| Cybertron Vector Prime
+|
+|-
+| Nexus Prime
+| First & Greatest combiner / prankster
+| ... / 
+|
+|-
+| Solus Prime
+| Fembot Weaponsmith
+| ...
+|
+|-
+| Leige Maximo
+| Natural Counterforce of Good
+| TFTM Leader Megatron
+|
+|-
+| Alchemist Prime
+| Cybertron civilization Co-founder
+| ...
+|
+|-
+| Amalgamous Prime
+| Trickster / Shifter
+| ...
+|
+|-
+| ...
+| First TF with Beast-mode
+| ...
+|
+|-
+| ...
+| First mini-con
+| ... / Cybertron Vector Prime minicon
+|
+|-
+|
+|
+|
+|
+|-
+|
+|
+|
+|
+|-
+
 !colspan="4"|TransTech / Alternity
 |-
 
 ! Name
 ! Alternate Mode
-! 
-! 
+! Toy
+! Notes
 |-
 | '''Optronix'''
 | Cybertronian Truck
@@ -31,34 +104,24 @@
 | [http://www.cliffbee.com/reviews/screamer6.php review]
 |-
 | '''Convoy'''
+| Nissan GTR 2009
 | A-01 Nissan GTR - Ultimate Metal Silver
-| 
 | 
 |-
 | '''Megatron'''
+| Nissan 370Z 2009
 | A-02 Nissan Fairlady Z - Blade Silver
-| 
 | 
 |-
 | '''Cliff'''
+| Suzuki Swift
 | A-03 Suzuki Swift - Supreme Red Pearl
-| 
 | 
 |-
 | '''Starscream'''
+| Mitsuoka Motors Orochi
 | A-04 Mitsuoka Orochi - White Pearl
 | 
-| 
-|-
-| 
-|
-|
-|
-|-
-|
-|
-|
-|
 |-
 |
 |
@@ -66,7 +129,6 @@
 |
 |-
 
-|-
 !colspan="4"|Neo G1 - Autobots
 |-
 

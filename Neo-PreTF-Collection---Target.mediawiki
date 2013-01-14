@@ -106,9 +106,9 @@
 | '''Recon Ironhide (Voyager, 2009)''' <br />
 |
 |-
-| '''Spinout'''
+| Spin-out
 | Car-03 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia19.jpg PATROL]
-| '''RID [http://www.cliffbee.com/reviews/machalert.php Prowl]'''
+| ... 
 | Police Car-01 Sunstreaker
 |-
 | '''Ratchet'''
@@ -166,10 +166,10 @@
 | '''CHUG Jazz'''
 | [http://johndones8.blogspot.com/2011/12/porsche-935-martini.html alt-mode]
 |-
-| Sideswipe <br /> '''Tigertrack''' <br /> Deepcover
+| Sideswipe <br /> '''Tigertrack''' <br /> Deep Cover
 | Car-15 Countach LP500S : RED <br /> Car-15 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin026.jpg YELLOW] <br /> Car-15 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg BLACK]
-| MP-12 <br /> '''DOTM Sidearm Sideswipe (Deluxe, 2011)''' <br /> ...
-| [http://diaclone.net/orid/dia050/index.html diaclone.net] <br /><br />[http://www.tfw2005.com/boards/radicons-customs/720390-diaclone-masterpiece-mp-12-deep-cover.html mp-12] 
+| '''MP-12''' <br /> '''DOTM Sidearm Sideswipe (Deluxe, 2011)''' <br /> ...
+| [http://diaclone.net/orid/dia050/index.html diaclone.net] <br />  <br />[http://www.tfw2005.com/boards/radicons-customs/720390-diaclone-masterpiece-mp-12-deep-cover.html mp-12] 
 |-
 | '''Mirage''' <br /> '''...'''
 | Car-16 Ligier JS11 F-1 : [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish19.jpg BLUE] <br /> Car-16 Ligier JS11 F-1 : [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg RED]
@@ -186,10 +186,10 @@
 | '''[http://www.cliffbee.com/reviews/genwheeljack.php CHUG] Wheeljack''' <br /> '''[http://www.cooksux.com/2012/03/13/tfprid_wheeljack/ TF:P] Wheeljack'''
 | 539 <br /> [http://tfsource.com/blog/wp-content/uploads/2012/10/xpara01.jpg 598] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia14.jpg samurai head]
 |-
-| '''[http://tfwiki.net/wiki/Clamp_Down Clampdown]'''
+| '''[http://tfwiki.net/wiki/Clamp_Down Clamp Down]'''
 | Car-19 New Countach LP500S : [http://www.tf-1.com/articles/pretf/policeswipe_template.html Police]
-| ... / '''Cybertron Red Alert'''
-| Sideswipe : PATROL / [http://tfwiki.net/wiki/Red_Alert_(G1)#Universe_.282008.29 why] >> [http://www.tfw2005.com/boards/radicons-customs/210267-cybertron-drift.html color]
+| '''RID [http://www.cliffbee.com/reviews/machalert.php Prowl]'''
+| Sideswipe : PATROL / [http://tfwiki.net/wiki/Red_Alert_(G1)#Universe_.282008.29 why] >> [http://www.tfw2005.com/boards/radicons-customs/210267-cybertron-drift.html color] <br /> [http://www.tfu.info/2003/Cybertron/ClampDown/clampdown.htm tfu]
 |-
 | '''Grapple'''
 | Car-20 Truck Crane : [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish15.jpg YELLOW]

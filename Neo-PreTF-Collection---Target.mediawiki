@@ -118,8 +118,8 @@
 |-
 | '''Trailbreaker''' <br /> N/A <br /> N/A
 | Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLACK] <br /> Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLUE] <br />  Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia24.jpg YELLOW]
-| '''TFA Ratchet''' <br /> Crossover Wolverine <br /> ...
-| [http://www.tfw2005.com/boards/radicons-customs/397722-classics-trailbreaker-completed.html custom] <br /> [http://www.tfw2005.com/boards/radicons-customs/209950-tfu-trailbreaker-completed.html custom] <br /> 
+| '''TFA Ratchet''' <br /> Crossover Wolverine <br /> '''Cybertron Red Alert'''
+| [http://www.tfw2005.com/boards/radicons-customs/397722-classics-trailbreaker-completed.html custom] <br /> [http://www.tfw2005.com/boards/radicons-customs/209950-tfu-trailbreaker-completed.html custom] <br /> [http://www.tfw2005.com/boards/radicons-customs/299634-cybertron-red-alert-repaint.html custom]
 |-
 | Crosscut <br /> N/A
 | Car-06 Honda City-R : SILVER <br /> Car-06 Honda City-R : [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5747-honda-city-r-sticker-sunroof-variants.html RED]
@@ -128,13 +128,13 @@
 |-
 | '''Bluestreak''' <br /> N/A
 | Car-07 FairladyZ 280Z TBar Roof : BLUE <br /> Car-07 FairladyZ 280Z TBar Roof : [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg SILVER]
-| Cybertron Hot Shot re-color <br /> ...
+| Cybertron Hot Shot <br /> ...
 | [http://diaclone.net/orid/dia042/index.html diaclone.net] [http://1.bp.blogspot.com/-CeHxsxcth9A/Tc4PqnhGyzI/AAAAAAAAFTA/YYJU2HN5DGU/s1600/P1060858.jpg box]
 |-
 | ... <br /> ... <br /> '''Hoist'''
 | Car-08 4WD Hilux Wrecker Type : [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg RED] <br /> Car-08 4WD Hilux Wrecker Type : '''[http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg BLUE]''' <br /> Car-08 4WD Hilux Wrecker Type : [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign5.jpg GREEN]
 | ... <br /> '''TFTM Longarm''' <br /> RID [http://tfwiki.net/wiki/Hoist_(G1)#Universe_.282003.29 X-Brawn]
-| [http://diaclone.net/orid/dia043/index.html diaclone.net]
+| [http://www.tf-1.com/articles/pretf/redhoist_template.html tf-1] <br /> [http://diaclone.net/orid/dia043/index.html diaclone.net] <br />
 |-
 | '''Skidz''' <br /> N/A <br /> N/A
 | Car-09 City Hyper Turbo : BLUE <br /> Car-09 City Hyper Turbo : [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 BLACK] <br /> Car-09 City Hyper Turbo : RED
@@ -189,7 +189,7 @@
 | '''[http://tfwiki.net/wiki/Clamp_Down Clamp Down]'''
 | Car-19 New Countach LP500S : [http://www.tf-1.com/articles/pretf/policeswipe_template.html Police]
 | '''RID [http://www.cliffbee.com/reviews/machalert.php Prowl]'''
-| Sideswipe : PATROL / [http://tfwiki.net/wiki/Red_Alert_(G1)#Universe_.282008.29 why] >> [http://www.tfw2005.com/boards/radicons-customs/210267-cybertron-drift.html color] <br /> [http://www.tfu.info/2003/Cybertron/ClampDown/clampdown.htm tfu]
+| Sideswipe : PATROL <br /> [http://www.tfu.info/2003/Cybertron/ClampDown/clampdown.htm tfu]
 |-
 | '''Grapple'''
 | Car-20 Truck Crane : [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish15.jpg YELLOW]
@@ -198,8 +198,8 @@
 |-
 | Road Rage
 | Car-21 Corvette Stingray : [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall16.jpg RED]
-| CHUG Tracks
-| [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia5.jpg box] <br />[http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] & Blue Variant exist
+| CHUG Tracks / Cybertron HotShot
+| [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia5.jpg box] <br /> Finnish [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] <br /> TF [http://www.tfw2005.com/boards/radicons-customs/273770-classics-tracks.html Blue]
 |-
 | Ultra Magnus <br /> ...
 | [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg Powered] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg Convoy] Car-[http://www.cliffbee.com/reviews/poweredconvoy.php Carrier] + PoweredBuggy <br /> Powered Convoy DX + Car-15 BLACK + Car-16 RED

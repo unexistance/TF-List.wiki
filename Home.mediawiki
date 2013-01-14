@@ -75,7 +75,7 @@
 |
 |-
 
-!colspan="4"|TransTech / Alternity
+!colspan="4"|Transcendent Technomorphs
 |-
 
 ! Name
@@ -129,23 +129,124 @@
 |
 |-
 
-!colspan="4"|Neo G1 - Autobots
+!colspan="4"|Neo G1 - 1984
 |-
 
-! Generation One
+! Name
 ! Alternate Mode
 ! Neo-G1
-! Links
+! Notes
 |-
-| Prima - Primes
-| N/A
-| TFTM Protoform Optimus Prime
+| '''Leader - Optimus Prime''' : Autobots
+| 1970s Freightliner FL86 COE Triple-axle Semi-Trailer Truck
+| '''Takara MP-10 Convoy (2011)'''
 | 
 |-
-| Optimus Prime
-| Diaclone Car 17 Battle Convoy
-| See Diaclone Car 17 Battle Convoy above
+| '''Leader - Megatron''' : Decepticons
+| 1930s Walther P38 U.N.C.L.E. Special
+| MP 2.0 / '''Hasbro Megatron (Leader, 2008)''' / MP-05?
 | 
+|-
+| Bluestreak : Autobots
+| 1970s Datsun 280Z Fairlady-Z : Blue
+| ... / 
+|
+|-
+| '''Hound''' : Autobots
+| 1950s Mitsubishi Jeep J59 : Green
+| '''Hasbro Autobot Hound (Deluxe, 2008)'''
+|
+|-
+| '''Ironhide''' : Autobots
+| 1970s Nissan Datsun Vannette : Red
+| ... / '''Hasbro Recon Ironhide (Voyager, 2009)'''
+|
+|-
+| '''Jazz''' : Autobots
+| 1970s Martini Racing Porsche 935 : Racing
+| Takara UN-12 Autobot Jazz (Deluxe, 2010) / '''Hasbro Special Ops Jazz (Deluxe, 2010)'''
+| Porsche 911 Racing
+|-
+| '''Mirage''' : Autobots
+| 1980s F1 Ligier JS11 : Blue
+| '''Hasbro Mirage (Classics Deluxe, 2006)'''
+| Driven by Jacques Lafitte 26, sponsored by Gitanes
+|-
+| Prowl
+| 1970s Datsun 280Z Fairlady-Z : Police
+| ... / MP 2.0
+|
+|-
+| '''Ratchet'''
+| 1970s Nissan Datsun Vannette : Ambulance
+| '''iGear PP05M Medical Specialist'''
+|
+|-
+| '''Sideswipe'''
+| 1982 Lamborghini Countach LP 5000S
+| Takara MP-12 Lambor 
+|
+|-
+| Sunstreaker
+| 1982 Lamborghini Countach LP 5000S
+| ... / 
+| Same alt-mode with sideswipe, different bot-mode
+|-
+| Trailbreaker
+| 1980s 4th-G Toyota Hilux Trekker
+| ... /  
+|
+|-
+| Wheeljack
+| 1970s Lancia Stratos HF Turbo
+| '''Hasbro Generations Wheeljack (Deluxe, 2011)'''
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+
 |-
 | '''Rodimus Prime'''
 | Citroen CX Penthouse

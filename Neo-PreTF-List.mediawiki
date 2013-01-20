@@ -502,22 +502,22 @@
 |-
 | '''Barrage'''
 | [http://toyboxdx.com/datafiles/data/takatoku2/beetras.php Beetras] [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/gadolmobile.jpg Beet-Gadol]
-| FOC Insecticon / Energon '''[http://tfwiki.net/wiki/Insecticon_%28Energon%29 Insecticon]''' / FP Armored Battalion
+| Energon '''[http://tfwiki.net/wiki/Insecticon_%28Energon%29 Insecticon]''' / FP [http://kumastyledesigns.com/?p=1822 C-07] Teardown
 | [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture3305-beetras.html image]
 |-
 | Chop Shop
 | Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/gugalattacker.jpg Beet-Gugal]
-| ... / FOC Insecticon / [http://www.sector70.com/forum/photo.aspx?albumid=2946&apage=1&asort=6 custom] / FP Armored Battalion
-| [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture3305-beetras.html image]
+| ... / FP [http://kumastyledesigns.com/?p=1822 C-06] Blockade
+| [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture3305-beetras.html image] <br /> [http://www.sector70.com/forum/photo.aspx?albumid=2946&apage=1&asort=6 custom]
 |-
 | Ransack
 | Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/vadam.jpg Beet-Vadam]
-| ... / FOC Insecticon / [http://www.sector70.com/forum/photo.aspx?albumid=2945&apage=1&asort=6 custom] / FP Armored Battalion
-|
+| ... / FP [http://kumastyledesigns.com/?p=1822 C-08] Plunder
+| [http://www.sector70.com/forum/photo.aspx?albumid=2945&apage=1&asort=6 custom]
 |-
 | Venom
 | Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/zegunaattacker.jpg Beet-Zaguna]
-| ... / FP Armored Battalion
+| ... / 
 | [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture3305-beetras.html image]
 
 |-

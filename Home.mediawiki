@@ -209,7 +209,7 @@
 |-
 | Starscream
 | 
-| Takara MP-11 Starscream / 
+| Takara MP-11 Starscream
 |
 |-
 | Thundercracker
@@ -219,22 +219,22 @@
 |-
 | Brawn
 | 
-| ... /  
+| ... / ROTF Brawn (Deluxe, 2010)
 |
 |-
 | Bumblebee
 | 
-| ... /  
+| ... / Classics Bumblebee (Deluxe, 2006)
 |
 |-
 | Cliffjumper
 | 
-| ... /  
+| ... / Prime FE Cliffjumper (Deluxe, 2011)
 |
 |-
 | Gears
 | 
-| ... /  
+| ... / 
 |
 |-
 | Huffer
@@ -244,27 +244,27 @@
 |-
 | Soundwave
 | 
-| ... /  
+| Takara MP-13 Masterpiece Soundwave
 |
 |-
 | Buzzsaw
 | 
-| ... /  
+| Masterpiece Buzzsaw and Rumble (2013)
 |
 |-
 | Frenzy
 | 
-| ... /  
+| ... / 
 |
 |-
 | Laserbeak
 | 
-| ... /  
+| Takara MP-13 Masterpiece Soundwave
 |
 |-
 | Ravage
 | 
-| ... /  
+| MP-15 Rumble & Jaguar (set, 2013)
 |
 |-
 | Rumble
@@ -274,12 +274,12 @@
 |-
 | Camshaft
 | 
-| ... /  
+| ... / 
 |
 |-
 | Downshift
 | 
-| ... /  
+| ... / Energon Downshift (Deluxe, 2004) 
 |
 |-
 | Overdrive
@@ -298,32 +298,32 @@
 |-
 | Jetfire
 | 
-| ... /  
+| 2008 Yamato's 1/60 Scale VF-1S Roy Focker
 |
 |-
 | Shockwave
 | 
-| ... /  
+| ... / MP 2.0 Shockwave / FT Quake-Wave
 |
 |-
 | Bombshell
 | 
-| ... /  
+| ... / FP C-04 Causality Stormbomb
 |
 |-
 | Kickback
 | 
-| ... /  
+| ... / FP C-05 Causality Backfiery
 |
 |-
 | Shrapnel
 | 
-| ... /  
+| ... / FP C-03 Causality Thundershred 
 |
 |-
 | Grimlock
 | 
-| ... /  
+| ... / MP Grimlock
 |
 |-
 | Slag
@@ -346,49 +346,49 @@
 | ... /  
 |
 |-
-| Bonecrusher
+| '''Bonecrusher'''
 | 
-| ... /  
+| TFC-05 Neckbreaker
 |
 |-
-| Hook
+| '''Hook'''
 | 
-| ... /  
+| TFC-04 Dr. Crank
 |
 |-
-| Long Haul
+| '''Long Haul'''
 | 
-| ... /  
+| TFC-02 Heavy Labor
 |
 |-
-| Mixmaster
+| '''Mixmaster'''
 | 
-| ... /  
+| TFC-06 Madblender
 |
 |-
-| Scavenger
+| '''Scavenger'''
 | 
-| ... /  
+| TFC-01 Exgraver 
 |
 |-
-| Scrapper
+| '''Scrapper'''
 | 
-| ... /  
+| TFC-03 Structor
 |
 |-
-| Grapple
+| '''Grapple'''
 | 
-| ... /  
+| Solar Storm Grappel (Voyager, 2011)
 |
 |-
 | Hoist
 | 
-| ... /  
+| ... / 2007 Longarm (Deluxe, 2007)
 |
 |-
-| Inferno
+| '''Inferno'''
 | 
-| ... /  
+| Universe Inferno (Voyager, 2009)
 |
 |-
 | Red Alert
@@ -396,19 +396,19 @@
 | ... /  
 |
 |-
-| Skids
+| '''Skids'''
 | 
-| ... /  
+| ... / Energon Tow-Line (Deluxe, 2004) 
 |
 |-
-| Smokescreen
+| '''Smokescreen'''
 | 
-| ... /  
+| Cybertron Smokescreen (Deluxe Class, 2006)
 |
 |-
 | Tracks
 | 
-| ... /  
+| Turbo Tracks (Deluxe, 2010)
 |
 |-
 | Dirge
@@ -456,14 +456,14 @@
 | ... /  
 |
 |-
-| Perceptor
+| '''Perceptor'''
 | 
-| ... /  
+| ... / Perceptor (Deluxe, 2011)
 |
 |-
 | Blaster
 | 
-| ... /  
+| Device Label Broad Blast (2010)
 |
 |-
 | Topspin
@@ -488,30 +488,85 @@
 |-
 | Roadbuster
 | 
-| ... /  
+| ... / Animated Roadbuster Ultra Magnus (Leader, 2009)
 |
 |-
 | Whirl
 | 
-| ... /  
+| ... / DOTM Whirl (Human Alliance Basic, 2011)
 |
 |-
 | Barrage
 | 
-| ... /  
+| ... / FP C-07 Teardown
 |
 |-
 | Chop Shop
 | 
-| ... /  
+| ... / FP C-06 Blockade
 |
 |-
 | Ransack
 | 
-| ... /  
+| ... / FP C-08 Plunder
 |
 |-
 | Venom
+| 
+| ... / 
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| 
 | 
 | ... /  
 |

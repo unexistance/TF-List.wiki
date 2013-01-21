@@ -3,7 +3,7 @@
 |-
 | Generation One
 | Pre-G1
-| styles="width: 40%" || Neo-MicroMan
+| Neo-MicroMan                           
 | Notes
 |-
 | Frenzy <br /> Rumble

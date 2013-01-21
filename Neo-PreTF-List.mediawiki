@@ -1,10 +1,10 @@
-{| class="wikitable" style="width:100%"
+{| class="wikitable" style="width:100%;"
 !colspan="4"|MicroMan
 |-
-! style="width:15%;" | Generation One
-! style="width:30%;" | Pre-G1
+| Generation One
+| Pre-G1
 ! style="width:40%;" | Neo-MicroMan
-! style="width:15%;" | Notes
+| Notes
 |-
 | Frenzy <br /> Rumble
 | MC-01 Micross : BLUE <br /> MC-01 Micross : RED

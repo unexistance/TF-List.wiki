@@ -129,7 +129,7 @@
 |
 |-
 
-!colspan="4"|Neo G1 - 1984
+!colspan="4"|Neo-G1 - 1984 US Release
 |-
 
 ! Name
@@ -137,158 +137,158 @@
 ! Neo-G1
 ! Notes
 |-
-| '''Leader - Optimus Prime''' : Autobots
+| '''Optimus Prime'''
 | 1970s Freightliner FL86 COE Triple-axle Semi-Trailer Truck
-| '''Takara MP-10 Convoy (2011)'''
-| 
+| Masterpiece '''MP-10''' Convoy (2011)
+| Autobots : [http://www.tfu.info/1984/Autobot/OptimusPrime/optimusprime.htm Commander] <br />
 |-
-| '''Leader - Megatron''' : Decepticons
+| '''Megatron'''
 | 1930s Walther P38 U.N.C.L.E. Special
-| MP 2.0 / '''Hasbro Megatron (Leader, 2008)''' / MP-05?
-| 
+| MP 2.0 / Animated '''Megatron''' (Leader, 2008)
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Megatron/megatron.htm Leader] <br />
 |-
-| Bluestreak : Autobots
+| '''Bluestreak'''
 | 1970s Datsun 280Z Fairlady-Z : Blue
-| ... / 
-|
+| ... / Cybertron '''Hot Shot''' (Deluxe Class, 2005)
+| Autobots : [http://www.tfu.info/1984/Autobot/Bluestreak/bluestreak.htm Gunner] <br />
 |-
-| '''Hound''' : Autobots
+| '''Hound'''
 | 1950s Mitsubishi Jeep J59 : Green
-| '''Hasbro Autobot Hound (Deluxe, 2008)'''
-|
+| Universe Autobot '''Hound''' (Deluxe, 2008)
+| Autobots : [http://www.tfu.info/1984/Autobot/Hound/hound.htm Scout] <br />
 |-
-| '''Ironhide''' : Autobots
+| '''Ironhide'''
 | 1970s Nissan Datsun Vannette : Red
-| ... / '''Hasbro Recon Ironhide (Voyager, 2009)'''
-|
+| ROTF Recon '''Ironhide''' (Voyager, 2009)
+| Autobots : [http://www.tfu.info/1984/Autobot/Ironhide/ironhide.htm Security] <br />
 |-
-| '''Jazz''' : Autobots
+| '''Jazz'''
 | 1970s Martini Racing Porsche 935 : Racing
-| Takara UN-12 Autobot Jazz (Deluxe, 2010) / '''Hasbro Special Ops Jazz (Deluxe, 2010)'''
-| Porsche 911 Racing
+| United Autobot Jazz (Deluxe, 2010) / Special Ops '''Jazz''' (Deluxe, 2010)
+| Autobots : [http://www.tfu.info/1984/Autobot/Jazz/jazz.htm Special Ops] <br /> Porsche 911 Racing
 |-
-| '''Mirage''' : Autobots
+| '''Mirage'''
 | 1980s F1 Ligier JS11 : Blue
-| '''Hasbro Mirage (Classics Deluxe, 2006)'''
-| Driven by Jacques Lafitte 26, sponsored by Gitanes
+| Robot Masters '''Rijie''' (Basic, 2004)
+| Autobots : [http://www.tfu.info/1984/Autobot/Mirage/mirage.htm Spy] <br /> Driven by Jacques Lafitte 26, sponsored by Gitanes
 |-
 | Prowl
 | 1970s Datsun 280Z Fairlady-Z : Police
-| ... / MP 2.0
-|
+| Masterpiece MP-17 Prowl
+| Autobots : [http://www.tfu.info/1984/Autobot/Prowl/prowl.htm Military Strategist] <br />
 |-
 | '''Ratchet'''
 | 1970s Nissan Datsun Vannette : Ambulance
-| '''iGear PP05M Medical Specialist'''
-|
+| iGear '''PP05M''' - Medical Specialist
+| Autobots : [http://www.tfu.info/1984/Autobot/Ratchet/ratchet.htm Medic] <br />
 |-
 | '''Sideswipe'''
 | 1982 Lamborghini Countach LP 5000S
-| Takara MP-12 Lambor 
-|
+| Masterpiece '''MP-12''' Lambor 
+| Autobots : [http://www.tfu.info/1984/Autobot/Sideswipe/sideswipe.htm Warrior] <br />
 |-
 | Sunstreaker
 | 1982 Lamborghini Countach LP 5000S
-| ... / 
-| Same alt-mode with sideswipe, different bot-mode
+| ... / ROTF Swerve (Deluxe, 2009)
+| Autobots : [http://www.tfu.info/1984/Autobot/Sunstreaker/sunstreaker.htm Warrior] <br />
 |-
-| Trailbreaker
+| '''Trailbreaker'''
 | 1980s 4th-G Toyota Hilux Trekker
-| ... /  
-|
+| ... / Cybertron Red Alert (Deluxe Class, 2005)
+| Autobots : [http://www.tfu.info/1984/Autobot/Trailbreaker/trailbreaker.htm Defensive Strategist] <br />
 |-
-| Wheeljack
+| '''Wheeljack'''
 | 1970s Lancia Stratos HF Turbo
-| '''Hasbro Generations Wheeljack (Deluxe, 2011)'''
-|
+| Generations '''Wheeljack''' (Deluxe, 2011)
+| Autobots : [http://www.tfu.info/1984/Autobot/Wheeljack/wheeljack.htm Mechanical Engineer] <br />
 |-
 | Skywarp
-| 
-| '''Hasbro Leader Starscream'''
-|
+| 1970s McDonnell Douglas F-15 Eagle
+| Hasbro Leader '''Starscream'''
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Skywarp/skywarp.htm Warrior] <br />
 |-
 | Starscream
-| 
-| Takara MP-11 Starscream
-|
+| 1970s McDonnell Douglas F-15 Eagle
+| Masterpiece MP-11 Starscream Coronation Version (2012)
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Starscream/starscream.htm Air Commander] <br />
 |-
 | Thundercracker
-| 
-| '''iGear PP03L Lightning'''
-|
+| 1970s McDonnell Douglas F-15 Eagle
+| iGear - '''PP03L''' Lightning
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Thundercracker/thundercracker.htm Warrior] <br />
 |-
-| Brawn
-| 
-| ... / ROTF Brawn (Deluxe, 2010)
-|
+| '''Brawn'''
+| 1980s Land Rover Defender
+| ... / ROTF '''Brawn''' (Deluxe, 2010)
+| Autobots : [http://www.tfu.info/1984/Autobot/Brawn/brawn.htm Demolitions] <br />
 |-
-| Bumblebee
-| 
-| ... / Classics Bumblebee (Deluxe, 2006)
-|
+| '''Bumblebee'''
+| 1930s Volkswagen Beetle
+| ... / Classics '''Bumblebee''' (Deluxe, 2006)
+| Autobots : [http://www.tfu.info/1984/Autobot/Bumblebee/bumblebee.htm Espionage] <br />
 |-
-| Cliffjumper
-| 
-| ... / Prime FE Cliffjumper (Deluxe, 2011)
-|
+| '''Cliffjumper'''
+| 1970s Porsche 924
+| ... / Prime FE '''Cliffjumper''' (Deluxe, 2011)
+| Autobots : [http://www.tfu.info/1984/Autobot/Cliffjumper/cliffjumper.htm Warrior] <br />
 |-
 | Gears
-| 
-| ... / 
-|
+| ...
+| ... / Prime AM-17 Autobot '''Swerve''' (Voyager, 2012)
+| Autobots : [http://www.tfu.info/1984/Autobot/Gears/gears.htm Reconnaissance] <br />
 |-
 | Huffer
-| 
-| ... /  
-|
+| ...
+| ... /
+| Autobots : [http://www.tfu.info/1984/Autobot/Huffer/huffer.htm Construction Engineer] <br />
 |-
 | Soundwave
-| 
-| Takara MP-13 Masterpiece Soundwave
-|
+| 1970s Olympus MicroCassette Recorder / Player
+| Masterpiece MP-13 Soundwave with Laserbeak
+| Decepticons : [http://tfu.info/1984/Decepticon/Soundwave/soundwave.htm Communications] <br />
 |-
 | Buzzsaw
-| 
-| Masterpiece Buzzsaw and Rumble (2013)
-|
+| 1970s Olympus MicroCassette
+| ... /
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Buzzsaw/buzzsaw.htm Spy] <br />
 |-
 | Frenzy
-| 
-| ... / 
-|
+| 1970s Olympus MicroCassette
+| ... / Masterpiece MP-16 Frenzy & Buzzsaw (set, 2013) 
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Frenzy/frenzy.htm Warrior] <br />
 |-
 | Laserbeak
-| 
-| Takara MP-13 Masterpiece Soundwave
-|
+| 1970s Olympus MicroCassette
+| Masterpiece MP-13 Soundwave with Laserbeak
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Laserbeak/laserbeak.htm Interrogation] <br />
 |-
 | Ravage
-| 
-| MP-15 Rumble & Jaguar (set, 2013)
-|
+| 1970s Olympus MicroCassette
+| Masterpiece MP-15 Rumble & Jaguar (set, 2013)
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Ravage/ravage.htm Saboteur] <br />
 |-
 | Rumble
-| 
-| ... /  
-|
+| 1970s Olympus MicroCassette
+| ... / Masterpiece MP-15 Rumble & Jaguar (set, 2013)
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Rumble/rumble.htm Demolitions] <br />
 |-
 | Camshaft
-| 
-| ... / 
-|
+| 1970s Toyota Celica XX / Supra
+| ... / TFTM Bumblebee (Deluxe Class Classic Camaro, 2007)
+| Autobots : [http://www.tfu.info/1985/Autobot/Camshaft/camshaft.htm Scout] <br />
 |-
-| Downshift
-| 
-| ... / Energon Downshift (Deluxe, 2004) 
-|
+| '''Downshift'''
+| 1970s Mazda Savanna RX-7
+| ... / Energon '''Downshift''' (Deluxe, 2004) 
+| Autobots : [http://www.tfu.info/1985/Autobot/Downshift/downshift.htm Security Agent] <br />
 |-
 | Overdrive
-| 
-| ... /  
-|
+| 1970s Ferrari Berlinetta Boxer
+| ... / Animated [http://www.tfw2005.com/boards/radicons-customs/210167-universe-omnibot-overdrive-official-reboot.html Rodimus] Minor (Deluxe, 2010)
+| Autobots : [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm Strategist] <br />
 |-
 
-!colspan="4"|Neo G1 - 1985
+!colspan="4"|Neo G1 - 1985 US Release
 |-
 ! Name
 ! Alternate Mode
@@ -297,374 +297,542 @@
 
 |-
 | Jetfire
-| 
-| 2008 Yamato's 1/60 Scale VF-1S Roy Focker
-|
+| Cybertronian VF-1 [http://en.wikipedia.org/wiki/XB-70_Valkyrie Valkyrie] Jet
+| [http://www.macrossworld.com/macross/toys/VF-1-160-Review/VF-1S_review.html 2008] [http://eyeforthings.wordpress.com/2010/07/10/yamatos-macross-160-vf-1s-tv-type/ Yamato] 1/60 VF-1S
+| Autobots : [http://www.tfu.info/1985/Autobot/Jetfire/jetfire.htm Air Guardian] <br /> 
 |-
 | Shockwave
-| 
-| ... / MP 2.0 Shockwave / FT Quake-Wave
-|
+| Cybertronian Space Gun
+| ... / FT-03 Quake-Wave / Masterpiece MP XX Shockwave
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Shockwave/shockwave.htm Military Ops] <br />
 |-
 | Bombshell
-| 
+| Cybertronian Rhinoceros [http://en.wikipedia.org/wiki/Japanese_rhinoceros_beetle Beetle]
 | ... / FP C-04 Causality Stormbomb
-|
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Bombshell/bombshell.htm Psychological Warfare] <br />
 |-
 | Kickback
-| 
+| Cybertronian Short-horn [http://en.wikipedia.org/wiki/Grasshopper Grasshopper]
 | ... / FP C-05 Causality Backfiery
-|
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Kickback/kickback.htm Espionage] <br />
 |-
 | Shrapnel
-| 
+| Cybertronian Stag [http://en.wikipedia.org/wiki/Stag_beetle Beetle]
 | ... / FP C-03 Causality Thundershred 
-|
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Shrapnel/shrapnel.htm Electronic Warfare] <br />
 |-
 | Grimlock
 | 
 | ... / MP Grimlock
-|
+| Autobots : [] <br />
 |-
 | Slag
 | 
 | ... /  
-|
+| Autobots : [] <br />
 |-
 | Snarl
 | 
 | ... /  
-|
+| Autobots : [] <br />
 |-
 | Sludge
-| 
-| ... /  
 |
+| ... /  
+| Autobots : [] <br /> 
 |-
 | Swoop
 | 
 | ... /  
-|
+| Autobots : [] <br />
 |-
 | '''Bonecrusher'''
 | 
 | TFC-05 Neckbreaker
-|
+| Decepticons : [] <br />
 |-
 | '''Hook'''
 | 
 | TFC-04 Dr. Crank
-|
+| Decepticons : [] <br />
 |-
 | '''Long Haul'''
 | 
 | TFC-02 Heavy Labor
-|
+| Decepticons : [] <br />
 |-
 | '''Mixmaster'''
 | 
 | TFC-06 Madblender
-|
+| Decepticons : [] <br />
 |-
 | '''Scavenger'''
 | 
 | TFC-01 Exgraver 
-|
+| Decepticons : [] <br />
 |-
 | '''Scrapper'''
 | 
 | TFC-03 Structor
-|
+| Decepticons : [] <br />
 |-
 | '''Grapple'''
 | 
 | Solar Storm Grappel (Voyager, 2011)
-|
+| Autobots : [] <br />
 |-
 | Hoist
 | 
 | ... / 2007 Longarm (Deluxe, 2007)
-|
+| Autobots : [] <br />
 |-
 | '''Inferno'''
 | 
 | Universe Inferno (Voyager, 2009)
-|
+| Autobots : [] <br />
 |-
 | Red Alert
 | 
 | ... /  
-|
+| Autobots : [] <br />
 |-
 | '''Skids'''
 | 
 | ... / Energon Tow-Line (Deluxe, 2004) 
-|
+| Autobots : [] <br />
 |-
 | '''Smokescreen'''
 | 
 | Cybertron Smokescreen (Deluxe Class, 2006)
-|
+| Autobots : [] <br />
 |-
 | Tracks
 | 
 | Turbo Tracks (Deluxe, 2010)
-|
+| Autobots : [] <br />
 |-
 | Dirge
 | 
-| ... /  
-|
+| ... / iGear Coneheads
+| Decepticons : [] <br />
 |-
 | Ramjet
 | 
-| ... /  
-|
+| ... / iGear Coneheads
+| Decepticons : [] <br />
 |-
 | Thrust
 | 
-| ... /  
-|
+| ... / iGear Coneheads
+| Decepticons : [] <br />
 |-
 | Beachcomber
-| 
-| ... /  
-|
+| ... Dune Buggy
+| TFTM Hardtop
+| Autobots : [] <br />
 |-
 | Cosmos
 | 
-| ... /  
-|
+| ... / 
+| Autobots : [] <br />
 |-
 | Powerglide
-| 
+| 1970s Fairchild Republic A-10 Thunderbolt II
 | ... /  
-|
+| Autobots : [] <br />
 |-
 | Seaspray
-| 
+| ... Hovercraft
 | ... /  
-|
+| Autobots : [] <br />
 |-
 | Warpath
-| 
+| 1970s M551 Sheridan Light Tank
 | ... /  
-|
+| Autobots : [] <br />
 |-
 | Omega Supreme
 | 
-| ... /  
-|
+| ... / Project X Genesis
+| Autobots : [] <br />
 |-
 | '''Perceptor'''
 | 
-| ... / Perceptor (Deluxe, 2011)
-|
+| ... / '''Perceptor''' (Deluxe, 2011)
+| Autobots : [] <br />
 |-
-| Blaster
+| '''Blaster'''
 | 
-| Device Label Broad Blast (2010)
-|
+| Device Label '''Broad Blast''' (2010)
+| Autobots : [] <br />
 |-
 | Topspin
 | 
 | ... /  
-|
+| Autobots : [] <br />
 |-
 | Twintwist
 | 
 | ... /  
-|
+| Autobots : [] <br />
 |-
-| Astrotrain
-| 
-| ... /  
-|
+| '''Astrotrain'''
+| ... Space Shuttle / ... JNR D62 Steam Locomotive
+| ... / Armada '''Jetfire''' with Comettor (Giga-Con, 2003)
+| Decepticons : [] <br />
 |-
 | Blitzwing
-| 
+| ... MiG-25 Jet / ... Type-74 Battle Tank
 | ... /  
-|
+| Decepticons : [] <br />
 |-
-| Roadbuster
+| '''Roadbuster'''
 | 
-| ... / Animated Roadbuster Ultra Magnus (Leader, 2009)
-|
+| ... / Animated '''Roadbuster''' Ultra Magnus (Leader, 2009)
+| Autobots : [] <br />
 |-
-| Whirl
+| '''Whirl'''
 | 
-| ... / DOTM Whirl (Human Alliance Basic, 2011)
-|
+| ... / DOTM '''Whirl''' (Human Alliance Basic, 2011)
+| Autobots : [] <br />
 |-
 | Barrage
 | 
 | ... / FP C-07 Teardown
-|
+| Decepticons : [] <br />
 |-
 | Chop Shop
 | 
 | ... / FP C-06 Blockade
-|
+| Decepticons : [] <br />
 |-
 | Ransack
 | 
 | ... / FP C-08 Plunder
-|
+| Decepticons : [] <br />
 |-
 | Venom
 | 
 | ... / 
-|
+| Decepticons : [] <br />
 |-
-| 
-| 
-| ... /  
-|
+
+!colspan="4"|Neo-G1 - 1986 US Release
 |-
-| 
-| 
-| ... /  
-|
-|-
-| 
-| 
-| ... /  
-|
-|-
-| 
-| 
-| ... /  
-|
-|-
-| 
-| 
-| ... /  
-|
-|-
-| 
-| 
-| ... /  
-|
-|-
-| 
-| 
-| ... /  
-|
-|-
-| 
-| 
-| ... /  
-|
-|-
-| 
-| 
-| ... /  
-|
-|-
-| 
-| 
-| ... /  
-|
-|-
-| 
-| 
-| ... /  
-|
-|-
-| 
-| 
-| ... /  
-|
+
+! Name
+! Alternate Mode
+! Neo-G1
+! Notes
 
 |-
-| '''Rodimus Prime'''
-| Citroen CX Penthouse
-| '''CHUG Rodimus + [http://www.cooksux.com/2010/12/25/fp_protector/ FP] Protector'''
+| Ultra Magnus 
 | 
-|-
-| '''Hotrod''' - S01
-| Cybertronian Muscle Car
-| '''CHUG Rodimus'''
+| ... /  
 |
 |-
-| '''Kup - S01'''
-| Cybertronian Pickup Truck
-| '''CHUG Kup''' + head
+| '''Galvatron'''
+| Laser Cannon / Cybertronian Handgun
+| Energon '''Galvatron''' (Super, 2004)
 |
 |-
-| '''Blurr - S01'''
+| Blurr
 | Cybertronian Hovercar
-| '''CHUG Blurr''' / Energon Blurr
+| Animated Blurr (Deluxe, 2008)
 |
 |-
-| Autobot Mini-Vehicles Season 1
-| MicroMan MiniCAR
-| See MicroMan MiniCAR above
-| [http://tfwiki.net/wiki/Micro_Change#1983 tfwiki]
-|-
-| Beachcomber - Mini-Vehicle S02
-| Dune Buggy
-| TFTM Hardtop
+| Hot Rod / Rodimus Prime
+| 1970s Citroën CX Penthouse
+| Henkei Hot '''Rodimus''' (Deluxe, 2008) + [http://www.cooksux.com/2010/12/25/fp_protector/ FP] Protector
 |
 |-
-| Cosmos - Mini-Vehicle S02
-| UFO
-| TBD
+| '''Kup'''
+| Cybertronian Pickup Truck
+| '''Animated''' CYBERTRON Mode Optimus Prime (Deluxe, 2008)
 |
 |-
-| '''Powerglide''' - Mini-Vehicle S02
-| A-10 Thunderbolt II
-| '''DOTM Powerglide''' / TBD
+| '''Cyclonus'''
+| Cybertronian Fighter Jets
+| Beast Machine '''Jetstorm''' (Ultra, 2000)
 |
 |-
-| Seaspray - Mini-Vehicle S02
-| Hovercraft
-| TBD / CHUG Seaspray
+| Scourge
+| 
+| ... /  
 |
 |-
-| '''Warpath''' - Mini-Vehicle S02
-| M551 Sheridan Tank
-| '''CHUG Legend Warpath''' / TBD
+| Wreck-Gar
+| 
+| ... /  
 |
 |-
-| '''Wheelie''' - Mini-Vehicles S03
+| '''Broadside'''
+| ... F18 Hornet / ... Nimitz Aircraft Carrier
+| FP Warbot WB003 - '''Assaulter'''
+|
+|-
+| Octane
+| ... Tank Truck / ... KC-135 Stratotanker
+| ... /  
+|
+|-
+| Sandstorm
+| Dune Buggy / Sikorsky S-61
+| ... /  
+|
+|-
+| Springer
+| Cybertronian AH-64 Apache / Armored Car
+| ... / Energon '''Bulkhead''' (Ultra, 2004)
+|
+|-
+| Gnaw
+| 
+| ... /  
+|
+|-
+| Metroplex
+| 
+| ... /  
+|
+|-
+| Trypticon
+| 
+| ... /  
+|
+|-
+| Hubcap
+| 
+| ... /  
+|
+|-
+| Outback
+| 
+| ... /  
+|
+|-
+| Pipes
+| 
+| ... /  
+|
+|-
+| Swerve
+| 
+| ... /  
+|
+|-
+| Tailgate
+| 
+| ... /  
+|
+|-
+| Wheelie
 | Cybertronian Car
-| '''CHUG Legend Wheelie''' / TBD
+| ... /  
 |
 |-
-| Dinobots
-| Diaclone Dino
-| See Diaclone Dino
+| Runabout
+| 
+| ... /  
 |
 |-
-| Jetfire - Air Guardian
-| Takatoku Super Valkyrie VF-1S
-| Macross VF-1J Hikaru [http://www.ebay.com.my/sch/?_nkw=vf+1j+60 ebay/my]
+| Runamuck
+| 
+| ... /  
 |
 |-
-| Blaster - Communications
-| Microman MC-21 AM Radio
-| See MicroMan MC-21
+| Razorclaw
+| 
+| ... /  
 |
 |-
-| Perceptor - Scientist
-| MicroMan MC-20 Microscope
-| See MicroMan MC-20
+| Divebomb
+| 
+| ... /  
 |
 |-
-| Sky Lynx - Lieutenant Commander
-| ToyBox
-| See ToyBox above
+| Headstrong
+| 
+| ... /  
 |
 |-
-| The Last Autobot
-| Space Cruiser
-| CHUG Vector Prime
+| Rampage
+| 
+| ... /  
+|
+|-
+| Tantrum
+| 
+| ... /  
+|
+|-
+| Eject
+| 
+| ... /  
+|
+|-
+| Frenzy
+| 
+| ... /  
+|
+|-
+| Ramhorn
+| 
+| ... /  
+|
+|-
+| Ratbat
+| 
+| ... /  
+|
+|-
+| Rewind
+| 
+| ... /  
+|
+|-
+| Steeljaw
+| 
+| ... /  
+|
+|-
+| Skylynx
+| 
+| ... /  
+|
+|-
+| Reflector
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| Silverbolt
+| ... Concorde
+| ... /  
+| Autobots : [] <br />
+|-
+| Air Raid
+| ... F-15 Eagle
+| ... /  
+| Autobots : [] <br />
+|-
+| Fireflight
+| ... F-4 Phantom
+| ... /  
+| Autobots : [] <br />
+|-
+| Skydive
+| ... F-16 Falcon
+| ... /  
+| Autobots : [] <br />
+|-
+| Slingshot
+| ... Harrier
+| ... /  
+| Autobots : [] <br />
+|-
+| Motormaster
+| ... Kenworth COE & Trailer
+| ... /  
+| Decepticons : [] <br />
+|-
+| Breakdown
+| ... Lamborghini Countach
+| ... /  
+| Decepticons : [] <br />
+|-
+| Dead End
+| ...  Porsche 928
+| ... /  
+| Decepticons : [] <br />
+|-
+| Dragstrip
+| ...  Tyrrell P34
+| ... /  
+| Decepticons : [] <br />
+|-
+| Wildrider
+| ... Ferrari 308 GTO
+| ... /  
+| Decepticons : [] <br />
+|-
+| Hotspot
+| ... Fire Engine
+| ... /  
+| Autobots : [] <br />
+|-
+| Blades
+| ... UH-1 Iroquois fire helicopter
+| ... /  
+| Autobots : [] <br />
+|-
+| First Aid
+| ... Toyota Previa Ambulance
+| ... /  
+| Autobots : [] <br />
+|-
+| Groove
+| ... Honda Goldwing police interceptor
+| ... /  
+| Autobots : [] <br />
+|-
+| Streetwise
+| ... Nissan 300ZX police cruiser
+| ... /  
+| Autobots : [] <br />
+|-
+| Onslaught
+| ... Missile-carrying Truck
+| ... /  
+| Decepticons : [] <br />
+|-
+| Blast Off
+| ... Shuttle
+| ... /  
+| Decepticons : [] <br />
+|-
+| Brawl
+| ... Tank
+| ... /  
+| Decepticons : [] <br />
+|-
+| Swindle
+| ... Jeep
+| ... /  
+| Decepticons : [] <br />
+|-
+| Vortex
+| ... Helicopter
+| ... /  
+| Decepticons : [] <br />
+|-
+| 
+| 
+| ... /  
+|
+|-
+
+!colspan="4"|Neo-G1 - MISC
+|-
+
+! Name
+! Alternate Mode
+! Neo-G1
+! Notes
+|-
+| 
+| 
+| ... /  
 |
 |-
 | Elita-One - Fembot Commander
 | Cybertronian Car Pink
-| TBD
+| ...
 |
 |-
 | '''Chromia''' - Fembot
@@ -674,12 +842,12 @@
 |-
 | Firestar - Fembot
 | Cybertronian Pickup Red
-| TBD
+| ...
 |
 |-
 | Moonracer - Fembot
 | Cybertronian Car Green
-| TBD
+| ...
 |
 |-
 | '''Arcee''' - Fembot
@@ -687,84 +855,14 @@
 | '''TFA Arcee'''
 |
 |-
-| Glyph - Fembot
-| MicroMan MC-04 Volkwagon Blue
-| See MicroMan MC-04 Volkwagon Blue
-|
-|-
-| Superion - Aerialbots Combiner
-| Diaclone Jizai Gattai
-| See Diaclone Jizai Gattai
-|
-|-
-| Defensor - Protectobots Combiner
-| Diaclone Jizai Gattai
-| See Diaclone Jizai Gattai
-|
-|-
-| Computron - Technobots Combiner
-| Diaclone Jizai Gattai
-| See Diaclone Jizai Gattai
-|
-|-
-| Ultra Magnus - Wreckers Leader
-| Diaclone Powered Convoy
-| See Diaclone Powered Convoy above
-|
-|-
 | '''Impactor''' - Wreckers
 | Cybertronian Tank w/ Drill / [http://en.wikipedia.org/wiki/R-400_Oka R-400] Oka
 | '''Cybertron Defense Red Alert'''
 | [http://tfwiki.net/wiki/Red_Alert_%28Armada%29#Cybertron tfwiki]
 |-
-| Inferno - Wreckers
-| Diaclone Car 10
-| See Diaclone Car 10 above
-|
-|-
-| Roadbuster - Wreckers
-| Takatoku Dorvack Mugen Calibur
-| See Takatoku Dorvack Mugen Calibur above
-|
-|-
-| Whirl - Wreckers
-| Takatoku Ovelon Gazette
-| See Takatoku Ovelon Gazette above
-|
-|-
 | '''Leadfoot''' - Wreckers
 | F1 Racer
 | '''PCC Leadfoot'''
-|
-|-
-| Topspin - Wreckers
-| Diaclone Attack / Baku-Ten
-| See Diaclone Attack / Baku-Ten above
-|
-|-
-| Twin Twist - Wreckers
-| Diaclone Attack / Baku-Ten
-| See Diaclone Attack / Baku-Ten above
-|
-|-
-| '''Springer''' - Triple-Changer
-| Cybertronian AH-64 Apache / Armored Car
-| '''Energon Bulkhead'''
-|
-|-
-| Broadside - Triple-Changer
-| F18 Hornet / Nimitz Aircraft Carrier
-| [http://www.tfw2005.com/transformers-news/3rd-party-unlicensed-41/fansproject-warbot-assaulter-prototype-photos-175371/ FP] Assaulter
-|
-|-
-| Sandstorm - Triple-Changer
-| Dune Buggy / Sikorsky S-61
-| TBD
-|
-|-
-| Fortress Maximus - Headmasters
-| City-Fortess / Battle Station
-| RID Brave Max
 |
 |-
 | '''Nightbeat''' - Headmasters
@@ -772,196 +870,18 @@
 | '''Energon Hot Shot'''
 |
 |-
-|
-|
-| TBD
-|
-|-
-|
-|
-| TBD
-|
-|-
-
-|-
-!colspan="4"|Neo G1 - Decepticons
-|-
-
-! Generation One
-! Alternate Mode
-! Neo-G1
-! Notes
-|-
-
-| Megatron - Leader
-| MicroMan MC-12
-| See MicroMan MC-12 above
-|
-|-
-| '''Galvatron''' - Leader
-| Laser Cannon / Cybertronian Handgun
-| '''Energon [http://www.cliffbee.com/reviews/engalvatron.php Galvatron]'''
-| [http://tfwiki.net/wiki/Galvatron_%28G1%29 tfwiki] [http://www.tfu.info/1986/Decepticon/Galvatron/galvatron.htm tfu]
-|-
-| Shockwave - Military Ops Commander
-| ToyCo Astro Magnum
-| See ToyCo Astro Magnum above
-|
-|-
-| Lord Straxus - Polyhex Governor
-| Mobile Cannon
-| TBD
-|
-|-
-| '''Battle Black Convoy''' - Tanker Truck
-| Western Star Truck
-| '''RiD Nemesis Prime'''
-|
-|-
-| Starscream - Air Commander - Seekers S01
-| Diaclone F-15 Jet Grey
-| See Diaclone F-15 Jet Acrobat above
-|
-|-
-| Thundercracker - Seekers S01
-| Diaclone F-15 Jet Blue
-| See Diaclone F-15 Jet Blue above
-|
-|-
-| '''Skywarp''' - Seekers S01
-| F-15 Eagle Black
-| '''ROTF Leader Starscream''' re-paint
-|
-|-
-| Sunstorm - Seekers S01
-| F-15 Eagle Yellow
-| TBD
-|
-|-
-| Acid Storm - Seekers S01
-| F-15 Eagle Dark Green
-| TBD
-|
-|-
-| Thrust - Seekers S02
-| Modified F-15 VTOL Red w/ Silver Wings [http://www.tf-1.com/articles/eurous/earlyjets/ejmystery1a.jpg pic]
-| TBD / iGear Coneheads
-|
-|-
-| Dirge - Seekers S02
-| Modified F-15 Dark Blue w/ Gold Wings [http://www.tf-1.com/articles/eurous/earlyjets/ejmystery2a.jpg pic]
-| TBD / iGear Coneheads
-|
-|-
-| Ramjet - Seekers S02
-| Modified F-15 Grey w/ Maroon Wings [http://www.tf-1.com/articles/eurous/earlyjets/ejmystery3a.jpg pic]
-| TBD / iGear Coneheads
-|
-|-
-| '''Cyclonus''' - Jets S03
-| Cybertronian Fighter Jets
-| '''BM Ultra Jetstorm'''
-| 
-|-
-| Scourge - Jets S03
-| Cybertronian Flying Hovercraft
-| TFTM 2007 Leader Megatron
-| 
-|-
-| Soundwave - Communications
-| MicroMan MC-10
-| See MicroMan MC-10 above
-|
-|-
-| Reflector - Reconnaisance
-| MicroMan MC-05
-| See MicroMan MC-05 above
-|
-|-
-| Nightbird - Ninja Drone
-| Human-built Ninja-bot
-| TBD
-|
-|-
-| Trypticon
-| Batle-City / T-Rex
-| TBD / G1 Trypticon / Build
-|
-|-
-| Shrapnel - Electronic Warfare
-| Diaclone Insecter
-| See Diaclone Insecter above
-|
-|-
-| Kickback - Espionage
-| Diaclone Insecter
-| See Diaclone Insecter above
-|
-|-
-| Bombshell - Psychological Warfare
-| Diaclone Insecter
-| See Diaclone Insecter above
-|
-|-
-| Devastator - Constructicons Combiner
-| Diaclone Jizai Gattai
-| See Diaclone Jizai Gattai above
-|
-|-
-| Menasor - Stucticons Combiner
-| Diaclone Jizai Gattai
-| See Diaclone Jizai Gattai above
-|
-|-
-| Bruticus - Combaticons Combiner
-| Diaclone Jizai Gattai
-| See Diaclone Jizai Gattai above
-|
-|-
-| Blitzwing - Triple-Changers
-| MiG-25 Jet / Type-74 Battle Tank
-| TBD
-|
-|-
-| '''Astrotrain''' - Triple-Changers
-| Space Shuttle / JNR D62 Steam Locomotive
-| '''Armada Jetfire''' [http://tfwiki.net/wiki/Astrotrain_%28Cybertron%29#Toys why]
-|
-|-
-| Octane - Triple-Changers
-| Tank Truck / KC-135 Stratotanker
-| TBD
-|
-|-
 | Sixshot - Six-Changer
 | Jet / Armored Car / Ramming tank / Wolf / Laser Pistol
-| MMC Hexatron
+| MMC Reformatted R-01 - Terminus Hexatron
 |
 |-
-| Blitzwing - Triple-Changers
-| MiG-25 Jet / Type-74 Battle Tank
-| TBD
-|
-|-
-| '''Runamuck''' - Battlechargers
-| Pontiac Trans-Am White
-| FE Vehicon White
-|
-|-
-| '''Runabout''' - Battlechargers
-| Lotus Esprit Black
-| FE Vehicon Black
-|
-|-
-| Scorponok - Headmasters
-| Scorpion / City
-| Dark Scorponok
+| '''Nemesis Prime'''
+| ... Western Star 4964EX
+| RiD Scourge (Decepticon, 2002)
 |
 |-
 | 
 | 
-| TBD
+| ... /  
 |
 |-
-
-|}

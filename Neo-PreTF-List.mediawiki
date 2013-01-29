@@ -1,7 +1,7 @@
 {| class="wikitable" style="width:100%;"
 !colspan="4"|MicroMan
 |-
-| Generation One
+| Generation One Name
 | Pre-G1
 ! style="width:40%;" | Neo-MicroMan
 | Notes
@@ -266,6 +266,41 @@
 |
 |
 |-
+| Shōki
+| [http://www.tfw2005.com/boards/members/omnibus-prime-41977-albums-teh-omnibus-collection-picture743-diaclone-trainbots.jpg Trainbot] No. 1 Type 0 Shinkansen : WHITE/BLUE
+|
+|
+|-
+| Getsuei
+| Trainbot No. 2 EF65-1000 Electric Locomotive : BLUE/YELLOW
+|
+|
+|-
+| Yukikaze
+| Trainbot No. 3 200 Series Shinkansen : WHITE/BLUE
+|
+|
+|-
+| Suiken
+| Trainbot No. 4 Tokai-type 153 Express locomotive : RED/GREEN
+|
+|
+|-
+| Seizan
+| Trainbot No. 5 485 Series Limited Express Electric Locomotive : YELLOW/RED
+|
+|
+|-
+| Kaen
+| Trainbot No. 6 DE10 diesel locomotive : RED/GREY
+|
+|
+|-
+|
+|
+|
+|
+|-
 | '''Bonecrusher'''
 | Construction Robo No. 1 Bulldozer : ORANGE
 | '''TFC-05 Neckbreaker'''
@@ -342,7 +377,7 @@
 |
 
 |-
-!colspan="4"|Diaclone Jizai Gattai
+!colspan="4"|Diaclone - Jizai Gattai
 |-
 
 ! Generation One

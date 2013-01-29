@@ -332,11 +332,11 @@
 |
 |-
 | Overcharge
-| [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin036.jpg Triplechanger] Jet-Type White MiG-25 / Green Mitsubishi Type 74 tank
+| [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin036.jpg Triplechanger] Jet-Type MiG-25 : WHITE / Mitsubishi Type 74 tank : GREEN
 | ...
 |
 |-
-| N/A
+| ...
 | [http://diaclone.net/orid/diatri/d092.html Triplechanger] Heli-Type
 | ...
 |
@@ -351,9 +351,9 @@
 ! Notes
 |-
 | Metroplex
-| City / Mobile Battle Station
+| Multi-level City / Mobile Battle Station
 | ...
-|
+| 
 |-
 |
 |
@@ -361,27 +361,27 @@
 |
 |-
 | Silverbolt
-| White Concorde SST - Aerialbots
+| Concorde SST : WHITE
 | TFC Uranos
 |
 |-
 | Air Raid
-| Black F-15C Eagle	- Aerialbots
+| McDonnell Douglas F-15 Eagle : BLACK
 | TFC Uranos
 |
 |-
 | Fireflight
-| Red F-4B Phantom II - Aerialbots
+| McDonnell Douglas F-4B Phantom II : RED
 | TFC Uranos
 |
 |-
 | Skydive
-| Blue F-16C Fighting Falcon - Aerialbots
+| General Dynamics F-16 Fighting Falcon : BLUE
 | TFC Uranos
 |
 |-
 | Slingshot
-| White Sea AV-8B Harrier II VTOL - Aerialbots
+| McDonnell Douglas AV-8B Harrier II VTOL : WHITE
 | TFC Uranos
 |
 |-
@@ -391,27 +391,27 @@
 |
 |-
 | Motormaster
-| Black Kenworth K100 Aerodyne			-   Stunticons
+| Kenworth K100 Aerodyne : BLACK
 | ... / TFC?
 |
 |-
-| '''Drag Strip'''
-| Yellow Tyrrell P34 Six-Wheeler				-   Stunticons
+| Drag Strip
+| Tyrrell P34 : YELLOW
 | ... / TFC?
 |
 |-
 | Dead End
-| Maroon Porsche 928						-   Stunticons
+| Porsche 928 GT : Maroon
 | ... / TFC?
 |
 |-
 | Wildrider
-| Black Ferrari 308 GTB						-   Stunticons
+| Ferrari 308 GTB : BLACK
 | ... / TFC?
 |
 |-
 | Breakdown
-| White Lamborghini Countach				-   Stunticons
+| Lamborghini Countach : WHITE
 | ... / TFC?
 |
 |-
@@ -421,13 +421,13 @@
 |
 |-
 | Onslaught
-| Blue Anti Aircraft Truck						-   Combaticons
+| Mobile Anti-aircraft Truck : BLUE
 | ... / TFC?
 |
 |-
 | '''Brawl'''
 | Green Leopard 1 Tank						-   Combaticons
-| '''TFTM Leader Brawl''' | TFC?
+| '''TFTM Leader Brawl''' / TFC?
 |
 |-
 | Blast Off
@@ -437,7 +437,7 @@
 |-
 | Swindle
 | Tan FMC XR311 Infantry Support			-   Combaticons
-| ... / TFA Swindle | TFC?
+| ... / TFC?
 |
 |-
 | Vortex

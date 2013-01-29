@@ -1,8 +1,8 @@
 {| class="wikitable" style="width:100%;"
 !colspan="4"|MicroMan
 |-
-| Generation One Name
-| Pre-G1
+| G1 Name
+| MicroMan Name
 ! style="width:40%;" | Neo-MicroMan
 | Notes
 |-
@@ -90,8 +90,8 @@
 !colspan="4"|Diaclone
 |-
 
-! Generation One
-! Pre-G1
+! G1 Name
+! Diaclone Name
 ! Neo-Diaclone
 ! Notes
 |-
@@ -380,8 +380,8 @@
 !colspan="4"|Diaclone - Jizai Gattai
 |-
 
-! Generation One
-! Pre-G1
+! G1 Name
+! Alt-Mode
 ! Neo-Diaclone
 ! Notes
 |-
@@ -515,8 +515,8 @@
 !colspan="4"|Takatoku
 |-
 
-! Generation One
-! Pre-G1
+! G1 Name
+! Takatoku Name
 ! Neo-Takatoku
 ! [http://toyboxdx.com/datafiles/data/takatoku2/ Notes]
 |-
@@ -559,7 +559,7 @@
 !colspan="4"|Miscellaneous
 |-
 
-! Generation One
+! G1 Name
 ! Pre-G1
 ! Neo-G1
 ! Notes

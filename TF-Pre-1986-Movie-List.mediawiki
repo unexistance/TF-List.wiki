@@ -127,4 +127,164 @@
 |
 |
 
+|-
+!colspan="4"|Neo-G1 - 1984 US Release
+|-
+
+! Name
+! Alternate Mode
+! Neo-G1
+! Notes
+
+|-
+| '''Optimus Prime'''
+| 1970s Freightliner FL86 COE Triple-axle Semi-Trailer Truck
+| Masterpiece '''MP-10''' Convoy (2011)
+| Autobots : [http://www.tfu.info/1984/Autobot/OptimusPrime/optimusprime.htm Commander] <br />
+|-
+| '''Megatron'''
+| 1930s Walther P38 U.N.C.L.E. Special
+| MP 2.0 / Animated '''Megatron''' (Leader, 2008)
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Megatron/megatron.htm Leader] <br />
+|-
+| '''Bluestreak'''
+| 1970s Datsun 280Z Fairlady-Z : Blue
+| ... / Cybertron '''Hot Shot''' (Deluxe Class, 2005)
+| Autobots : [http://www.tfu.info/1984/Autobot/Bluestreak/bluestreak.htm Gunner] <br />
+|-
+| '''Hound'''
+| 1950s Mitsubishi Jeep J59 : Green
+| Universe Autobot '''Hound''' (Deluxe, 2008)
+| Autobots : [http://www.tfu.info/1984/Autobot/Hound/hound.htm Scout] <br />
+|-
+| '''Ironhide'''
+| 1970s Nissan Datsun Vannette : Red
+| ROTF Recon '''Ironhide''' (Voyager, 2009)
+| Autobots : [http://www.tfu.info/1984/Autobot/Ironhide/ironhide.htm Security] <br />
+|-
+| '''Jazz'''
+| 1970s Martini Racing Porsche 935 : Racing
+| United Autobot Jazz (Deluxe, 2010) / Special Ops '''Jazz''' (Deluxe, 2010)
+| Autobots : [http://www.tfu.info/1984/Autobot/Jazz/jazz.htm Special Ops] <br /> Porsche 911 Racing
+|-
+| '''Mirage'''
+| 1980s F1 Ligier JS11 : Blue
+| Robot Masters '''Rijie''' (Basic, 2004)
+| Autobots : [http://www.tfu.info/1984/Autobot/Mirage/mirage.htm Spy] <br /> Driven by Jacques Lafitte 26, sponsored by Gitanes
+|-
+| Prowl
+| 1970s Datsun 280Z Fairlady-Z : Police
+| Masterpiece MP-17 Prowl
+| Autobots : [http://www.tfu.info/1984/Autobot/Prowl/prowl.htm Military Strategist] <br />
+|-
+| '''Ratchet'''
+| 1970s Nissan Datsun Vannette : Ambulance
+| iGear '''PP05M''' - Medical Specialist
+| Autobots : [http://www.tfu.info/1984/Autobot/Ratchet/ratchet.htm Medic] <br />
+|-
+| '''Sideswipe'''
+| 1982 Lamborghini Countach LP 5000S
+| Masterpiece '''MP-12''' Lambor 
+| Autobots : [http://www.tfu.info/1984/Autobot/Sideswipe/sideswipe.htm Warrior] <br />
+|-
+| Sunstreaker
+| 1982 Lamborghini Countach LP 5000S
+| ... / ROTF Swerve (Deluxe, 2009)
+| Autobots : [http://www.tfu.info/1984/Autobot/Sunstreaker/sunstreaker.htm Warrior] <br />
+|-
+| '''Trailbreaker'''
+| 1980s 4th-G Toyota Hilux Trekker
+| ... / Cybertron Red Alert (Deluxe Class, 2005)
+| Autobots : [http://www.tfu.info/1984/Autobot/Trailbreaker/trailbreaker.htm Defensive Strategist] <br />
+|-
+| '''Wheeljack'''
+| 1970s Lancia Stratos HF Turbo
+| Generations '''Wheeljack''' (Deluxe, 2011)
+| Autobots : [http://www.tfu.info/1984/Autobot/Wheeljack/wheeljack.htm Mechanical Engineer] <br />
+|-
+| Skywarp
+| 1970s McDonnell Douglas F-15 Eagle
+| Hasbro Leader '''Starscream'''
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Skywarp/skywarp.htm Warrior] <br />
+|-
+| Starscream
+| 1970s McDonnell Douglas F-15 Eagle
+| Masterpiece MP-11 Starscream Coronation Version (2012)
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Starscream/starscream.htm Air Commander] <br />
+|-
+| Thundercracker
+| 1970s McDonnell Douglas F-15 Eagle
+| iGear - '''PP03L''' Lightning
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Thundercracker/thundercracker.htm Warrior] <br />
+|-
+| '''Brawn'''
+| 1980s Land Rover Defender
+| ... / ROTF '''Brawn''' (Deluxe, 2010)
+| Autobots : [http://www.tfu.info/1984/Autobot/Brawn/brawn.htm Demolitions] <br />
+|-
+| '''Bumblebee'''
+| 1930s Volkswagen Beetle
+| ... / Classics '''Bumblebee''' (Deluxe, 2006)
+| Autobots : [http://www.tfu.info/1984/Autobot/Bumblebee/bumblebee.htm Espionage] <br />
+|-
+| '''Cliffjumper'''
+| 1970s Porsche 924
+| ... / Prime FE '''Cliffjumper''' (Deluxe, 2011)
+| Autobots : [http://www.tfu.info/1984/Autobot/Cliffjumper/cliffjumper.htm Warrior] <br />
+|-
+| Gears
+| ...
+| ... / Prime AM-17 Autobot '''Swerve''' (Voyager, 2012)
+| Autobots : [http://www.tfu.info/1984/Autobot/Gears/gears.htm Reconnaissance] <br />
+|-
+| Huffer
+| ...
+| ... /
+| Autobots : [http://www.tfu.info/1984/Autobot/Huffer/huffer.htm Construction Engineer] <br />
+|-
+| Soundwave
+| 1970s Olympus MicroCassette Recorder / Player
+| Masterpiece MP-13 Soundwave with Laserbeak
+| Decepticons : [http://tfu.info/1984/Decepticon/Soundwave/soundwave.htm Communications] <br />
+|-
+| Buzzsaw
+| 1970s Olympus MicroCassette
+| ... /
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Buzzsaw/buzzsaw.htm Spy] <br />
+|-
+| Frenzy
+| 1970s Olympus MicroCassette
+| ... / Masterpiece MP-16 Frenzy & Buzzsaw (set, 2013) 
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Frenzy/frenzy.htm Warrior] <br />
+|-
+| Laserbeak
+| 1970s Olympus MicroCassette
+| Masterpiece MP-13 Soundwave with Laserbeak
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Laserbeak/laserbeak.htm Interrogation] <br />
+|-
+| Ravage
+| 1970s Olympus MicroCassette
+| Masterpiece MP-15 Rumble & Jaguar (set, 2013)
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Ravage/ravage.htm Saboteur] <br />
+|-
+| Rumble
+| 1970s Olympus MicroCassette
+| ... / Masterpiece MP-15 Rumble & Jaguar (set, 2013)
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Rumble/rumble.htm Demolitions] <br />
+|-
+| Camshaft
+| 1970s Toyota Celica XX / Supra
+| ... / TFTM Bumblebee (Deluxe Class Classic Camaro, 2007)
+| Autobots : [http://www.tfu.info/1985/Autobot/Camshaft/camshaft.htm Scout] <br />
+|-
+| '''Downshift'''
+| 1970s Mazda Savanna RX-7
+| ... / Energon '''Downshift''' (Deluxe, 2004) 
+| Autobots : [http://www.tfu.info/1985/Autobot/Downshift/downshift.htm Security Agent] <br />
+|-
+| Overdrive
+| 1970s Ferrari Berlinetta Boxer
+| ... / Animated [http://www.tfw2005.com/boards/radicons-customs/210167-universe-omnibot-overdrive-official-reboot.html Rodimus] Minor (Deluxe, 2010)
+| Autobots : [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm Strategist] <br />
+
 |}

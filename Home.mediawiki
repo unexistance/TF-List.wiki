@@ -3,10 +3,10 @@
 {| class="wikitable"
 
 |-
-| Name
-| Function
-| Toy
-| Notes
+! Name
+! Function
+! Toy
+! Notes
 |-
 | '''Prima'''
 | Leader of 13 / Warrior of Light
@@ -204,7 +204,7 @@
 | Generations '''Wheeljack''' (Deluxe, 2011)
 | Autobots : [http://www.tfu.info/1984/Autobot/Wheeljack/wheeljack.htm Mechanical Engineer] <br />
 |-
-| Skywarp
+| '''Skywarp'''
 | 1970s McDonnell Douglas F-15 Eagle
 | Hasbro Leader '''Starscream'''
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Skywarp/skywarp.htm Warrior] <br />
@@ -214,7 +214,7 @@
 | Masterpiece MP-11 Starscream Coronation Version (2012)
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Starscream/starscream.htm Air Commander] <br />
 |-
-| Thundercracker
+| '''Thundercracker'''
 | 1970s McDonnell Douglas F-15 Eagle
 | iGear - '''PP03L''' Lightning
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Thundercracker/thundercracker.htm Warrior] <br />
@@ -234,7 +234,7 @@
 | ... / Prime FE '''Cliffjumper''' (Deluxe, 2011)
 | Autobots : [http://www.tfu.info/1984/Autobot/Cliffjumper/cliffjumper.htm Warrior] <br />
 |-
-| Gears
+| '''Gears'''
 | ...
 | ... / Prime AM-17 Autobot '''Swerve''' (Voyager, 2012)
 | Autobots : [http://www.tfu.info/1984/Autobot/Gears/gears.htm Reconnaissance] <br />
@@ -351,57 +351,57 @@
 | '''Bonecrusher'''
 | 
 | TFC-05 Neckbreaker
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Bonecrusher/bonecrusher.htm Demolitions] <br />
 |-
 | '''Hook'''
 | 
 | TFC-04 Dr. Crank
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Hook/hook.htm Surgical Engineer] <br />
 |-
 | '''Long Haul'''
 | 
 | TFC-02 Heavy Labor
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1985/Decepticon/LongHaul/longhaul.htm Transport] <br />
 |-
 | '''Mixmaster'''
 | 
 | TFC-06 Madblender
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Mixmaster/mixmaster.htm Materials Fabrication] <br />
 |-
 | '''Scavenger'''
 | 
 | TFC-01 Exgraver 
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Scavenger/scavenger.htm Mining & Salvage] <br />
 |-
 | '''Scrapper'''
 | 
 | TFC-03 Structor
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Scrapper/scrapper.htm Demolitions] <br />
 |-
 | '''Grapple'''
 | 
-| Solar Storm Grappel (Voyager, 2011)
-| Autobots : [] <br />
+| Solar Storm '''Grappel''' (Voyager, 2011)
+| Autobots : [http://www.tfu.info/1985/Autobot/Grapple/grapple.htm Architect] <br />
 |-
 | Hoist
 | 
-| ... / 2007 Longarm (Deluxe, 2007)
-| Autobots : [] <br />
+| ... / TFTM '''Longarm''' (Deluxe, 2007)
+| Autobots : [http://www.tfu.info/1985/Autobot/Hoist/hoist.htm Maintenance] <br />
 |-
 | '''Inferno'''
 | 
-| Universe Inferno (Voyager, 2009)
-| Autobots : [] <br />
+| Universe '''Inferno''' (Voyager, 2009)
+| Autobots : [http://www.tfu.info/1985/Autobot/Inferno/inferno.htm Search & Rescue] <br />
 |-
 | Red Alert
 | 
-| ... /  
-| Autobots : [] <br />
+| ... / 
+| Autobots : [http://www.tfu.info/1985/Autobot/RedAlert/redalert.htm Security Director] <br />
 |-
 | '''Skids'''
 | 
 | ... / Energon Tow-Line (Deluxe, 2004) 
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1985/Autobot/RedAlert/redalert.htm Theoretician] <br />
 |-
 | '''Smokescreen'''
 | 

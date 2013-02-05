@@ -517,4 +517,373 @@
 | Decepticons : [] <br />
 |-
 
+!colspan="4"|Neo-G1 - 1986 US Release
+|-
+
+! Name
+! Alternate Mode
+! Neo-G1
+! Notes
+
+|-
+| Ultra Magnus 
+| 
+| ... /  
+|
+|-
+| '''Galvatron'''
+| Laser Cannon / Cybertronian Handgun
+| Energon '''Galvatron''' (Super, 2004)
+|
+|-
+| Blurr
+| Cybertronian Hovercar
+| Animated Blurr (Deluxe, 2008)
+|
+|-
+| Hot Rod / Rodimus Prime
+| 1970s Citroën CX Penthouse
+| Henkei Hot '''Rodimus''' (Deluxe, 2008) + [http://www.cooksux.com/2010/12/25/fp_protector/ FP] Protector
+|
+|-
+| '''Kup'''
+| Cybertronian Pickup Truck
+| '''Animated''' CYBERTRON Mode Optimus Prime (Deluxe, 2008)
+|
+|-
+| '''Cyclonus'''
+| Cybertronian Fighter Jets
+| Beast Machine '''Jetstorm''' (Ultra, 2000)
+|
+|-
+| Scourge
+| 
+| ... /  
+|
+|-
+| Wreck-Gar
+| 
+| ... /  
+|
+|-
+| '''Broadside'''
+| ... F18 Hornet / ... Nimitz Aircraft Carrier
+| FP Warbot WB003 - '''Assaulter'''
+|
+|-
+| Octane
+| ... Tank Truck / ... KC-135 Stratotanker
+| ... /  
+|
+|-
+| Sandstorm
+| Dune Buggy / Sikorsky S-61
+| ... /  
+|
+|-
+| Springer
+| Cybertronian AH-64 Apache / Armored Car
+| ... / Energon '''Bulkhead''' (Ultra, 2004)
+|
+|-
+| Gnaw
+| 
+| ... /  
+|
+|-
+| Metroplex
+| 
+| ... /  
+|
+|-
+| Trypticon
+| 
+| ... /  
+|
+|-
+| Hubcap
+| 
+| ... /  
+|
+|-
+| Outback
+| 
+| ... /  
+|
+|-
+| Pipes
+| 
+| ... /  
+|
+|-
+| Swerve
+| 
+| ... /  
+|
+|-
+| Tailgate
+| 
+| ... /  
+|
+|-
+| Wheelie
+| Cybertronian Car
+| ... /  
+|
+|-
+| Runabout
+| 
+| ... /  
+|
+|-
+| Runamuck
+| 
+| ... /  
+|
+|-
+| Razorclaw
+| 
+| ... /  
+|
+|-
+| Divebomb
+| 
+| ... /  
+|
+|-
+| Headstrong
+| 
+| ... /  
+|
+|-
+| Rampage
+| 
+| ... /  
+|
+|-
+| Tantrum
+| 
+| ... /  
+|
+|-
+| Eject
+| 
+| ... /  
+|
+|-
+| Frenzy
+| 
+| ... /  
+|
+|-
+| Ramhorn
+| 
+| ... /  
+|
+|-
+| Ratbat
+| 
+| ... /  
+|
+|-
+| Rewind
+| 
+| ... /  
+|
+|-
+| Steeljaw
+| 
+| ... /  
+|
+|-
+| Skylynx
+| 
+| ... /  
+|
+|-
+| Reflector
+| 
+| ... /  
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+| Silverbolt
+| ... Concorde
+| ... /  
+| Autobots : [] <br />
+|-
+| Air Raid
+| ... F-15 Eagle
+| ... /  
+| Autobots : [] <br />
+|-
+| Fireflight
+| ... F-4 Phantom
+| ... /  
+| Autobots : [] <br />
+|-
+| Skydive
+| ... F-16 Falcon
+| ... /  
+| Autobots : [] <br />
+|-
+| Slingshot
+| ... Harrier
+| ... /  
+| Autobots : [] <br />
+|-
+| Motormaster
+| ... Kenworth COE & Trailer
+| ... /  
+| Decepticons : [] <br />
+|-
+| Breakdown
+| ... Lamborghini Countach
+| ... /  
+| Decepticons : [] <br />
+|-
+| Dead End
+| ...  Porsche 928
+| ... /  
+| Decepticons : [] <br />
+|-
+| Dragstrip
+| ...  Tyrrell P34
+| ... /  
+| Decepticons : [] <br />
+|-
+| Wildrider
+| ... Ferrari 308 GTO
+| ... /  
+| Decepticons : [] <br />
+|-
+| Hotspot
+| ... Fire Engine
+| ... /  
+| Autobots : [] <br />
+|-
+| Blades
+| ... UH-1 Iroquois fire helicopter
+| ... /  
+| Autobots : [] <br />
+|-
+| First Aid
+| ... Toyota Previa Ambulance
+| ... /  
+| Autobots : [] <br />
+|-
+| Groove
+| ... Honda Goldwing police interceptor
+| ... /  
+| Autobots : [] <br />
+|-
+| Streetwise
+| ... Nissan 300ZX police cruiser
+| ... /  
+| Autobots : [] <br />
+|-
+| Onslaught
+| ... Missile-carrying Truck
+| ... /  
+| Decepticons : [] <br />
+|-
+| Blast Off
+| ... Shuttle
+| ... /  
+| Decepticons : [] <br />
+|-
+| Brawl
+| ... Tank
+| ... /  
+| Decepticons : [] <br />
+|-
+| Swindle
+| ... Jeep
+| ... /  
+| Decepticons : [] <br />
+|-
+| Vortex
+| ... Helicopter
+| ... /  
+| Decepticons : [] <br />
+|-
+| 
+| 
+| ... /  
+|
+|-
+
+!colspan="4"|Neo-G1 - MISC
+|-
+
+! Name
+! Alternate Mode
+! Neo-G1
+! Notes
+|-
+| 
+| 
+| ... /  
+|
+|-
+| Elita-One - Fembot Commander
+| Cybertronian Car Pink
+| ...
+|
+|-
+| '''Chromia''' - Fembot
+| Cybertronian Van Blue
+| '''PRID Cyberverse Arcee'''
+|
+|-
+| Firestar - Fembot
+| Cybertronian Pickup Red
+| ...
+|
+|-
+| Moonracer - Fembot
+| Cybertronian Car Green
+| ...
+|
+|-
+| '''Arcee''' - Fembot
+| Cybertronian Car Pink
+| '''TFA Arcee'''
+|
+|-
+| '''Impactor''' - Wreckers
+| Cybertronian Tank w/ Drill / [http://en.wikipedia.org/wiki/R-400_Oka R-400] Oka
+| '''Cybertron Defense Red Alert'''
+| [http://tfwiki.net/wiki/Red_Alert_%28Armada%29#Cybertron tfwiki]
+|-
+| '''Leadfoot''' - Wreckers
+| F1 Racer
+| '''PCC Leadfoot'''
+|
+|-
+| '''Nightbeat''' - Headmasters
+| Sports car
+| '''Energon Hot Shot'''
+|
+|-
+| Sixshot - Six-Changer
+| Jet / Armored Car / Ramming tank / Wolf / Laser Pistol
+| MMC Reformatted R-01 - Terminus Hexatron
+|
+|-
+| '''Nemesis Prime'''
+| ... Western Star 4964EX
+| RiD Scourge (Decepticon, 2002)
+|
+|-
+| 
+| 
+| ... /  
+|
+|-
+
 |}

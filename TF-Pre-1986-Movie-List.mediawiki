@@ -286,5 +286,235 @@
 | 1970s Ferrari Berlinetta Boxer
 | ... / Animated [http://www.tfw2005.com/boards/radicons-customs/210167-universe-omnibot-overdrive-official-reboot.html Rodimus] Minor (Deluxe, 2010)
 | Autobots : [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm Strategist] <br />
+|-
+
+!colspan="4"|Neo G1 - 1985 US Release
+|-
+! Name
+! Alternate Mode
+! Neo-G1
+! Notes
+
+|-
+| Jetfire
+| Cybertronian VF-1 [http://en.wikipedia.org/wiki/XB-70_Valkyrie Valkyrie] Jet
+| [http://www.macrossworld.com/macross/toys/VF-1-160-Review/VF-1S_review.html 2008] [http://eyeforthings.wordpress.com/2010/07/10/yamatos-macross-160-vf-1s-tv-type/ Yamato] 1/60 VF-1S
+| Autobots : [http://www.tfu.info/1985/Autobot/Jetfire/jetfire.htm Air Guardian] <br /> 
+|-
+| Shockwave
+| Cybertronian Space Gun
+| ... / FT-03 Quake-Wave / Masterpiece MP XX Shockwave
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Shockwave/shockwave.htm Military Ops] <br />
+|-
+| Bombshell
+| Cybertronian Rhinoceros [http://en.wikipedia.org/wiki/Japanese_rhinoceros_beetle Beetle]
+| ... / FP C-04 Causality Stormbomb
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Bombshell/bombshell.htm Psychological Warfare] <br />
+|-
+| Kickback
+| Cybertronian Short-horn [http://en.wikipedia.org/wiki/Grasshopper Grasshopper]
+| ... / FP C-05 Causality Backfiery
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Kickback/kickback.htm Espionage] <br />
+|-
+| Shrapnel
+| Cybertronian Stag [http://en.wikipedia.org/wiki/Stag_beetle Beetle]
+| ... / FP C-03 Causality Thundershred 
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Shrapnel/shrapnel.htm Electronic Warfare] <br />
+|-
+| Grimlock
+| Tyrannosaurus Rex
+| ... / MP Grimlock
+| Autobots : [http://www.tfu.info/1985/Autobot/Grimlock/grimlock.htm Dinobot Commander] <br /> Brave Exkaiser Dino Geist
+|-
+| Slag
+| Triceratops
+| ... /  
+| Autobots : [http://www.tfu.info/1985/Autobot/Slag/slag.htm Flamethrower] <br /> Brave Exkaiser Horn Geist
+|-
+| Snarl
+| Stegosaurus
+| ... /  
+| Autobots : [http://www.tfu.info/1985/Autobot/Snarl/snarl.htm Desert Warrior] <br /> Brave Exkaiser Armor Geist
+|-
+| Sludge
+| Apatosaurus
+| ... /  
+| Autobots : [http://www.tfu.info/1985/Autobot/Sludge/sludge.htm Demolitions] <br /> Brave Exkaiser Thunder Geist
+|-
+| Swoop
+| Pteranodon
+| ... /  
+| Autobots : [http://www.tfu.info/1985/Autobot/Swoop/swoop.htm Bombardier] <br /> Brave Exkaiser Ptera Geist
+|-
+| '''Bonecrusher'''
+| 
+| TFC-05 Neckbreaker
+| Decepticons : [] <br />
+|-
+| '''Hook'''
+| 
+| TFC-04 Dr. Crank
+| Decepticons : [] <br />
+|-
+| '''Long Haul'''
+| 
+| TFC-02 Heavy Labor
+| Decepticons : [] <br />
+|-
+| '''Mixmaster'''
+| 
+| TFC-06 Madblender
+| Decepticons : [] <br />
+|-
+| '''Scavenger'''
+| 
+| TFC-01 Exgraver 
+| Decepticons : [] <br />
+|-
+| '''Scrapper'''
+| 
+| TFC-03 Structor
+| Decepticons : [] <br />
+|-
+| '''Grapple'''
+| 
+| Solar Storm Grappel (Voyager, 2011)
+| Autobots : [] <br />
+|-
+| Hoist
+| 
+| ... / 2007 Longarm (Deluxe, 2007)
+| Autobots : [] <br />
+|-
+| '''Inferno'''
+| 
+| Universe Inferno (Voyager, 2009)
+| Autobots : [] <br />
+|-
+| Red Alert
+| 
+| ... /  
+| Autobots : [] <br />
+|-
+| '''Skids'''
+| 
+| ... / Energon Tow-Line (Deluxe, 2004) 
+| Autobots : [] <br />
+|-
+| '''Smokescreen'''
+| 
+| Cybertron Smokescreen (Deluxe Class, 2006)
+| Autobots : [] <br />
+|-
+| Tracks
+| 
+| Turbo Tracks (Deluxe, 2010)
+| Autobots : [] <br />
+|-
+| Dirge
+| 
+| ... / iGear Coneheads
+| Decepticons : [] <br />
+|-
+| Ramjet
+| 
+| ... / iGear Coneheads
+| Decepticons : [] <br />
+|-
+| Thrust
+| 
+| ... / iGear Coneheads
+| Decepticons : [] <br />
+|-
+| Beachcomber
+| ... Dune Buggy
+| TFTM Hardtop
+| Autobots : [] <br />
+|-
+| Cosmos
+| 
+| ... / 
+| Autobots : [] <br />
+|-
+| Powerglide
+| 1970s Fairchild Republic A-10 Thunderbolt II
+| ... /  
+| Autobots : [] <br />
+|-
+| Seaspray
+| ... Hovercraft
+| ... /  
+| Autobots : [] <br />
+|-
+| Warpath
+| 1970s M551 Sheridan Light Tank
+| ... /  
+| Autobots : [] <br />
+|-
+| Omega Supreme
+| 
+| ... / Project X Genesis
+| Autobots : [] <br />
+|-
+| '''Perceptor'''
+| 
+| ... / '''Perceptor''' (Deluxe, 2011)
+| Autobots : [] <br />
+|-
+| '''Blaster'''
+| 
+| Device Label '''Broad Blast''' (2010)
+| Autobots : [] <br />
+|-
+| Topspin
+| 
+| ... /  
+| Autobots : [] <br />
+|-
+| Twintwist
+| 
+| ... /  
+| Autobots : [] <br />
+|-
+| '''Astrotrain'''
+| ... Space Shuttle / ... JNR D62 Steam Locomotive
+| ... / Armada '''Jetfire''' with Comettor (Giga-Con, 2003)
+| Decepticons : [] <br />
+|-
+| Blitzwing
+| ... MiG-25 Jet / ... Type-74 Battle Tank
+| ... /  
+| Decepticons : [] <br />
+|-
+| '''Roadbuster'''
+| 
+| ... / Animated '''Roadbuster''' Ultra Magnus (Leader, 2009)
+| Autobots : [] <br />
+|-
+| '''Whirl'''
+| 
+| ... / DOTM '''Whirl''' (Human Alliance Basic, 2011)
+| Autobots : [] <br />
+|-
+| Barrage
+| 
+| ... / FP C-07 Teardown
+| Decepticons : [] <br />
+|-
+| Chop Shop
+| 
+| ... / FP C-06 Blockade
+| Decepticons : [] <br />
+|-
+| Ransack
+| 
+| ... / FP C-08 Plunder
+| Decepticons : [] <br />
+|-
+| Venom
+| 
+| ... / 
+| Decepticons : [] <br />
+|-
 
 |}

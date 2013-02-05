@@ -72,4 +72,59 @@
 |
 |-
 
+|-
+!colspan="4"|Transcendent Technomorphs
+|-
+
+! Name
+! Alternate Mode
+! Toy
+! Notes
+
+|-
+| '''Optronix'''
+| Cybertronian Truck
+| '''WW Titanium Optimus Prime'''
+| [http://www.cliffbee.com/reviews/prime6.php review]
+|-
+| '''Megatronus'''
+| Cybertronian Tank
+| '''WW Titanium The Fallen'''
+| [http://www.cliffbee.com/reviews/fallen.php review]
+|-
+| '''Cheetor''' 
+| TechnoOrganic Cheetah
+| '''Titanium Cheetor'''
+| [http://www.cliffbee.com/reviews/cheetor6.php review]
+|-
+| Ulchtar 
+| Cybertronian TetraJet
+| Titanium Starscream
+| [http://www.cliffbee.com/reviews/screamer6.php review]
+|-
+| '''Convoy'''
+| Nissan GTR 2009
+| A-01 Nissan GTR - Ultimate Metal Silver
+| 
+|-
+| '''Megatron'''
+| Nissan 370Z 2009
+| A-02 Nissan Fairlady Z - Blade Silver
+| 
+|-
+| '''Cliff'''
+| Suzuki Swift
+| A-03 Suzuki Swift - Supreme Red Pearl
+| 
+|-
+| '''Starscream'''
+| Mitsuoka Motors Orochi
+| A-04 Mitsuoka Orochi - White Pearl
+| 
+|-
+|
+|
+|
+|
+
 |}

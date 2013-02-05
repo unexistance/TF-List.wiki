@@ -244,9 +244,9 @@
 | ... /
 | Autobots : [http://www.tfu.info/1984/Autobot/Huffer/huffer.htm Construction Engineer] <br />
 |-
-| Soundwave
+| '''Soundwave'''
 | 1970s Olympus MicroCassette Recorder / Player
-| Masterpiece MP-13 Soundwave with Laserbeak
+| Masterpiece MP-13 '''Soundwave''' with Laserbeak
 | Decepticons : [http://tfu.info/1984/Decepticon/Soundwave/soundwave.htm Communications] <br />
 |-
 | Buzzsaw
@@ -259,9 +259,9 @@
 | ... / Masterpiece MP-16 Frenzy & Buzzsaw (set, 2013) 
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Frenzy/frenzy.htm Warrior] <br />
 |-
-| Laserbeak
+| '''Laserbeak'''
 | 1970s Olympus MicroCassette
-| Masterpiece MP-13 Soundwave with Laserbeak
+| Masterpiece MP-13 Soundwave with '''Laserbeak'''
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Laserbeak/laserbeak.htm Interrogation] <br />
 |-
 | Ravage

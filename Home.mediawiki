@@ -479,14 +479,14 @@
 | Autobots : [] <br />
 |-
 | '''Astrotrain'''
-| ... Space Shuttle / ... JNR D62 Steam Locomotive
+| 1980s NASA [http://en.wikipedia.org/wiki/Space_Shuttle_orbiter#Shuttle_Orbiter_Specifications_.28OV-105.29 Space Shuttle orbiter] / 1950s JNR Class D62 2-8-4 Steam Locomotive
 | ... / Armada '''Jetfire''' with Comettor (Giga-Con, 2003)
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Astrotrain/astrotrain.htm Military Transport] <br />
 |-
 | Blitzwing
-| ... MiG-25 Jet / ... Type-74 Battle Tank
-| ... /  
-| Decepticons : [] <br />
+| 1970s Mikoyan-Gurevich MiG-25 MiG-25 Jet / 1970s Mitsubishi Type 74 Nana-yon Main-Battle-Tank
+| Generations Blitzwing (Triple-Changer Voyager, 2013)
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Blitzwing/blitzwing.htm Ground & Air Commander] <br />
 |-
 | '''Roadbuster'''
 | 
@@ -583,10 +583,10 @@
 | ... /  
 |
 |-
-| Springer
+| '''Springer'''
 | Cybertronian AH-64 Apache / Armored Car
-| ... / Energon '''Bulkhead''' (Ultra, 2004)
-|
+| Generations Autobot Springer (Triple-Changer Voyager, 2013) / Energon '''Bulkhead''' (Ultra, 2004)
+| Autobot : [http://www.tfu.info/1986/Autobot/Springer/springer.htm Aerial Defense]
 |-
 | Gnaw
 | 

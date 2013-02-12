@@ -336,33 +336,33 @@
 |
 |-
 | '''Bonecrusher'''
-| 
-| TFC-05 Neckbreaker
+| ...
+| TFC-05 '''Neckbreaker'''
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Bonecrusher/bonecrusher.htm Demolitions] <br />
 |-
 | '''Hook'''
-| 
-| TFC-04 Dr. Crank
+| ...
+| TFC-04 '''Dr. Crank'''
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Hook/hook.htm Surgical Engineer] <br />
 |-
 | '''Long Haul'''
-| 
-| TFC-02 Heavy Labor
+| ...
+| TFC-02 '''Heavy Labor'''
 | Decepticons : [http://www.tfu.info/1985/Decepticon/LongHaul/longhaul.htm Transport] <br />
 |-
 | '''Mixmaster'''
-| 
-| TFC-06 Madblender
+| ...
+| TFC-06 '''Madblender'''
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Mixmaster/mixmaster.htm Materials Fabrication] <br />
 |-
 | '''Scavenger'''
-| 
-| TFC-01 Exgraver 
+| ...
+| TFC-01 '''Exgraver'''
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Scavenger/scavenger.htm Mining & Salvage] <br />
 |-
 | '''Scrapper'''
-| 
-| TFC-03 Structor
+| ...
+| TFC-03 '''Structor'''
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Scrapper/scrapper.htm Demolitions] <br />
 |-
 | '''Grapple'''
@@ -398,12 +398,12 @@
 | '''Smokescreen'''
 | 
 | Cybertron '''Smokescreen''' (Deluxe Class, 2006)
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1985/Autobot/Smokescreen/smokescreen.htm Diversionary Tactician] <br />
 |-
 | Tracks
 | 
 | Turbo Tracks (Deluxe, 2010)
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1985/Autobot/Tracks/tracks.htm Warrior] <br />
 |-
 | 
 |
@@ -413,17 +413,17 @@
 | Dirge
 | 
 | ... / iGear Coneheads
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Dirge/dirge.htm Warrior] <br />
 |-
 | Ramjet
 | 
 | ... / iGear Coneheads
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Ramjet/ramjet.htm Warrior] <br />
 |-
 | Thrust
 | 
 | ... / iGear Coneheads
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Thrust/thrust.htm Warrior] <br />
 |-
 | 
 |
@@ -431,29 +431,29 @@
 |
 |-
 | Beachcomber
-| ... Dune Buggy
+| ... / Dune Buggy
 | TFTM Hardtop
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1985/Autobot/Beachcomber/beachcomber.htm Geologist] <br />
 |-
 | Cosmos
-| 
+| UFO
 | ... / 
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1985/Autobot/Cosmos/cosmos.htm Recon & Communication] <br />
 |-
 | Powerglide
 | 1970s Fairchild Republic A-10 Thunderbolt II
 | ... /  
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1985/Autobot/Powerglide/powerglide.htm Warrior] <br />
 |-
 | Seaspray
-| ... Hovercraft
+| ... / Hovercraft
 | ... /  
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1985/Autobot/Seaspray/seaspray.htm Naval Defense] <br />
 |-
 | Warpath
 | 1970s M551 Sheridan Light Tank
 | ... /  
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1985/Autobot/Warpath/warpath.htm Warrior] <br />
 |-
 | 
 |
@@ -462,8 +462,8 @@
 |-
 | Omega Supreme
 | 
-| ... / Project X Genesis
-| Autobots : [] <br />
+| ... / Project X Genesis / Energon Omega Supreme (Supreme, 2004)
+| Autobots : [http://www.tfu.info/1985/Autobot/OmegaSupreme/OmegaSupreme.htm Defense Base] <br />
 |-
 | 
 |
@@ -471,9 +471,9 @@
 |
 |-
 | '''Perceptor'''
-| 
+| Microscope
 | ... / '''Perceptor''' (Deluxe, 2011)
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1985/Autobot/Perceptor/perceptor.htm Scientist] <br />
 |-
 | 
 |
@@ -482,8 +482,8 @@
 |-
 | '''Blaster'''
 | 
-| Device Label '''Broad Blast''' (2010)
-| Autobots : [] <br />
+| ... / Device Label '''Broad Blast''' (2010)
+| Autobots : [http://www.tfu.info/1985/Autobot/Blaster/blaster.htm Communication] <br />
 |-
 | 
 |

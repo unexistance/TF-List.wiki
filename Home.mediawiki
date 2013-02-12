@@ -61,12 +61,17 @@
 | ... / Cybertron Vector Prime minicon
 |
 |-
-|
+| ...
 |
 |
 |
 |-
+| ...
 |
+|
+|
+|-
+| 
 |
 |
 |
@@ -90,6 +95,11 @@
 | 1930s Walther P38 U.N.C.L.E. Special
 | MP 2.0 / Animated '''Megatron''' (Leader, 2008)
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Megatron/megatron.htm Leader] <br />
+|-
+| 
+|
+|
+|
 |-
 | '''Bluestreak'''
 | 1970s Datsun 280Z Fairlady-Z : Blue
@@ -131,7 +141,7 @@
 | Masterpiece '''MP-12''' Lambor 
 | Autobots : [http://www.tfu.info/1984/Autobot/Sideswipe/sideswipe.htm Warrior] <br />
 |-
-| Sunstreaker
+| '''Sunstreaker'''
 | 1982 Lamborghini Countach LP 5000S
 | ... / ROTF Swerve (Deluxe, 2009)
 | Autobots : [http://www.tfu.info/1984/Autobot/Sunstreaker/sunstreaker.htm Warrior] <br />
@@ -145,6 +155,11 @@
 | 1970s Lancia Stratos HF Turbo
 | Generations '''Wheeljack''' (Deluxe, 2011)
 | Autobots : [http://www.tfu.info/1984/Autobot/Wheeljack/wheeljack.htm Mechanical Engineer] <br />
+|-
+| 
+|
+|
+|
 |-
 | '''Skywarp'''
 | 1970s McDonnell Douglas F-15 Eagle
@@ -160,6 +175,11 @@
 | 1970s McDonnell Douglas F-15 Eagle
 | iGear - '''PP03L''' Lightning
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Thundercracker/thundercracker.htm Warrior] <br />
+|-
+| 
+|
+|
+|
 |-
 | '''Brawn'''
 | 1980s Land Rover Defender
@@ -185,6 +205,11 @@
 | ...
 | ... /
 | Autobots : [http://www.tfu.info/1984/Autobot/Huffer/huffer.htm Construction Engineer] <br />
+|-
+| 
+|
+|
+|
 |-
 | '''Soundwave'''
 | 1970s Olympus MicroCassette Recorder / Player
@@ -215,6 +240,11 @@
 | 1970s Olympus MicroCassette
 | ... / Masterpiece MP-15 Rumble & Jaguar (set, 2013)
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Rumble/rumble.htm Demolitions] <br />
+|-
+| 
+|
+|
+|
 |-
 | Camshaft
 | 1970s Toyota Celica XX / Supra
@@ -250,6 +280,11 @@
 | ... / FT-03 Quake-Wave / Masterpiece MP XX Shockwave
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Shockwave/shockwave.htm Military Ops] <br />
 |-
+| 
+|
+|
+|
+|-
 | Bombshell
 | Cybertronian Rhinoceros [http://en.wikipedia.org/wiki/Japanese_rhinoceros_beetle Beetle]
 | ... / FP C-04 Causality Stormbomb
@@ -264,6 +299,11 @@
 | Cybertronian Stag [http://en.wikipedia.org/wiki/Stag_beetle Beetle]
 | ... / FP C-03 Causality Thundershred 
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Shrapnel/shrapnel.htm Electronic Warfare] <br />
+|-
+| 
+|
+|
+|
 |-
 | Grimlock
 | Tyrannosaurus Rex
@@ -289,6 +329,11 @@
 | Pteranodon
 | ... /  
 | Autobots : [http://www.tfu.info/1985/Autobot/Swoop/swoop.htm Bombardier] <br /> Brave Exkaiser Ptera Geist
+|-
+| 
+|
+|
+|
 |-
 | '''Bonecrusher'''
 | 
@@ -325,7 +370,12 @@
 | Solar Storm '''Grappel''' (Voyager, 2011)
 | Autobots : [http://www.tfu.info/1985/Autobot/Grapple/grapple.htm Architect] <br />
 |-
-| Hoist
+| 
+|
+|
+|
+|-
+| '''Hoist'''
 | 
 | ... / TFTM '''Longarm''' (Deluxe, 2007)
 | Autobots : [http://www.tfu.info/1985/Autobot/Hoist/hoist.htm Maintenance] <br />
@@ -347,13 +397,18 @@
 |-
 | '''Smokescreen'''
 | 
-| Cybertron Smokescreen (Deluxe Class, 2006)
+| Cybertron '''Smokescreen''' (Deluxe Class, 2006)
 | Autobots : [] <br />
 |-
 | Tracks
 | 
 | Turbo Tracks (Deluxe, 2010)
 | Autobots : [] <br />
+|-
+| 
+|
+|
+|
 |-
 | Dirge
 | 
@@ -369,6 +424,11 @@
 | 
 | ... / iGear Coneheads
 | Decepticons : [] <br />
+|-
+| 
+|
+|
+|
 |-
 | Beachcomber
 | ... Dune Buggy
@@ -395,20 +455,40 @@
 | ... /  
 | Autobots : [] <br />
 |-
+| 
+|
+|
+|
+|-
 | Omega Supreme
 | 
 | ... / Project X Genesis
 | Autobots : [] <br />
+|-
+| 
+|
+|
+|
 |-
 | '''Perceptor'''
 | 
 | ... / '''Perceptor''' (Deluxe, 2011)
 | Autobots : [] <br />
 |-
+| 
+|
+|
+|
+|-
 | '''Blaster'''
 | 
 | Device Label '''Broad Blast''' (2010)
 | Autobots : [] <br />
+|-
+| 
+|
+|
+|
 |-
 | Topspin
 | 
@@ -420,6 +500,11 @@
 | ... /  
 | Autobots : [] <br />
 |-
+| 
+|
+|
+|
+|-
 | '''Astrotrain'''
 | 1980s NASA [http://en.wikipedia.org/wiki/Space_Shuttle_orbiter#Shuttle_Orbiter_Specifications_.28OV-105.29 Space Shuttle orbiter] / 1950s JNR Class D62 2-8-4 Steam Locomotive
 | ... / Armada '''Jetfire''' with Comettor (Giga-Con, 2003)
@@ -430,6 +515,11 @@
 | Generations Blitzwing (Triple-Changer Voyager, 2013)
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Blitzwing/blitzwing.htm Ground & Air Commander] <br />
 |-
+| 
+|
+|
+|
+|-
 | '''Roadbuster'''
 | 
 | ... / Animated '''Roadbuster''' Ultra Magnus (Leader, 2009)
@@ -439,6 +529,11 @@
 | 
 | ... / DOTM '''Whirl''' (Human Alliance Basic, 2011)
 | Autobots : [] <br />
+|-
+| 
+|
+|
+|
 |-
 | Barrage
 | 
@@ -459,8 +554,8 @@
 | 
 | ... / 
 | Decepticons : [] <br />
-|-
 
+|-
 !colspan="4"|Neo-G1 - 1986 US Release
 |-
 
@@ -480,6 +575,11 @@
 | Energon '''Galvatron''' (Super, 2004)
 |
 |-
+| 
+|
+|
+|
+|-
 | Blurr
 | Cybertronian Hovercar
 | Animated Blurr (Deluxe, 2008)
@@ -493,6 +593,11 @@
 | '''Kup'''
 | Cybertronian Pickup Truck
 | '''Animated''' CYBERTRON Mode Optimus Prime (Deluxe, 2008)
+|
+|-
+| 
+|
+|
 |
 |-
 | '''Cyclonus'''
@@ -535,6 +640,11 @@
 | ... /  
 |
 |-
+| 
+|
+|
+|
+|-
 | Metroplex
 | 
 | ... /  
@@ -543,6 +653,11 @@
 | Trypticon
 | 
 | ... /  
+|
+|-
+| 
+|
+|
 |
 |-
 | Hubcap
@@ -575,6 +690,11 @@
 | ... /  
 |
 |-
+| 
+|
+|
+|
+|-
 | Runabout
 | 
 | ... /  
@@ -583,6 +703,11 @@
 | Runamuck
 | 
 | ... /  
+|
+|-
+| 
+|
+|
 |
 |-
 | Razorclaw
@@ -608,6 +733,11 @@
 | Tantrum
 | 
 | ... /  
+|
+|-
+| 
+|
+|
 |
 |-
 | Eject
@@ -640,9 +770,19 @@
 | ... /  
 |
 |-
+| 
+|
+|
+|
+|-
 | Skylynx
 | 
 | ... /  
+|
+|-
+| 
+|
+|
 |
 |-
 | Reflector
@@ -652,7 +792,7 @@
 |-
 | 
 | 
-| ... /  
+| 
 |
 |-
 | Silverbolt
@@ -680,6 +820,11 @@
 | ... /  
 | Autobots : [] <br />
 |-
+| 
+|
+|
+|
+|-
 | Motormaster
 | ... Kenworth COE & Trailer
 | ... /  
@@ -704,6 +849,11 @@
 | ... Ferrari 308 GTO
 | ... /  
 | Decepticons : [] <br />
+|-
+| 
+|
+|
+|
 |-
 | Hotspot
 | ... Fire Engine
@@ -730,6 +880,11 @@
 | ... /  
 | Autobots : [] <br />
 |-
+| 
+|
+|
+|
+|-
 | Onslaught
 | ... Missile-carrying Truck
 | ... /  
@@ -754,13 +909,8 @@
 | ... Helicopter
 | ... /  
 | Decepticons : [] <br />
-|-
-| 
-| 
-| ... /  
-|
-|-
 
+|-
 !colspan="4"|Neo-G1 - MISC
 |-
 
@@ -797,6 +947,11 @@
 | '''Arcee''' - Fembot
 | Cybertronian Car Pink
 | '''TFA Arcee'''
+|
+|-
+| 
+|
+|
 |
 |-
 | '''Impactor''' - Wreckers
@@ -886,7 +1041,7 @@
 |-
 |
 |
-| ...
+|
 |
 |-
 | Megatron
@@ -1004,6 +1159,5 @@
 |
 |
 |
-
 
 |}

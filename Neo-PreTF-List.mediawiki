@@ -217,19 +217,19 @@
 |
 |-
 | Camshaft
-| DoubleChanger No. 1 Savanna RX-7 : [http://tfsource.com/blog/wp-content/uploads/2011/10/xother15.jpg GREY]
+| Double Changer No. 1 Savanna RX-7 : [http://tfsource.com/blog/wp-content/uploads/2011/10/xother15.jpg GREY]
 | ... / 1974 [http://www.tfw2005.com/boards/radicons-customs/211118-tftm-camshaft-wip.html Bumblebee] (Deluxe Class Classic Camaro, 2007)
-|
+| <br /> Liftback-Car
 |-
 | Overdrive
-| DoubleChanger No. 2 Ferrari BB : [http://tfsource.com/blog/wp-content/uploads/2011/10/xother24.jpg RED]
+| Double Changer No. 2 Ferrari BB : [http://tfsource.com/blog/wp-content/uploads/2011/10/xother24.jpg RED]
 | ... / Classics [http://www.tfw2005.com/boards/radicons-customs/210167-universe-omnibot-overdrive-official-reboot.html Rodimus] (Deluxe, 2006)
-| [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm tfu] [http://www.tf-1.com/articles/pretf/ferraribb_template.html tf-1]
+| [http://www.tf-1.com/articles/pretf/ferraribb_template.html tf-1] <br /> Liftback-Car
 |-
 | '''Downshift'''
-| DoubleChanger No. 3 Celica XX : WHITE
+| Double Changer No. 3 Celica XX : WHITE
 | ... / Energon '''Downshift''' (Deluxe, 2004)
-| Model : Toyota Supra / [http://www.tfu.info/1985/Autobot/Downshift/downshift.htm tfu]
+| <br /> Liftback-Car
 |-
 |
 |

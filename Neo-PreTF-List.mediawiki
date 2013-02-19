@@ -2,7 +2,7 @@
 !colspan="4"|MicroMan
 |-
 | G1 Name
-| MicroMan Name
+| MicroMan / Micro Change Name
 ! style="width:40%;" | Neo-MicroMan
 | Notes
 |-

@@ -403,7 +403,7 @@
 | Silverbolt
 | Concorde SST : WHITE
 | TFC Uranos
-|
+| [http://www.seibertron.com/transformers/toys/g1-1986/silverbolt/1286/2/20/ 3rd] "Launching Ramp" mode connects to Metroplex
 |-
 | Air Raid
 | McDonnell Douglas F-15 Eagle : BLACK
@@ -433,7 +433,7 @@
 | Motormaster
 | Kenworth K100 Aerodyne : BLACK
 | ... / TFC?
-|
+| [http://www.seibertron.com/transformers/toys/g1-1986/motormaster/235/2/24/ 3rd] "Repair Mode" connects to Metroplex
 |-
 | Drag Strip
 | Tyrrell P34 : YELLOW
@@ -463,25 +463,25 @@
 | Onslaught
 | Mobile Anti-aircraft Truck : BLUE
 | ... / TFC?
-|
+| [http://www.seibertron.com/transformers/toys/g1-1986/onslaught/1280/2/23/ 3rd] "Ramp Mode" connects to Metroplex
 |-
 | '''Brawl'''
-| Green Leopard 1 Tank						-   Combaticons
-| '''TFTM Leader Brawl''' / TFC?
+| Leopard 1 Tank : GREEN
+| ... / '''TFTM Leader Brawl''' / TFC?
 |
 |-
 | Blast Off
-| Black Space Shuttle						-   Combaticons
+| Space Shuttle : BLACK
 | ... / TFC?
 |
 |-
 | Swindle
-| Tan FMC XR311 Infantry Support			-   Combaticons
+| FMC XR311 Infantry Support : TAN
 | ... / TFC?
 |
 |-
 | Vortex
-| Black SH-2G Super Seasprite Heli			-   Combaticons
+| SH-2G Super Seasprite Heli : BLACK
 | ... / TFC?
 |
 |-
@@ -491,27 +491,27 @@
 |
 |-
 | '''Hot Spot'''
-| Blue Fuso Fire Truck						-   Protectobots
+| Fuso Fire Truck : BLUE
 | ... / '''RID Fire Convoy''' / TFC?
-|
+| [http://www.tfw2005.com/resources/attach/1/hotspot-1_1191931210.jpg 3rd] "Repair Mode" connects to Metroplex
 |-
 | Streetwise
-| Police Nissan 300ZX Turbo				-   Protectobots
+| Nissan 300ZX Turbo : PATROL
 | ... / TFC?
 |
 |-
 | '''Blades'''
-| Rescue Bell UH-1V Iroquois				-   Protectobots
+| Bell UH-1V Iroquois : FIRE
 | ... / '''CHUG Blades''' / TFC?
 |
 |-
 | Groove
-| Police Bike								-   Protectobots
+| Bike : PATROL
 | ... / TFC?
 |
 |-
 | First Aid
-| Ambulance Toyota Town Ace				-   Protectobots
+| Toyota Town Ace : AMBULANCE
 | ... / TFC?
 |
 |-

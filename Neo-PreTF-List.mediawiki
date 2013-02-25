@@ -81,10 +81,10 @@
 | ...
 | [http://tfsource.com/blog/wp-content/uploads/2012/01/xGiGMC11.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2012/01/xGiGMC12.jpg content]
 |-
-| '''Megatron'''
-| MC-12 Gun Robo Walther P-38 : GRAY <br /> MC-12 Gun Walther P-38 : BLACK <br /> [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 U.N.C.L.E
-| ... / MP 2.0 <br /> Animated '''Megatron''' (Leader, 2008)
-| [http://www.flickr.com/photos/76247850@N07/6996047165/in/set-72157629619656143/lightbox/ content]
+| [http://tfwiki.net/wiki/Megaplex Megaplex] <br /><br /> '''Megatron'''
+| MC-12 Gun Robo Walther P-38 : GRAY <br />[http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 U.N.C.L.E
+| Animated '''Megatron''' (Leader, 2008) <br /><br /> ... / MP 2.0
+| Blue inner-leg <br /> <br /> Red inner-leg / [http://www.flickr.com/photos/76247850@N07/6996047165/in/set-72157629619656143/lightbox/ content]
 |-
 | ... <br /> ... <br /> ...
 | MC-14 Sphere Robo Metal Man <br /> MC-15 Sphere Robo Metal Lion <br /> MC-16 Sphere Robo Metal Hawk

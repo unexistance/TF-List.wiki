@@ -1,6 +1,10 @@
 {| class="wikitable"
 
 |-
+!colspan="4"|Original 13
+|-
+
+|-
 ! Name
 ! Function
 ! Toy
@@ -75,6 +79,10 @@
 |
 |
 |
+
+|-
+!colspan="4"|From the Original 13, the Cybertronians are created.<br /><br />As time passes, the natural social injustice give raise to the Decepticons faction, lead by Megatron, believing the only way Cybertron can reach the Golden Era is through a revolution, wiping the current corrupt government.<br /><br />The same visions are shared by the Autobots, lead by Optimus Prime, but still believes the system can be improved, thus saving most civilians from possible war.<br /><br />Alas, the clash of ideals give way to a 4 million-years war
+|-
 
 |-
 !colspan="4"|Neo-G1 - 1984 US Release
@@ -365,15 +373,15 @@
 | TFC-03 '''Structor'''
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Scrapper/scrapper.htm Demolitions] <br />
 |-
+| 
+|
+|
+|
+|-
 | '''Grapple'''
 | 
 | Solar Storm '''Grappel''' (Voyager, 2011)
 | Autobots : [http://www.tfu.info/1985/Autobot/Grapple/grapple.htm Architect] <br />
-|-
-| 
-|
-|
-|
 |-
 | '''Hoist'''
 | 

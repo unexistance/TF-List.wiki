@@ -719,29 +719,29 @@
 |
 |-
 | Razorclaw
-| 
-| ... / MMC Ferocicons  
-|
+| Cybertronian [http://tfwiki.net/wiki/File:Razorclaw_Symbol.png Lion]
+| ... / MMC R-01
+| Predaking : Torso
 |-
 | Divebomb
-| 
-| ... / MMC Ferocicons  
-|
+| Cybertronian [http://tfwiki.net/wiki/File:Divebomb_symbol.png Condor]
+| ... / MMC R-02 Talon
+| Predaking : Arm
 |-
 | Headstrong
-| 
-| ... / MMC Ferocicons
-|
+| Cybertronian [http://tfwiki.net/wiki/File:Headstrong_symbol.png Rhinoceros]
+| ... / MMC R-03 Bovis
+| Predaking : Leg
 |-
 | Rampage
-| 
-| ... /  MMC Ferocicons 
-|
+| Cybertronian [http://tfwiki.net/wiki/File:Rampage_symbol.png Panther]
+| ... / MMC R-04
+| Predaking : Arm
 |-
 | Tantrum
-| 
-| ... /  MMC Ferocicons
-|
+| Cybertronian [http://tfwiki.net/wiki/File:Tantrum_Symbol.png Bull]
+| ... / MMC R-05
+| Predaking : Leg
 |-
 | 
 |

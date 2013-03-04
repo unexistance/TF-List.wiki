@@ -721,27 +721,27 @@
 | Razorclaw
 | Cybertronian [http://tfwiki.net/wiki/File:Razorclaw_Symbol.png Lion]
 | ... / MMC R-01
-| Predaking : Torso
+| Predaking : Torso <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Razorclaw/razorclaw.htm Predacon Commander]
 |-
 | Divebomb
 | Cybertronian [http://tfwiki.net/wiki/File:Divebomb_symbol.png Condor]
 | ... / MMC R-02 Talon
-| Predaking : Arm
+| Predaking : Arm <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Divebomb/divebomb.htm Aerial Assault]
 |-
 | Headstrong
 | Cybertronian [http://tfwiki.net/wiki/File:Headstrong_symbol.png Rhinoceros]
 | ... / MMC R-03 Bovis
-| Predaking : Leg
+| Predaking : Leg <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Headstrong/headstrong.htm Ground Assault]
 |-
 | Rampage
 | Cybertronian [http://tfwiki.net/wiki/File:Rampage_symbol.png Panther]
 | ... / MMC R-04
-| Predaking : Arm
+| Predaking : Arm <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Rampage/rampage.htm Gunner]
 |-
 | Tantrum
 | Cybertronian [http://tfwiki.net/wiki/File:Tantrum_Symbol.png Bull]
 | ... / MMC R-05
-| Predaking : Leg
+| Predaking : Leg <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Tantrum/tantrum.htm Fueler]
 |-
 | 
 |

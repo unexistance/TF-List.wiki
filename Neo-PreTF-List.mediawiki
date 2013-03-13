@@ -209,7 +209,7 @@
 | '''Jazz'''
 | Car-14 Porsche 935 Turbo : [http://www.tf-1.com/articles/pretf/joustrapor_template.html RACING]
 | United Autobot Jazz (Deluxe, 2010) / Special Ops '''Jazz''' (Deluxe, 2010/2011)
-| [http://johndones8.blogspot.com/2011/12/porsche-935-martini.html alt-mode]
+| [http://johndones8.blogspot.com/2011/12/porsche-935-martini.html alt-mode] / [http://www.tf-1.com/articles/pretf/joustra/DiaPorsche.jpg content]
 |-
 | '''Sideswipe''' <br /> '''Tigertrack''' <br /> Deep Cover
 | Car-15 Countach LP500S : RED <br /> Car-15 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin026.jpg YELLOW] <br /> Car-15 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg BLACK]
@@ -219,7 +219,7 @@
 | '''Mirage''' <br /> '''Ligier'''
 | Car-16 Ligier JS11 F-1 : [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish19.jpg BLUE] <br /> Car-16 Ligier JS11 F-1 : [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg RED]
 | Robot Masters '''Rijie''' (Basic, 2004) <br /> Classics '''Mirage''' (Classics Deluxe, 2006)
-|
+| [http://www.tf-1.com/articles/pretf/joustra/DiaLigier.jpg content]
 |-
 | '''Optimus Prime'''
 | Car-17 Battle Convoy

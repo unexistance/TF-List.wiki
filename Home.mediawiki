@@ -204,14 +204,14 @@
 | ... / Prime FE '''Cliffjumper''' (Deluxe, 2011)
 | Autobots : [http://www.tfu.info/1984/Autobot/Cliffjumper/cliffjumper.htm Warrior] <br />
 |-
-| '''Gears'''
+| Gears
 | ...
-| ... / Prime AM-17 Autobot '''Swerve''' (Voyager, 2012)
+| ... / Prime War Breakdown (Voyager, 2012)
 | Autobots : [http://www.tfu.info/1984/Autobot/Gears/gears.htm Reconnaissance] <br />
 |-
 | Huffer
 | ...
-| ... /
+| ... / Armada Optimus Prime (Super Base, 2002)
 | Autobots : [http://www.tfu.info/1984/Autobot/Huffer/huffer.htm Construction Engineer] <br />
 |-
 | 
@@ -285,7 +285,7 @@
 |-
 | Shockwave
 | Cybertronian Space Gun
-| ... / FT-03 Quake-Wave / Masterpiece MP XX Shockwave
+| FT-03 Quake-Wave
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Shockwave/shockwave.htm Military Ops] <br />
 |-
 | 
@@ -293,17 +293,17 @@
 |
 |
 |-
-| Bombshell
+| '''Bombshell'''
 | Cybertronian Rhinoceros [http://en.wikipedia.org/wiki/Japanese_rhinoceros_beetle Beetle]
 | ... / FP C-04 Causality Stormbomb
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Bombshell/bombshell.htm Psychological Warfare] <br />
 |-
-| Kickback
+| '''Kickback'''
 | Cybertronian Short-horn [http://en.wikipedia.org/wiki/Grasshopper Grasshopper]
 | ... / FP C-05 Causality Backfiery
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Kickback/kickback.htm Espionage] <br />
 |-
-| Shrapnel
+| '''Shrapnel'''
 | Cybertronian Stag [http://en.wikipedia.org/wiki/Stag_beetle Beetle]
 | ... / FP C-03 Causality Thundershred 
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Shrapnel/shrapnel.htm Electronic Warfare] <br />
@@ -393,9 +393,9 @@
 | Universe '''Inferno''' (Voyager, 2009)
 | Autobots : [http://www.tfu.info/1985/Autobot/Inferno/inferno.htm Search & Rescue] <br />
 |-
-| Red Alert
+| '''Red Alert'''
 | 
-| ... / 
+| RID Prowl (Deluxe, 2000)
 | Autobots : [http://www.tfu.info/1985/Autobot/RedAlert/redalert.htm Security Director] <br />
 |-
 | '''Skids'''
@@ -455,12 +455,12 @@
 |-
 | Seaspray
 | ... / Hovercraft
-| ... /  
+| ... / TF2010 Sea Spray (Voyager, 2010)
 | Autobots : [http://www.tfu.info/1985/Autobot/Seaspray/seaspray.htm Naval Defense] <br />
 |-
 | Warpath
 | 1970s M551 Sheridan Light Tank
-| ... /  
+| ... / 
 | Autobots : [http://www.tfu.info/1985/Autobot/Warpath/warpath.htm Warrior] <br />
 |-
 | 
@@ -480,7 +480,7 @@
 |-
 | '''Perceptor'''
 | Microscope
-| ... / '''Perceptor''' (Deluxe, 2011)
+| ... / TF2010 '''Perceptor''' (Deluxe, 2011)
 | Autobots : [http://www.tfu.info/1985/Autobot/Perceptor/perceptor.htm Scientist] <br />
 |-
 | 
@@ -575,13 +575,13 @@
 |-
 | '''Ultra Magnus'''
 | 1970s Freightliner FL86 COE Triple-axle Semi-Trailer Car-Carrier
-| ... / TFTM '''Nightwatch''' Optimus Prime (Leader Class, UK 2007)
+| ... / TFTM '''Nightwatch''' Optimus Prime (Leader Class, UK 2007) + [http://www.marksprojects.com/trailermp2.htm Trailer]
 |
 |-
 | '''Galvatron'''
-| Laser [http://www.tfw2005.com/boards/radicons-customs/806347-mp-sized-triple-changer-galvatron-done.html Cannon] / Cybertronian Handgun
+| Laser Cannon / Cybertronian Handgun
 | Energon '''Galvatron''' (Super, 2004)
-| 
+| [http://www.tfw2005.com/boards/radicons-customs/806347-mp-sized-triple-changer-galvatron-done.html g60's]
 |-
 | 
 |
@@ -614,13 +614,13 @@
 |
 |-
 | Scourge
-| 
-| ... /  
+| Cybertronian Hovercraft
+| ... / TFTM Megatron (Leader, 2007)
 |
 |-
 | Wreck-Gar
 | 
-| ... /  
+| ... / Animated Wreck-Gar (Voyager, 2008)
 |
 |-
 | '''Broadside'''
@@ -655,13 +655,13 @@
 |-
 | Metroplex
 | 
-| ... /  
-|
+| ... / 
+| Parts-forming display rack a.k.a diorama
 |-
 | Trypticon
 | 
-| ... /  
-|
+| ... / 
+| Parts-forming display rack a.k.a diorama
 |-
 | 
 |
@@ -680,12 +680,12 @@
 |-
 | Pipes
 | 
-| ... /  
+| ... / DOTM Optimus Prime (MechTech Voyager, 2011)
 |
 |-
 | Swerve
 | 
-| ... /  
+| ... / Generations Swerve (Deluxe, 2012) / Prime AM-17 Autobot '''Swerve''' (Voyager, 2012)
 |
 |-
 | Tailgate

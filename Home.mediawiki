@@ -190,27 +190,27 @@
 |
 |-
 | '''Brawn'''
-| 1980s Land Rover Defender
+| 1980s Land Rover Defender : GREEN
 | ... / ROTF '''Brawn''' (Deluxe, 2010)
 | Autobots : [http://www.tfu.info/1984/Autobot/Brawn/brawn.htm Demolitions] <br />
 |-
 | '''Bumblebee'''
-| 1930s Volkswagen Beetle
+| 1930s Volkswagen Beetle : YELLOW
 | ... / Classics '''Bumblebee''' (Deluxe, 2006)
 | Autobots : [http://www.tfu.info/1984/Autobot/Bumblebee/bumblebee.htm Espionage] <br />
 |-
 | '''Cliffjumper'''
-| 1970s Porsche 924
+| 1970s Porsche 924 : RED
 | ... / Prime FE '''Cliffjumper''' (Deluxe, 2011)
 | Autobots : [http://www.tfu.info/1984/Autobot/Cliffjumper/cliffjumper.htm Warrior] <br />
 |-
 | Gears
-| ...
+| ... BLUE
 | ... / Prime War Breakdown (Voyager, 2012)
 | Autobots : [http://www.tfu.info/1984/Autobot/Gears/gears.htm Reconnaissance] <br />
 |-
 | Huffer
-| ...
+| ... ORANGE
 | ... / Armada Optimus Prime (Super Base, 2002)
 | Autobots : [http://www.tfu.info/1984/Autobot/Huffer/huffer.htm Construction Engineer] <br />
 |-
@@ -593,7 +593,7 @@
 | Animated Blurr (Deluxe, 2008)
 |
 |-
-| Hot Rod / Rodimus Prime
+| '''Hot Rod / Rodimus Prime'''
 | 1970s Citroën CX Penthouse
 | Henkei Hot '''Rodimus''' (Deluxe, 2008) + [http://www.cooksux.com/2010/12/25/fp_protector/ FP] Protector
 |
@@ -669,14 +669,14 @@
 |
 |-
 | Hubcap
-| 
-| ... /  
+| 1970s Porsche 924 : YELLOW
+| ... / 
 |
 |-
 | Outback
+| 1980s Land Rover Defender : KHAKI
+| ... / Prime FE Bulkhead (Voyager, 2011)
 | 
-| ... /  
-|
 |-
 | Pipes
 | 
@@ -690,12 +690,12 @@
 |-
 | Tailgate
 | 
-| ... /  
-|
+| ... / Prime Cliffjumper (Deluxe, 2012)
+| in [Tailgate http://tfwiki.net/wiki/Tailgate_(Prime)]'s color
 |-
 | Wheelie
 | Cybertronian Car
-| ... /  
+| ... / Universe Wheelie (Legends, 2009)
 |
 |-
 | 
@@ -705,12 +705,12 @@
 |-
 | Runabout
 | 
-| ... /  
+| ... / 
 |
 |-
 | Runamuck
 | 
-| ... /  
+| ... / 
 |
 |-
 | 
@@ -793,9 +793,9 @@
 |
 |
 |-
-| Reflector
+| '''Reflector'''
 | 
-| ... /  
+| ... / PerfectEffect PE-11 Scouting Force X / PE-12
 |
 |-
 | 
@@ -805,28 +805,28 @@
 |-
 | Silverbolt
 | ... Concorde
-| ... /  
-| Autobots : [] <br />
+| ... / TFC Uranos : SR-71 Blackbird + X-45 Phantom Ray
+| Autobots : [http://www.tfu.info/1986/Autobot/Silverbolt/silverbolt.htm Aerialbot Leader] <br />
 |-
 | Air Raid
 | ... F-15 Eagle
-| ... /  
-| Autobots : [] <br />
+| ... / TFC Uranos : F-15 Eagle
+| Autobots : [http://www.tfu.info/1986/Autobot/AirRaid/airraid.htm Warrior] <br />
 |-
 | Fireflight
 | ... F-4 Phantom
-| ... /  
-| Autobots : [] <br />
+| ... / TFC Uranos : F4 Phantom
+| Autobots : [http://www.tfu.info/1986/Autobot/Fireflight/fireflight.htm Reconnaissance] <br />
 |-
 | Skydive
 | ... F-16 Falcon
-| ... /  
-| Autobots : [] <br />
+| ... / TFC Uranos : F-16 Falcon
+| Autobots : [http://www.tfu.info/1986/Autobot/Skydive/skydive.htm Air Warfare Specialist] <br />
 |-
 | Slingshot
 | ... Harrier
-| ... /  
-| Autobots : [] <br />
+| ... / TFC Uranos : AV-88 Harrier II
+| Autobots : [http://www.tfu.info/1986/Autobot/Slingshot/slingshot.htm Ground Troop Support] <br />
 |-
 | 
 |
@@ -1033,7 +1033,7 @@
 |
 |-
 | Silverbolt
-| Eagle-Wolf
+| Winged-Wolf
 | ...
 |
 |-
@@ -1103,7 +1103,7 @@
 |
 |-
 | Ravage
-| Velociraptor
+| Jaguar
 | ...
 |
 

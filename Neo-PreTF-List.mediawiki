@@ -9,12 +9,12 @@
 | Frenzy <br /> [http://tfwiki.net/wiki/Enemy_(G1) Enemy]
 | MC-01 Micross : BLUE <br /> MC-01 Micross : RED
 | Masterpiece MP-16 Frenzy & Buzzsaw (set, 2013) <br /> Masterpiece MP-15 Rumble & Ravage (set, 2013)
-| <br /> [http://www.microforever.com/MC10cassetteman.htm MC-10 Packaging]
+| [http://www.flickr.com/photos/28716664@N03/3289929002/in/set-72157608029865005/ mc-01 box] <br /> [http://www.microforever.com/MC10cassetteman.htm MC-10 Packaging]
 |-
 | Ravage <br />'''Howlback'''
 | MC-02 Jaguar : BLACK <br /> MC-02 Jaguar : BLUE
 | Masterpiece MP-15 Rumble & Ravage (set, 2013) <br /> '''Ravage''' & Autobot Hound (Deluxe, 2008)
-| 
+| [http://www.flickr.com/photos/28716664@N03/3289110233/in/set-72157608029865005/ mc-02 box] <br />
 |-
 | '''Laserbeak''' <br /> '''Garboil'''
 | MC-03 Condor : BLACK <br /> MC-03 Condor : BLUE
@@ -39,12 +39,12 @@
 | Gears <br /> '''Swerve'''
 | MC-04 4WD Off-road : BLUE <br /> MC-04 4WD Off-road : RED
 | Prime War Breakdown (Voyager, 2012) <br /> Generations Swerve (Deluxe, 2012) / Prime AM-17 Autobot '''Swerve''' (Voyager, 2012)
-|
+| [http://www.flickr.com/photos/28716664@N03/3289903670/in/set-72157608029865005/ mc-04 car04 content]
 |-
 | '''Brawn'''
 | MC-04 Land Rover Defender : [http://www.ntfa.net/forums/lofiversion/index.php?t4529.html GREEN]
 | ... / '''[http://www.cliffbee.com/reviews/rotfbrawn.php ROTF] Brawn (Deluxe, 2010)'''
-|
+| [http://www.flickr.com/photos/28716664@N03/3289912352/in/set-72157608029865005/ mc-04 car05 box] [http://www.flickr.com/photos/28716664@N03/3289091933/in/set-72157608029865005/ mc-04 car05 content]
 |-
 | Windcharger <br /> Tailgate
 | MC-04 Firebird TransAm : RED <br /> MC-04 Firebird TransAm : WHITE
@@ -69,7 +69,7 @@
 | '''Browning'''
 | MC-07 Gun Robo M1910 : GOLD <br /> MC-07 Gun Robo M1910 : [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun05.jpg BLACK]
 | ... <br /> '''Legend Megatron'''
-| [http://www.flickr.com/photos/76247850@N07/6996819877/in/set-72157629619656143/lightbox/ content]
+| [http://www.flickr.com/photos/76247850@N07/6996819877/in/set-72157629619656143/lightbox/ mc-07 content] [http://www.flickr.com/photos/28716664@N03/3616129116/in/set-72157608029865005/ mc-07 bot-mode]
 |-
 | ... <br /> ...
 | MC-08 Cassette Machine BattleBike HG90 <br /> MC-09 Cassette Machine JetHeli XL120
@@ -89,7 +89,7 @@
 | [http://tfwiki.net/wiki/Megaplex Megaplex] <br /><br /> '''Megatron'''
 | MC-12 Gun Robo Walther P-38 : GRAY <br />[http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 U.N.C.L.E : SILVER
 | Animated '''Megatron''' (Leader, 2008) <br /><br /> ... / MP 2.0
-| Leg & Hand : BLUE <br /> <br /> Leg & Hand : RED / [http://www.flickr.com/photos/76247850@N07/6996047165/in/set-72157629619656143/lightbox/ content]
+| Leg & Hand : BLUE / [http://www.flickr.com/photos/76247850@N07/6996047165/in/set-72157629619656143/lightbox/ content] <br /> <br /> Leg & Hand : RED / [http://www.flickr.com/photos/28716664@N03/2884729969/in/set-72157608029865005/ mc-13 content] [http://www.flickr.com/photos/28716664@N03/2884729213/in/set-72157608029865005/ mc-13 box]
 |-
 | ... <br /> ... <br /> ...
 | MC-14 Metal Man <br /> MC-15 Metal Lion <br /> MC-16 Metal Hawk
@@ -144,12 +144,12 @@
 | '''Sunstreaker'''
 | Car-01 Countach LP500S Super Tuning : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg RED]
 | ... / ROTF '''Swerve''' (Deluxe, 2009)
-| Head is super-important / 1978 MicroMan Cosmo Countach
+| Head is super-important / 1978 MicroMan Cosmo Countach / [http://www.flickr.com/photos/28716664@N03/3605402553/in/set-72157608029865005/ car-01 box]
 |-
 | '''Ironhide'''
 | Car-02 Onebox Cherry Vanette : [http://www.toyarchive.com/Diaclone/Diakron/DK2.html BLACK]
 | ... / ROTF Recon '''Ironhide''' (Voyager, 2009)
-|
+| [http://www.flickr.com/photos/28716664@N03/3293321698/in/set-72157608029865005/ base-mode]
 |-
 | Spin-out
 | Car-03 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia19.jpg PATROL]
@@ -179,7 +179,7 @@
 | Winch <br /> '''Hoist'''
 | Car-08 4WD Hilux Wrecker Type : [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg RED] <br /> Car-08 4WD Hilux Wrecker Type : '''[http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg BLUE]'''
 | ... <br /> TFTM '''Longarm''' (Deluxe, 2007)
-| [http://www.tf-1.com/articles/pretf/redhoist_template.html tf-1] <br /> [http://diaclone.net/orid/dia043/index.html diaclone.net] <br />
+| [http://www.flickr.com/photos/28716664@N03/3289098039/in/set-72157608029865005/ mc-08 content] [http://www.flickr.com/photos/28716664@N03/3289097677/in/set-72157608029865005/ mc-08 box] [http://www.tf-1.com/articles/pretf/redhoist_template.html tf-1] <br /> [http://diaclone.net/orid/dia043/index.html diaclone.net] <br />
 |-
 | '''Skidz''' <br /> N/A <br /> N/A
 | Car-09 City Hyper Turbo : BLUE <br /> Car-09 City Hyper Turbo : [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 BLACK] <br /> Car-09 City Hyper Turbo : RED
@@ -605,14 +605,14 @@
 ! Notes
 |-
 | '''Shockwave'''
-| [ToyCo http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture1101-toyco-astro-magnum.html] Astro Magnum
+| [Toy Co http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture1101-toyco-astro-magnum.html] 4 Changeable Astro Magnum
 | FT-03 Quake Wave / '''Energon Shockblast'''
 | [http://tfwiki.net/wiki/Shockwave_%28G1%29 tfwiki] [http://www.tfu.info/1985/Decepticon/Shockwave/shockwave.htm tfu]
 |-
 | Omega Supreme
 | Toybox Mechabot-1
 |  ... / Energon Omega Supreme <br /> Project X Genesis
-| [http://1501bc.com/pretf/mechabot.html 1501bc] / Junichi Ishikawa <br /> [http://www.tfw2005.com/boards/radicons-customs/816409-wfc-omega-supreme-planet-x-genesis.html xaviercal's] / [http://www.tfw2005.com/boards/radicons-customs/815310-planet-x-genesis-omega-supreme-detailed.html unicron9's] <br />
+| [http://1501bc.com/pretf/mechabot.html 1501bc] / Junichi Ishikawa / [http://www.flickr.com/photos/28716664@N03/3495258885/in/set-72157608029865005/ box]<br /> [http://www.tfw2005.com/boards/radicons-customs/816409-wfc-omega-supreme-planet-x-genesis.html xaviercal's] / [http://www.tfw2005.com/boards/radicons-customs/815310-planet-x-genesis-omega-supreme-detailed.html unicron9's] <br />
 |-
 | Sky Lynx
 | Toybox unknown

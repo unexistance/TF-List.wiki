@@ -640,7 +640,7 @@
 |-
 | '''Springer'''
 | Cybertronian AH-64 Apache / Armored Car
-| Generations Autobot Springer (Triple-Changer Voyager, 2013) / Energon '''Bulkhead''' (Ultra, 2004)
+| Generations Autobot '''Springer''' (Voyager, 2013)
 | Autobot : [http://www.tfu.info/1986/Autobot/Springer/springer.htm Aerial Defense]
 |-
 | Gnaw

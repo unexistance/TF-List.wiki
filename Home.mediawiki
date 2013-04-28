@@ -20,7 +20,7 @@
 | Titanium '''Fallen''' (6-inch Cybertron Heroes, 2007)
 | Herald of Unicron, 'The Fallen'
 |-
-| A3/Alpha Trion
+| A3 / Alpha Trion
 | Cybertron Chronicler / Cybertron civilization Co-founder
 | PRID Thundertron
 | [http://tfwiki.net/wiki/File:Alphalion.jpg 3H Alpha Trion] / [http://www.tfw2005.com/boards/radicons-customs/824338-alpha-trion.html CP's]
@@ -111,7 +111,7 @@
 |-
 | '''Bluestreak'''
 | 1970s Datsun 280Z Fairlady-Z : Blue
-| ... / Cybertron '''Hot Shot''' (Deluxe Class, 2005)
+| ... / Cybertron '''Hot Shot''' (Deluxe, 2005)
 | Autobots : [http://www.tfu.info/1984/Autobot/Bluestreak/bluestreak.htm Gunner] <br />
 |-
 | '''Hound'''
@@ -151,7 +151,7 @@
 |-
 | '''Sunstreaker'''
 | 1982 Lamborghini Countach LP 5000S
-| ... / ROTF Swerve (Deluxe, 2009)
+| ... / ROTF '''Swerve''' (Deluxe, 2009)
 | Autobots : [http://www.tfu.info/1984/Autobot/Sunstreaker/sunstreaker.htm Warrior] <br />
 |-
 | '''Trailbreaker'''
@@ -161,7 +161,7 @@
 |-
 | '''Wheeljack'''
 | 1970s Lancia Stratos HF Turbo
-| Generations '''Wheeljack''' (Deluxe, 2011)
+| Generations '''Wheeljack''' (Deluxe, 2011) / Prime '''Wheeljack''' (Deluxe, 2012)
 | Autobots : [http://www.tfu.info/1984/Autobot/Wheeljack/wheeljack.htm Mechanical Engineer] <br />
 |-
 | 
@@ -191,17 +191,17 @@
 |-
 | '''Brawn'''
 | 1980s Land Rover Defender : GREEN
-| ... / ROTF '''Brawn''' (Deluxe, 2010)
+| ROTF '''Brawn''' (Deluxe, 2010)
 | Autobots : [http://www.tfu.info/1984/Autobot/Brawn/brawn.htm Demolitions] <br />
 |-
 | '''Bumblebee'''
 | 1930s Volkswagen Beetle : YELLOW
-| ... / Classics '''Bumblebee''' (Deluxe, 2006)
+| Classics '''Bumblebee''' (Deluxe, 2006)
 | Autobots : [http://www.tfu.info/1984/Autobot/Bumblebee/bumblebee.htm Espionage] <br />
 |-
 | '''Cliffjumper'''
 | 1970s Porsche 924 : RED
-| ... / Prime FE '''Cliffjumper''' (Deluxe, 2011)
+| Prime FE '''Cliffjumper''' (Deluxe, 2011)
 | Autobots : [http://www.tfu.info/1984/Autobot/Cliffjumper/cliffjumper.htm Warrior] <br />
 |-
 | Gears
@@ -229,9 +229,9 @@
 | ... /
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Buzzsaw/buzzsaw.htm Spy] <br />
 |-
-| Frenzy
+| '''Frenzy'''
 | 1970s Olympus MicroCassette
-| ... / Masterpiece MP-16 Frenzy & Buzzsaw (set, 2013) 
+| Masterpiece MP-16 '''Frenzy''' & Buzzsaw (set, 2013) 
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Frenzy/frenzy.htm Warrior] <br />
 |-
 | '''Laserbeak'''
@@ -239,14 +239,14 @@
 | Masterpiece MP-13 Soundwave with '''Laserbeak'''
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Laserbeak/laserbeak.htm Interrogation] <br />
 |-
-| Ravage
+| '''Ravage'''
 | 1970s Olympus MicroCassette
-| Masterpiece MP-15 Rumble & Jaguar (set, 2013)
+| Masterpiece MP-15 Rumble & '''Jaguar''' (set, 2013)
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Ravage/ravage.htm Saboteur] <br />
 |-
-| Rumble
+| '''Rumble'''
 | 1970s Olympus MicroCassette
-| ... / Masterpiece MP-15 Rumble & Jaguar (set, 2013)
+| Masterpiece MP-15 '''Rumble''' & Jaguar (set, 2013)
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Rumble/rumble.htm Demolitions] <br />
 |-
 | 
@@ -295,17 +295,17 @@
 |-
 | '''Bombshell'''
 | Cybertronian Rhinoceros [http://en.wikipedia.org/wiki/Japanese_rhinoceros_beetle Beetle]
-| ... / FP C-04 Causality Stormbomb
+| ... / FP C-04 Causality '''Stormbomb'''
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Bombshell/bombshell.htm Psychological Warfare] <br />
 |-
 | '''Kickback'''
 | Cybertronian Short-horn [http://en.wikipedia.org/wiki/Grasshopper Grasshopper]
-| ... / FP C-05 Causality Backfiery
+| ... / FP C-05 Causality '''Backfiery'''
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Kickback/kickback.htm Espionage] <br />
 |-
 | '''Shrapnel'''
 | Cybertronian Stag [http://en.wikipedia.org/wiki/Stag_beetle Beetle]
-| ... / FP C-03 Causality Thundershred 
+| ... / FP C-03 Causality '''Thundershred'''
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Shrapnel/shrapnel.htm Electronic Warfare] <br />
 |-
 | 
@@ -379,37 +379,37 @@
 |
 |-
 | '''Grapple'''
-| 
+| ... Mitsubishi Fuso Crane Truck
 | Solar Storm '''Grappel''' (Voyager, 2011)
 | Autobots : [http://www.tfu.info/1985/Autobot/Grapple/grapple.htm Architect] <br />
 |-
 | '''Hoist'''
-| 
-| ... / TFTM '''Longarm''' (Deluxe, 2007)
+| ... Toyota Hilux Tow Truck
+| TFTM '''Longarm''' (Deluxe, 2007)
 | Autobots : [http://www.tfu.info/1985/Autobot/Hoist/hoist.htm Maintenance] <br />
 |-
 | '''Inferno'''
-| 
+| ... Mitsubishi Fuso Fire Truck
 | Universe '''Inferno''' (Voyager, 2009)
 | Autobots : [http://www.tfu.info/1985/Autobot/Inferno/inferno.htm Search & Rescue] <br />
 |-
 | '''Red Alert'''
-| 
-| RID Prowl (Deluxe, 2000)
+| ...
+| RID '''Prowl''' (Deluxe, 2000)
 | Autobots : [http://www.tfu.info/1985/Autobot/RedAlert/redalert.htm Security Director] <br />
 |-
 | '''Skids'''
-| 
-| ... / Energon Tow-Line (Deluxe, 2004) 
+| ...
+| ... / Energon '''Tow-Line''' (Deluxe, 2004) 
 | Autobots : [http://www.tfu.info/1985/Autobot/RedAlert/redalert.htm Theoretician] <br />
 |-
 | '''Smokescreen'''
-| 
+| ...
 | Cybertron '''Smokescreen''' (Deluxe Class, 2006)
 | Autobots : [http://www.tfu.info/1985/Autobot/Smokescreen/smokescreen.htm Diversionary Tactician] <br />
 |-
 | Tracks
-| 
+| 1960s Chevrolet Corvette Stingray
 | Turbo Tracks (Deluxe, 2010)
 | Autobots : [http://www.tfu.info/1985/Autobot/Tracks/tracks.htm Warrior] <br />
 |-
@@ -469,7 +469,7 @@
 |
 |-
 | Omega Supreme
-| 
+| Defense Base / Rocket / Tank
 | ... / Project X Genesis / Energon Omega Supreme (Supreme, 2004)
 | Autobots : [http://www.tfu.info/1985/Autobot/OmegaSupreme/OmegaSupreme.htm Defense Base] <br />
 |-
@@ -489,7 +489,7 @@
 |
 |-
 | '''Blaster'''
-| 
+| ...
 | ... / Device Label '''Broad Blast''' (2010)
 | Autobots : [http://www.tfu.info/1985/Autobot/Blaster/blaster.htm Communication] <br />
 |-
@@ -499,14 +499,14 @@
 |
 |-
 | Topspin
-| 
+| Cybertronian Jet
 | ... /  
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1985/Autobot/Topspin/topspin.htm Land & Sea Assault] <br />
 |-
-| Twintwist
-| 
-| ... /  
-| Autobots : [] <br />
+| Twin Twist
+| Cybertronian Tank
+| ... / 
+| Autobots : [http://www.tfu.info/1985/Autobot/TwinTwist/twintwist.htm Demolitions] <br />
 |-
 | 
 |
@@ -518,9 +518,9 @@
 | ... / Armada '''Jetfire''' with Comettor (Giga-Con, 2003)
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Astrotrain/astrotrain.htm Military Transport] <br />
 |-
-| Blitzwing
+| '''Blitzwing'''
 | 1970s Mikoyan-Gurevich MiG-25 Jet / 1970s Mitsubishi Type 74 Nana-yon Main-Battle-Tank
-| Generations Blitzwing (Triple-Changer Voyager, 2013)
+| Generations '''Blitzwing''' (Voyager, 2013)
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Blitzwing/blitzwing.htm Ground & Air Commander] <br />
 |-
 | 
@@ -529,14 +529,14 @@
 |
 |-
 | '''Roadbuster'''
-| 
+| Cybertronian Jeep
 | ... / Animated '''Roadbuster''' Ultra Magnus (Leader, 2009)
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1985/Autobot/Roadbuster/roadbuster.htm Ground Assault Commander] <br />
 |-
 | '''Whirl'''
-| 
+| 1960s Bell AH-1 Cobra
 | ... / DOTM '''Whirl''' (Human Alliance Basic, 2011)
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1985/Autobot/Whirl/whirl.htm Aerial Assault] <br />
 |-
 | 
 |
@@ -544,24 +544,24 @@
 |
 |-
 | Barrage
-| 
-| ... / FP C-07 Teardown
-| Decepticons : [] <br />
+| Cybertronian Rhinoceros Beetle ; GREEN
+| FP C-07 Teardown
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Barrage/barrage.htm Gunner] <br />
 |-
 | Chop Shop
-| 
-| ... / FP C-06 Blockade
-| Decepticons : [] <br />
+| Cybertronian Stag Beetle : BROWN
+| FP C-06 Blockade
+| Decepticons : [http://www.tfu.info/1985/Decepticon/ChopShop/chopshop.htm Thief] <br />
 |-
 | Ransack
-| 
-| ... / FP C-08 Plunder
-| Decepticons : [] <br />
+| Cybertronian Locust : BLACK
+| FP C-08 Plunder
+| Decepticons : [http://www.tfu.info/1985/Decepticon/Ransack/ransack.htm Warrior] <br />
 |-
 | Venom
-| 
+| Cybertronian Cicada
 | ... / 
-| Decepticons : [] <br />
+| Decepticons : [http://tfu.info/1985/Decepticon/Venom/venom.htm Psychological Warfare] <br />
 
 |-
 !colspan="4"|Neo-G1 - 1986 US Release
@@ -576,7 +576,7 @@
 | '''Ultra Magnus'''
 | 1970s Freightliner FL86 COE Triple-axle Semi-Trailer Car-Carrier
 | ... / TFTM '''Nightwatch''' Optimus Prime (Leader Class, UK 2007) + [http://www.marksprojects.com/trailermp2.htm Trailer]
-|
+| Autobots : [] <br />
 |-
 | '''Galvatron'''
 | Laser Cannon / Cybertronian Handgun
@@ -591,17 +591,17 @@
 | Blurr
 | Cybertronian Hovercar
 | Animated Blurr (Deluxe, 2008)
-|
+| Autobots : [] <br />
 |-
-| '''Hot Rod / Rodimus Prime'''
+| '''Hot Rod''' / '''Rodimus Prime'''
 | 1970s Citroën CX Penthouse
-| Henkei Hot '''Rodimus''' (Deluxe, 2008) + [http://www.cooksux.com/2010/12/25/fp_protector/ FP] Protector
-|
+| Classics Rodimus (Deluxe, 2006) + [http://www.cooksux.com/2010/12/25/fp_protector/ FP] Protector
+| Autobots : [] <br />
 |-
 | '''Kup'''
 | Cybertronian Pickup Truck
 | '''Animated''' CYBERTRON Mode Optimus Prime (Deluxe, 2008)
-|
+| Autobots : [] <br />
 |-
 | 
 |
@@ -621,12 +621,12 @@
 | Wreck-Gar
 | 
 | ... / Animated Wreck-Gar (Voyager, 2008)
-|
+| Autobots : [] <br />
 |-
 | '''Broadside'''
 | ... F18 Hornet / ... Nimitz Aircraft Carrier
 | FP Warbot WB003 - '''Assaulter'''
-|
+| Autobots : [] <br />
 |-
 | Octane
 | ... Tank Truck / ... KC-135 Stratotanker
@@ -635,16 +635,16 @@
 |-
 | Sandstorm
 | Dune Buggy / Sikorsky S-61
-| ... /  
-|
+| ... /
+| Autobots : [] <br />
 |-
 | '''Springer'''
 | Cybertronian AH-64 Apache / Armored Car
 | Generations Autobot '''Springer''' (Voyager, 2013)
-| Autobot : [http://www.tfu.info/1986/Autobot/Springer/springer.htm Aerial Defense]
+| Autobots : [http://www.tfu.info/1986/Autobot/Springer/springer.htm Aerial Defense]
 |-
 | Gnaw
-| 
+| Cybertronian Shark-Frog
 | ... /  
 |
 |-
@@ -671,32 +671,32 @@
 | Hubcap
 | 1970s Porsche 924 : YELLOW
 | ... / 
-|
+| Autobots : [] <br />
 |-
 | Outback
 | 1980s Land Rover Defender : KHAKI
 | ... / Prime FE Bulkhead (Voyager, 2011)
-| 
+| Autobots : [] <br />
 |-
 | Pipes
 | 
 | ... / DOTM Optimus Prime (MechTech Voyager, 2011)
-|
+| Autobots : [] <br />
 |-
 | Swerve
 | 
 | ... / Generations Swerve (Deluxe, 2012) / Prime AM-17 Autobot '''Swerve''' (Voyager, 2012)
-|
+| Autobots : [] <br />
 |-
 | Tailgate
 | 
 | ... / Prime Cliffjumper (Deluxe, 2012)
-| in [Tailgate http://tfwiki.net/wiki/Tailgate_(Prime)]'s color
+| Autobots : [] <br /> in [Tailgate http://tfwiki.net/wiki/Tailgate_(Prime)]'s color
 |-
 | Wheelie
 | Cybertronian Car
 | ... / Universe Wheelie (Legends, 2009)
-|
+| Autobots : [] <br />
 |-
 | 
 |
@@ -795,7 +795,7 @@
 |-
 | '''Reflector'''
 | 
-| ... / PerfectEffect PE-11 Scouting Force X / PE-12
+| PerfectEffect PE-12 AFX Assault Force X / PerfectEffect '''PE-11''' Scouting Force X
 |
 |-
 | 

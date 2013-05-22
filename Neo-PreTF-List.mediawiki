@@ -2,8 +2,8 @@
 !colspan="4"|MicroMan
 |-
 | G1 Name
-| MicroMan / Micro Change Name
-! style="width:40%;" | Neo-MicroMan
+| Micro Change Name
+| Neo-MicroMan
 | Notes
 |-
 | Frenzy <br /> '''[http://tfwiki.net/wiki/Enemy_(G1) Enemy]'''
@@ -500,9 +500,9 @@
 | ... / TFC?
 | [http://www.seibertron.com/transformers/toys/g1-1986/onslaught/1280/2/23/ 3rd] "Ramp Mode" connects to Metroplex
 |-
-| '''Brawl'''
+| Brawl
 | Leopard 1 Tank : GREEN
-| ... / '''TFTM Leader Brawl''' / TFC?
+| ... / TFC?
 |
 |-
 | Blast Off
@@ -567,12 +567,12 @@
 |-
 | '''Roadbuster'''
 | [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] Mugen Calibur [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155calibur.jpg VV-54] AR
-| ... / '''TFA Roadbuster Ultra Magnus'''
+| ... / Generations Roadbuster (Deluxe, 2013) / '''TFA Roadbuster Ultra Magnus'''
 |
 |-
 | '''Whirl'''
-| [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] Ovelon Gazzette [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155gazette.jpg VH-64] MR
-| ... / '''DotM HA Whirl'''
+| [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] Ovelon Gazzette [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155gazette.jpg VH-64] [http://www.munnen.nl/transformers/ovelon_gazette.htm MR]
+| ... / Generations Whirl (Deluxe, 2013) / '''DotM HA Whirl'''
 |
 |-
 | '''Barrage'''

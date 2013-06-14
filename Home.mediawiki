@@ -13,21 +13,41 @@
 | '''Prima'''
 | Leader of 13 / Warrior of Light
 | TFTM '''Protoform''' Optimus Prime
-| Matrix-hilted sword
-|-
-| '''Megatronus Prime'''
-| Guardian of Entropy / Warrior of Darkness
-| Titanium '''Fallen''' (6-inch Cybertron Heroes, 2007)
-| Herald of Unicron, 'The Fallen'
+| Matrix-hilted sword Star Saber
 |-
 | A3 / Alpha Trion
 | Cybertron Chronicler / Cybertron civilization Co-founder
 | PRID Thundertron
 | [http://tfwiki.net/wiki/File:Alphalion.jpg 3H Alpha Trion] / [http://www.tfw2005.com/boards/radicons-customs/824338-alpha-trion.html CP's]
 |-
-| '''Vector Prime'''
-| Guardian of Space-Time
-| Cybertron '''Vector''' Prime (Voyager, 2005)
+| Solus Prime
+| Fembot Weaponsmith
+| ...
+| [http://tfwiki.net/wiki/Artifacts_of_the_Primes List of Weapons]
+|-
+| Alchemist Prime
+| Civilization Co-founder
+| ...
+|
+|-
+| Amalgamous Prime
+| Trickster / Shape-Shifter
+| ...
+|
+|-
+| Leige Maximo
+| Manipulator / Natural Counterforce of Good
+| TFTM Leader Megatron
+|
+|-
+| '''Megatronus'''
+| Guardian of Entropy / Warrior of Darkness
+| Titanium '''Fallen''' (6-inch Cybertron Heroes, 2007)
+| Herald of Unicron, 'The Fallen'
+|-
+| Micronus
+| First Mini-con
+| ...
 |
 |-
 | Nexus Prime
@@ -35,53 +55,30 @@
 | ... / 
 |
 |-
-| Solus Prime
-| Fembot Weaponsmith
-| ...
-| [http://tfwiki.net/wiki/Artifacts_of_the_Primes List of Weapons]
-|-
-| Leige Maximo
-| Natural Counterforce of Good
-| TFTM Leader Megatron
-|
-|-
-| Alchemist Prime
-| Cybertron civilization Co-founder
-| ...
-|
-|-
-| Amalgamous Prime
-| Trickster / Shifter
-| ...
-|
-|-
-| ...
+| Onyx
 | First TF with Beast-mode
 | ...
 |
 |-
-| ... / [http://tfwiki.net/wiki/Modus_Prime Modus Prime]
-| First mini-con
+| Quintus Prime
+| Scientist
 | ...
 |
 |-
-| ...
-|
-|
+| '''Vector Prime'''
+| Guardian of Space-Time
+| Cybertron '''Vector''' Prime (Voyager, 2005)
 |
 |-
+| 13th
+| 
 | ...
-|
-|
 |
 |-
 | 
 |
 |
 |
-
-|-
-!colspan="4"|From the Original 13, the Cybertronians are created.<br /><br />As time passes, the natural social injustice give raise to the Decepticons faction, lead by Megatron, believing the only way Cybertron can reach the Golden Era is through a revolution, wiping the current corrupt government.<br /><br />The same visions are shared by the Autobots, lead by Optimus Prime, but still believes the system can be improved, thus saving most civilians from possible war.<br /><br />Alas, the clash of ideals give way to a 4 million-years war
 |-
 
 |-

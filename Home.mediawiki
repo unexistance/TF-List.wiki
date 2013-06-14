@@ -153,12 +153,12 @@
 |-
 | '''Trailbreaker'''
 | 1980s 4th-G Toyota Hilux Trekker
-| Generations Trailcutter (Deluxe, 2013) / Cybertron '''Red Alert''' (Deluxe Class, 2005)
+| Cybertron '''Red Alert''' (Deluxe Class, 2005)
 | Autobots : [http://www.tfu.info/1984/Autobot/Trailbreaker/trailbreaker.htm Defensive Strategist] <br />
 |-
 | '''Wheeljack'''
 | 1970s Lancia Stratos HF Turbo
-| Generations '''Wheeljack''' (Deluxe, 2011) / Prime '''Wheeljack''' (Deluxe, 2012)
+| Prime '''Wheeljack''' (Deluxe, 2012)
 | Autobots : [http://www.tfu.info/1984/Autobot/Wheeljack/wheeljack.htm Mechanical Engineer] <br />
 |-
 | 
@@ -178,7 +178,7 @@
 |-
 | '''Thundercracker'''
 | 1970s McDonnell Douglas F-15 Eagle
-| iGear - '''PP03L''' Lightning
+| iGear '''PP03L''' Lightning
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Thundercracker/thundercracker.htm Warrior] <br />
 |-
 | 
@@ -203,7 +203,7 @@
 |-
 | '''Gears'''
 | ... Pickup Truck : BLUE
-| ... / TFTM '''Dropkick''' (Deluxe, 2007)
+| TFTM '''Dropkick''' (Deluxe, 2007)
 | Autobots : [http://www.tfu.info/1984/Autobot/Gears/gears.htm Reconnaissance] <br />
 |-
 | Huffer
@@ -258,13 +258,13 @@
 |-
 | '''Downshift'''
 | 1970s Mazda Savanna RX-7
-| ... / Energon '''Downshift''' (Deluxe, 2004) 
-| Autobots : [http://www.tfu.info/1985/Autobot/Downshift/downshift.htm Security Agent] <br /> [http://www.tfu.info/1985/Autobot/Downshift/vehiclemode2.jpg 3rd mode]
+| ... / Energon '''Downshift''' (Deluxe, 2004)
+| Autobots : [http://www.tfu.info/1985/Autobot/Downshift/downshift.htm Security Agent] <br /> [http://www.tfu.info/1985/Autobot/Downshift/vehiclemode2.jpg 3rd mode] / [http://www.tfw2005.com/boards/radicons-customs/721400-classics-omnibot-downshift.html cypherplex's]
 |-
 | Overdrive
 | 1970s Ferrari Berlinetta Boxer
 | ... / Animated [http://www.tfw2005.com/boards/radicons-customs/210167-universe-omnibot-overdrive-official-reboot.html Rodimus] Minor (Deluxe, 2010)
-| Autobots : [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm Strategist] <br /> [http://www.tfu.info/1985/Autobot/Overdrive/vehiclemode2.jpg 3rd mode]
+| Autobots : [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm Strategist] <br /> [http://www.tfu.info/1985/Autobot/Overdrive/vehiclemode2.jpg 3rd mode] / [http://www.tfw2005.com/boards/radicons-customs/851249-classics-omnibot-overdrive.html Brunkion76's]
 |-
 
 !colspan="4"|Neo G1 - 1985 US Release

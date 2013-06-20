@@ -51,9 +51,9 @@
 | ... / IDW Bumblebee (Deluxe, 2013) <br /> ... / RID '''Cliffjumper''' in Cyberverse [http://tfwiki.net/wiki/Tailgate_(Prime) Tailgate] color
 | <br /> [http://www.tfw2005.com/boards/radicons-customs/603358-ark-crew-tailgate.html unicron9's]
 |-
-| Huffer
+| '''Huffer'''
 | MC-04 COE Semi-Truck : ORANGE
-| ... / Armada Optimus Prime (Super Base, 2002/2003)
+| ... / Armada '''Optimus Prime''' (Super Base, 2002/2003)
 | [http://www.flickr.com/photos/28716664@N03/3047178990/in/set-72157608029865005/ mc-04 box] <br /> [http://www.tfw2005.com/boards/radicons-customs/476397-dotm-huffer.html solrac333's] / [http://www.tfw2005.com/boards/radicons-customs/282294-custom-classics-mp-g1-huffer.html payton's]
 |-
 | '''Reflector'''
@@ -167,8 +167,8 @@
 | [http://www.tfw2005.com/boards/radicons-customs/209950-tfu-trailbreaker-completed.html TCrackers'] <br /> [http://www.tfw2005.com/boards/radicons-customs/299634-cybertron-red-alert-repaint.html formula93's] <br /> [http://www.tfw2005.com/boards/radicons-customs/397722-classics-trailbreaker-completed.html spoonman's] / [http://www.flickr.com/photos/7834016@N02/sets/72157624002815810/ Wheel_Jack's]
 |-
 | Crosscut <br /> [http://tfwiki.net/wiki/Screech_(Generations) Screech]
-| Car-06 Honda City-R : SILVER <br /> Car-06 Honda City-R : [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5747-honda-city-r-sticker-sunroof-variants.html RED]
-| ... / Universe Clocker The Data War (Multi-pack, 2009) <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia45.jpg ...]
+| Car-06 Honda City-R : [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia45.jpg SILVER] <br /> Car-06 Honda City-R : [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5747-honda-city-r-sticker-sunroof-variants.html RED]
+| ... / Universe Clocker The Data War (Multi-pack, 2009) <br /> ...
 | [http://diaclone.net/orid/dia041/index.html dia.net] <br /> different head then Car-09
 |-
 | '''Bluestreak''' <br /> Silverstreak
@@ -183,8 +183,8 @@
 |-
 | '''Skidz''' <br /> N/A <br /> N/A
 | Car-09 City Hyper Turbo : BLUE <br /> Car-09 City Hyper Turbo : [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 BLACK] <br /> Car-09 City Hyper Turbo : RED
-| Energon '''Tow-Line''' (Deluxe, 2004) <br /> [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg ...] <br /> ...
-| [http://tfsource.com/blog/diaclone-car-robots-part-2/ README] <br /> different head then Car-06
+| Energon '''Tow-Line''' (Deluxe, 2004) <br /> ... <br /> ...
+| [http://tfsource.com/blog/diaclone-car-robots-part-2/ README] <br /> [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg content] <br /> different head then Car-06
 |-
 | '''Inferno'''
 | Car-10 Fire Truck Long Ladder Type : [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish27.jpg RED]
@@ -201,9 +201,9 @@
 | Universe Autobot '''Hound''' (Deluxe, 2008) <br /> ...
 | Model : Astron 2000 J59 <br /> [http://diaclone.net/orid/dia047/index.html diaclone.net] [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia43.jpg content] [http://www.flickr.com/photos/76247850@N07/6849688272/in/photostream/lightbox/ box]
 |-
-| '''Prowl'''
+| Prowl
 | Car-13 Police Car FairladyZ : PATROL
-| Masterpiece MP-17 Prowl / Universe '''Prowl''' (Legends, 2008)
+| Masterpiece MP-17 Prowl
 | [http://www.tf-1.com/articles/pretf/joustrapol_template.html dia/joustra]
 |-
 | '''Jazz'''
@@ -233,7 +233,7 @@
 |-
 | '''[http://tfwiki.net/wiki/Clamp_Down Clamp Down]'''
 | Car-19 New Countach LP500S : [http://www.tf-1.com/articles/pretf/policeswipe_template.html Police]
-| RID '''Prowl''' (Deluxe, 2000/2001)
+| ... / RID '''Prowl''' (Deluxe, 2000/2001)
 | Sideswipe : PATROL <br /> [http://www.tfu.info/2003/Cybertron/ClampDown/clampdown.htm tfu]
 |-
 | '''Grapple'''
@@ -427,7 +427,7 @@
 |-
 | Metroplex
 | Multi-level City / Mobile Battle Station
-| ...
+| Generations Metroplex (Titan Class, 2013)
 | 
 |-
 |
@@ -617,6 +617,6 @@
 | Sky Lynx
 | Toybox unknown
 |  ...
-| <br /> Designed by Tomy's Junichi Ishikawa
+| [http://www.seibertron.com/energonpub/grr-skylynx-classics-mp-update-thingy-t85998.php GRR's]<br /> Designed by Tomy's Junichi Ishikawa
 
 |}

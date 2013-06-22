@@ -157,7 +157,7 @@
 | Autobots : [http://www.tfu.info/1984/Autobot/Trailbreaker/trailbreaker.htm Defensive Strategist] <br />
 |-
 | '''Wheeljack'''
-| 1970s Lancia Stratos HF Turbo
+| 1970s Lancia Stratos HF Turbo Series 5
 | Masterpiece MP-20 Wheeljack / Prime '''Wheeljack''' (Deluxe, 2012)
 | Autobots : [http://www.tfu.info/1984/Autobot/Wheeljack/wheeljack.htm Mechanical Engineer] <br />
 |-
@@ -401,7 +401,7 @@
 | Autobots : [http://www.tfu.info/1985/Autobot/RedAlert/redalert.htm Theoretician] <br />
 |-
 | '''Smokescreen'''
-| ...
+| 1970s Datsun 280Z Fairlady-Z : RALLY
 | Cybertron '''Smokescreen''' (Deluxe Class, 2006)
 | Autobots : [http://www.tfu.info/1985/Autobot/Smokescreen/smokescreen.htm Diversionary Tactician] <br />
 |-
@@ -436,7 +436,7 @@
 |
 |-
 | Beachcomber
-| ... / Dune Buggy
+| ... Dune Buggy
 | TFTM Hardtop
 | Autobots : [http://www.tfu.info/1985/Autobot/Beachcomber/beachcomber.htm Geologist] <br />
 |-

@@ -969,14 +969,29 @@
 | '''PCC Leadfoot'''
 |
 |-
+| 
+|
+|
+|
+|-
 | '''Nightbeat''' - Headmasters
 | Sports car
 | '''Energon Hot Shot'''
 |
 |-
+| 
+|
+|
+|
+|-
 | Sixshot - Six-Changer
 | Jet / Armored Car / Ramming tank / Wolf / Laser Pistol
 | MMC Reformatted R-01 - Terminus Hexatron
+|
+|-
+| 
+|
+|
 |
 |-
 | '''Nemesis Prime'''

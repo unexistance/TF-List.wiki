@@ -588,17 +588,17 @@
 | Blurr
 | Cybertronian Hovercar
 | Animated Blurr (Deluxe, 2008)
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1987/Autobot/Blurr/blurr.htm Data Courier] <br />
 |-
 | '''Hot Rod''' / '''Rodimus Prime'''
 | 1970s Citroën CX Penthouse
 | Classics Rodimus (Deluxe, 2006) + [http://www.cooksux.com/2010/12/25/fp_protector/ FP] Protector
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/HotRod/hotrod.htm Cavalier] <br />
 |-
 | '''Kup'''
 | Cybertronian Pickup Truck
 | '''Animated''' CYBERTRON Mode Optimus Prime (Deluxe, 2008)
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/Kup/kup.htm Warrior] <br />
 |-
 | 
 |
@@ -608,37 +608,37 @@
 | '''Cyclonus'''
 | Cybertronian Fighter Jets
 | Beast Machine '''Jetstorm''' (Ultra, 2000)
-|
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Cyclonus/cyclonus.htm Saboteur] <br />
 |-
 | Scourge
 | Cybertronian Hovercraft
 | ... / TFTM Megatron (Leader, 2007)
-|
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Scourge/scourge.htm Sweep Leader] <br />
 |-
 | Wreck-Gar
 | 
 | ... / Animated Wreck-Gar (Voyager, 2008)
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/Wreck-Gar/wreck-gar.htm Junkion Leader] <br />
 |-
 | '''Broadside'''
-| ... F18 Hornet / ... Nimitz Aircraft Carrier
+| 1980s MD F/A-18 Hornet / 1970s Nimitz-class Aircraft Carrier
 | FP Warbot WB003 - '''Assaulter'''
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/Broadside/broadside.htm Air & Sea Assault] <br />
 |-
 | Octane
-| ... Tank Truck / ... KC-135 Stratotanker
+| ... Tank Truck / 1950s Boeing KC-135 Stratotanker
 | ... /  
-|
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Octane/octane.htm Fueler] <br />
 |-
 | Sandstorm
 | Dune Buggy / Sikorsky S-61
-| ... /
-| Autobots : [] <br />
+| ... / Generations Sandstorm (Voyager, 2013)
+| Autobots : [http://www.tfu.info/1986/Autobot/Sandstorm/sandstorm.htm Recon] <br />
 |-
 | '''Springer'''
 | Cybertronian AH-64 Apache / Armored Car
 | Generations Autobot '''Springer''' (Voyager, 2013)
-| Autobots : [http://www.tfu.info/1986/Autobot/Springer/springer.htm Aerial Defense]
+| Autobots : [http://www.tfu.info/1986/Autobot/Springer/springer.htm Aerial Defense] <br />
 |-
 | Gnaw
 | Cybertronian Shark-Frog
@@ -651,14 +651,14 @@
 |
 |-
 | Metroplex
-| 
-| ... / 
-| Parts-forming display rack a.k.a diorama
+| Multi-level City / Mobile Battle Station
+| ... / Generations Metroplex (Titan Class, 2013)
+| Autobots : [http://www.tfu.info/1986/Autobot/Metroplex/metroplex.htm Battle Station] <br /> Parts-forming display rack a.k.a diorama
 |-
 | Trypticon
-| 
+| Multi-level City / Mobile Battle Station
 | ... / 
-| Parts-forming display rack a.k.a diorama
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Trypticon/trypticon.htm Assault Base] <br /> Parts-forming display rack a.k.a diorama
 |-
 | 
 |
@@ -682,7 +682,7 @@
 |-
 | Swerve
 | 
-| ... / Generations Swerve (Deluxe, 2012) / Prime AM-17 Autobot '''Swerve''' (Voyager, 2012)
+| Generations Swerve (Deluxe, 2012) / Prime AM-17 Autobot '''Swerve''' (Voyager, 2012)
 | Autobots : [] <br />
 |-
 | Tailgate
@@ -703,12 +703,12 @@
 | Runabout
 | 
 | ... / 
-|
+| Decepticons : [] <br />
 |-
 | Runamuck
 | 
 | ... / 
-|
+| Decepticons : [] <br />
 |-
 | 
 |
@@ -717,27 +717,27 @@
 |-
 | Razorclaw
 | Cybertronian [http://tfwiki.net/wiki/File:Razorclaw_Symbol.png Lion]
-| ... / MMC R-01
+| TFC Ares - Nemean
 | Predaking : Torso <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Razorclaw/razorclaw.htm Predacon Commander]
 |-
 | Divebomb
 | Cybertronian [http://tfwiki.net/wiki/File:Divebomb_symbol.png Condor]
-| ... / MMC R-02 Talon
+| TFC Ares - ...
 | Predaking : Arm <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Divebomb/divebomb.htm Aerial Assault]
 |-
 | Headstrong
 | Cybertronian [http://tfwiki.net/wiki/File:Headstrong_symbol.png Rhinoceros]
-| ... / MMC R-03 Bovis
+| TFC Ares - ...
 | Predaking : Leg <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Headstrong/headstrong.htm Ground Assault]
 |-
 | Rampage
 | Cybertronian [http://tfwiki.net/wiki/File:Rampage_symbol.png Panther]
-| ... / MMC R-04
+| TFC Ares - ...
 | Predaking : Arm <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Rampage/rampage.htm Gunner]
 |-
 | Tantrum
 | Cybertronian [http://tfwiki.net/wiki/File:Tantrum_Symbol.png Bull]
-| ... / MMC R-05
+| TFC Ares - ...
 | Predaking : Leg <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Tantrum/tantrum.htm Fueler]
 |-
 | 
@@ -748,22 +748,22 @@
 | Eject
 | 
 | ... /  
-|
+| Decepticons : [] <br />
 |-
 | Frenzy
 | 
 | ... /  
-|
+| Decepticons : [] <br />
 |-
 | Ramhorn
 | 
 | ... /  
-|
+| Decepticons : [] <br />
 |-
 | Ratbat
 | 
-| ... /  
-|
+| ... /  Generations Ratbat (Deluxe, 2013)
+| Decepticons : [] <br />
 |-
 | Rewind
 | 
@@ -793,7 +793,7 @@
 | '''Reflector'''
 | 
 | PerfectEffect PE-12 AFX Assault Force X / PerfectEffect '''PE-11''' Scouting Force X
-|
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Viewfinder/viewfinder.htm Recon] <br />
 |-
 | 
 | 
@@ -801,28 +801,28 @@
 |
 |-
 | Silverbolt
-| ... Concorde
-| ... / TFC Uranos : SR-71 Blackbird + X-45 Phantom Ray
+| 1970s Concorde
+| TFC Uranos : SR-71 Blackbird + X-45 Phantom Ray
 | Autobots : [http://www.tfu.info/1986/Autobot/Silverbolt/silverbolt.htm Aerialbot Leader] <br />
 |-
 | Air Raid
-| ... F-15 Eagle
-| ... / TFC Uranos : F-15 Eagle
+| 1970s McDonnell Douglas F-15 Eagle
+| TFC Uranos : F-15 Eagle
 | Autobots : [http://www.tfu.info/1986/Autobot/AirRaid/airraid.htm Warrior] <br />
 |-
 | Fireflight
-| ... F-4 Phantom
-| ... / TFC Uranos : F4 Phantom
+| 1960s McDonnell Douglas F-4B Phantom II
+| TFC Uranos : F4 Phantom
 | Autobots : [http://www.tfu.info/1986/Autobot/Fireflight/fireflight.htm Reconnaissance] <br />
 |-
 | Skydive
-| ... F-16 Falcon
-| ... / TFC Uranos : F-16 Falcon
+| 1970s General Dynamics F-16 Fighting Falcon
+| TFC Uranos : F-16 Falcon
 | Autobots : [http://www.tfu.info/1986/Autobot/Skydive/skydive.htm Air Warfare Specialist] <br />
 |-
 | Slingshot
-| ... Harrier
-| ... / TFC Uranos : AV-88 Harrier II
+| 1980s McDonnell Douglas AV-8B Harrier II VTOL
+| TFC Uranos : AV-88 Harrier II
 | Autobots : [http://www.tfu.info/1986/Autobot/Slingshot/slingshot.htm Ground Troop Support] <br />
 |-
 | 
@@ -861,7 +861,7 @@
 |
 |-
 | Hotspot
-| ... Fire Engine
+| ... Mutsubishi Fuso Fire Engine
 | ... /  
 | Autobots : [] <br />
 |-
@@ -891,28 +891,28 @@
 |
 |-
 | Onslaught
-| ... Missile-carrying Truck
+| ... Mobile Anti-aircraft Truck
 | ... /  
 | Decepticons : [] <br />
 |-
 | Blast Off
-| ... Shuttle
+| ... Space Shuttle
 | ... /  
 | Decepticons : [] <br />
 |-
 | Brawl
-| ... Tank
+| ... Leopard 1 Tank
 | ... /  
 | Decepticons : [] <br />
 |-
 | Swindle
-| ... Jeep
+| ... FMC XR311 Infantry Support
 | ... /  
 | Decepticons : [] <br />
 |-
 | Vortex
-| ... Helicopter
-| ... /  
+| ... SH-2G Super Seasprite
+| ... / 
 | Decepticons : [] <br />
 
 |-

@@ -163,17 +163,17 @@
 |-
 | Trailbreaker <br /> '''Trailblazer''' <br /> '''Trailcutter'''
 | Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLACK] <br /> Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLUE] <br />  Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia24.jpg YELLOW]
-| Wolverine X-Force (Crossovers, 2009) <br /> Cybertron '''Red Alert''' (Deluxe Class, 2005) <br /> Animated Autobot '''Ratchet''' (Deluxe, 2008)
+| Wolverine X-Force (Crossovers, 2009) <br /> Cybertron '''Red Alert''' (Deluxe, 2005) <br /> Animated Autobot '''Ratchet''' (Deluxe, 2008)
 | [http://www.tfw2005.com/boards/radicons-customs/209950-tfu-trailbreaker-completed.html TCrackers'] <br /> [http://www.tfw2005.com/boards/radicons-customs/299634-cybertron-red-alert-repaint.html formula93's] <br /> [http://www.tfw2005.com/boards/radicons-customs/397722-classics-trailbreaker-completed.html spoonman's] / [http://www.flickr.com/photos/7834016@N02/sets/72157624002815810/ Wheel_Jack's]
 |-
 | Crosscut <br /> [http://tfwiki.net/wiki/Screech_(Generations) Screech]
 | Car-06 Honda City-R : [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia45.jpg SILVER] <br /> Car-06 Honda City-R : [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5747-honda-city-r-sticker-sunroof-variants.html RED]
-| ... / Universe Clocker The Data War (Multi-pack, 2009) <br /> ...
+| ... <br /> Cybertron Swerve (Scout, 2005)
 | [http://diaclone.net/orid/dia041/index.html dia.net] <br /> different head then Car-09
 |-
 | '''Bluestreak''' <br /> Silverstreak
 | Car-07 FairladyZ 280Z TBar Roof : BLUE <br /> Car-07 FairladyZ 280Z TBar Roof : [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg SILVER]
-| Cybertron '''Hot Shot''' (Deluxe Class, 2005) <br /> ...
+| Cybertron '''Hot Shot''' (Deluxe, 2005) <br /> ...
 | [http://diaclone.net/orid/dia042/index.html dia.net] [http://1.bp.blogspot.com/-CeHxsxcth9A/Tc4PqnhGyzI/AAAAAAAAFTA/YYJU2HN5DGU/s1600/P1060858.jpg car-07 box]
 |-
 | Winch <br /> '''Hoist'''
@@ -193,7 +193,7 @@
 |-
 | '''Smokescreen'''
 | Car-11 FairladyZ [http://www.tf-1.com/articles/pretf/smokesample/smokedia2.jpg Racing]-Type 280ZX Turbo
-| Cybertron '''Smokescreen''' (Deluxe Class, 2006)
+| Cybertron '''Smokescreen''' (Deluxe, 2006)
 | Electramotive Racing #83 by Don Devendorf / [http://www.flickr.com/photos/28716664@N03/3275260277/in/set-72157608029865005/ car-11 box]
 |-
 | '''Hound''' <br /> Detritus
@@ -248,7 +248,7 @@
 |-
 | '''Ultra Magnus''' <br /> ...
 | [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg Powered] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg Convoy] Car-[http://www.cliffbee.com/reviews/poweredconvoy.php Carrier] + PoweredBuggy <br /> Powered Convoy DX + Car-15 BLACK + Car-16 RED
-| ... / MP 2.0 <br /> '''Nightwatch''' Optimus Prime (Leader Class, UK 2007) + [http://www.marksprojects.com/trailermp2.htm Trailer]
+| ... / MP 2.0 <br /> '''Nightwatch''' Optimus Prime (Leader, UK 2007) + [http://www.marksprojects.com/trailermp2.htm Trailer]
 | Normal vs [http://tfsource.com/blog/wp-content/uploads/2012/10/xnews03.jpg Mekki] <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia9.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia10.jpg content] [http://www.flickr.com/photos/28716664@N03/2965404179/in/set-72157608029865005/lightbox/ bot-mode]
 |-
 |
@@ -258,7 +258,7 @@
 |-
 | Camshaft
 | Double Changer No. 1 Savanna RX-7 : [http://tfsource.com/blog/wp-content/uploads/2011/10/xother15.jpg GREY]
-| ... / 1974 [http://www.tfw2005.com/boards/radicons-customs/211118-tftm-camshaft-wip.html Bumblebee] (Deluxe Class Classic Camaro, 2007)
+| ... / 1974 [http://www.tfw2005.com/boards/radicons-customs/211118-tftm-camshaft-wip.html Bumblebee] (Deluxe Classic Camaro, 2007)
 | <br /> Liftback-Car
 |-
 | Overdrive
@@ -427,7 +427,7 @@
 |-
 | Metroplex
 | Multi-level City / Mobile Battle Station
-| Generations Metroplex (Titan Class, 2013)
+| Generations Metroplex (Titan, 2013)
 | 
 |-
 |

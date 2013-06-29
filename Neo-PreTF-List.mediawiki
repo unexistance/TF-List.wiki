@@ -572,7 +572,7 @@
 |-
 | '''Whirl'''
 | [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] Ovelon Gazzette [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155gazette.jpg VH-64] [http://www.munnen.nl/transformers/ovelon_gazette.htm MR]
-| ... / Generations Whirl (Deluxe, 2013) / '''DotM HA Whirl'''
+| Generations Whirl (Voyager, 2014) / '''DotM HA Whirl'''
 |
 |-
 | '''Barrage'''

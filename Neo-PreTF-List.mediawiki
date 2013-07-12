@@ -276,9 +276,9 @@
 |
 |
 |-
-| '''Grimlock'''
+| Grimlock
 | Dinosaur Robo 1 : Tyrannosaurus
-| ... / '''TFA Voyager Grimlock''' / FOC Voy Grimlock
+| ... / Masterpiece MP-08 Grimlock (2009)
 | [http://diaclone.net/orid/diadino/d086.html diaclone.net] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 | Slag
@@ -298,7 +298,7 @@
 |-
 | Swoop
 | Dinosaur Robo 5 : Pteranodon
-| ...
+| ... / Planet X FOC Swoop
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother6.jpg content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 |
@@ -427,7 +427,7 @@
 |-
 | Metroplex
 | Multi-level City / Mobile Battle Station
-| Generations Metroplex (Titan, 2013)
+| ... / Generations Metroplex (Titan, 2013)
 | 
 |-
 |
@@ -525,9 +525,9 @@
 |
 |
 |-
-| '''Hot Spot'''
+| Hot Spot
 | Fuso Fire Truck : BLUE
-| ... / '''RID Fire Convoy''' / TFC?
+| ... / TFC?
 | [http://www.tfw2005.com/resources/attach/1/hotspot-1_1191931210.jpg 3rd] "Repair Mode" connects to Metroplex
 |-
 | Streetwise
@@ -535,9 +535,9 @@
 | ... / TFC?
 |
 |-
-| '''Blades'''
+| Blades
 | Bell UH-1V Iroquois : FIRE
-| ... / '''CHUG Blades''' / TFC?
+| ... / TFC?
 |
 |-
 | Groove
@@ -572,7 +572,7 @@
 |-
 | '''Whirl'''
 | [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] Ovelon Gazzette [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155gazette.jpg VH-64] [http://www.munnen.nl/transformers/ovelon_gazette.htm MR]
-| Generations Whirl (Voyager, 2014) / '''DotM HA Whirl'''
+| Generations Whirl (Voyager, 2014) / Generations Autobot Whirl (Deluxe, 2013) / DotM '''Whirl''' (HA Basic, 2011)
 |
 |-
 | '''Barrage'''
@@ -604,9 +604,9 @@
 ! Neo-G1
 ! Notes
 |-
-| '''Shockwave'''
+| Shockwave
 | [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture1101-toyco-astro-magnum.html Toy Co] 4 Changeable Astro Magnum
-| FT-03 Quake Wave / '''Energon Shockblast'''
+| FT-03 Quake Wave
 | [http://tfwiki.net/wiki/Shockwave_%28G1%29 tfwiki] [http://www.tfu.info/1985/Decepticon/Shockwave/shockwave.htm tfu]
 |-
 | '''Omega Supreme'''

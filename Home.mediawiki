@@ -732,12 +732,12 @@
 |-
 | Headstrong
 | Cybertronian [http://tfwiki.net/wiki/File:Headstrong_symbol.png Rhinoceros]
-| TFC Ares - ...
+| TFC Ares - Conabus
 | Predaking : Leg <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Headstrong/headstrong.htm Ground Assault]
 |-
 | Rampage
 | Cybertronian [http://tfwiki.net/wiki/File:Rampage_symbol.png Panther]
-| TFC Ares - ...
+| TFC Ares - Phlogeus
 | Predaking : Arm <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Rampage/rampage.htm Gunner]
 |-
 | Tantrum

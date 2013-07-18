@@ -193,7 +193,7 @@
 |-
 | '''Bumblebee'''
 | 1930s Volkswagen Beetle : YELLOW
-| Classics '''Bumblebee''' (Deluxe, 2006)
+| Masterpiece MP-21 Bumble / Classics '''Bumblebee''' (Deluxe, 2006)
 | Autobots : [http://www.tfu.info/1984/Autobot/Bumblebee/bumblebee.htm Espionage] <br />
 |-
 | '''Cliffjumper'''
@@ -442,7 +442,7 @@
 |-
 | Beachcomber
 | ... Dune Buggy
-| TFTM Hardtop
+| ... / TFTM Hardtop (Scout, 2007)
 | Autobots : [http://www.tfu.info/1985/Autobot/Beachcomber/beachcomber.htm Geologist] <br />
 |-
 | Cosmos
@@ -457,7 +457,7 @@
 |-
 | Seaspray
 | ... / Hovercraft
-| ... / TF2010 Sea Spray (Voyager, 2010)
+| ... / Sea Spray (Voyager, 2010)
 | Autobots : [http://www.tfu.info/1985/Autobot/Seaspray/seaspray.htm Naval Defense] <br />
 |-
 | Warpath
@@ -472,7 +472,7 @@
 |-
 | '''Omega Supreme'''
 | Defense Base / Rocket / Tank
-| Energon Omega Supreme (Supreme, 2004) + MT MCB-001
+| Energon '''Omega Supreme''' (Supreme, 2004) + MT MCB-001
 | Autobots : [http://www.tfu.info/1985/Autobot/OmegaSupreme/OmegaSupreme.htm Defense Base] <br />
 |-
 | 
@@ -482,7 +482,7 @@
 |-
 | '''Perceptor'''
 | Microscope
-| ... / TF2010 '''Perceptor''' (Deluxe, 2011)
+| ... / '''Perceptor''' (Deluxe, 2011)
 | Autobots : [http://www.tfu.info/1985/Autobot/Perceptor/perceptor.htm Scientist] <br />
 |-
 | 
@@ -597,7 +597,7 @@
 |-
 | '''Hot Rod''' / '''Rodimus Prime'''
 | 1970s Citroën CX Penthouse
-| Classics Rodimus (Deluxe, 2006) + [http://www.cooksux.com/2010/12/25/fp_protector/ FP] Protector
+| Classics '''Rodimus''' (Deluxe, 2006) + [http://www.cooksux.com/2010/12/25/fp_protector/ FP] '''Protector'''
 | Autobots : [http://www.tfu.info/1986/Autobot/HotRod/hotrod.htm Cavalier] <br />
 |-
 | '''Kup'''
@@ -621,7 +621,7 @@
 | Decepticons : [http://www.tfu.info/1986/Decepticon/Scourge/scourge.htm Sweep Leader] <br />
 |-
 | Wreck-Gar
-| 
+| Cybertronian Motorcycle
 | ... / Animated Wreck-Gar (Voyager, 2008)
 | Autobots : [http://www.tfu.info/1986/Autobot/Wreck-Gar/wreck-gar.htm Junkion Leader] <br />
 |-
@@ -675,9 +675,9 @@
 | ... / Animated Bumblebee (Activator, 2008)
 | Autobots : [] <br />
 |-
-| Outback
+| '''Outback'''
 | 1980s Land Rover Defender : KHAKI
-| Prime FE Bulkhead (Voyager, 2011)
+| Prime FE '''Bulkhead''' (Voyager, 2011)
 | Autobots : [] <br />
 |-
 | Pipes
@@ -767,7 +767,7 @@
 |-
 | Ratbat
 | 
-| ... /  Generations Ratbat (Deluxe, 2013) / Universe Ratbat (Deluxe, 2008)
+| ... / Generations Ratbat (Deluxe, 2013) / Universe Ratbat (Deluxe, 2008)
 | Decepticons : [] <br />
 |-
 | Rewind
@@ -867,27 +867,27 @@
 |-
 | Hotspot
 | ... Mutsubishi Fuso Fire Engine
-| ... /  
+| ... / TFC
 | Autobots : [] <br />
 |-
 | Blades
 | 1950s UH-1 Iroquois fire helicopter
-| ... / 
+| ... / TFC
 | Autobots : [] <br />
 |-
 | First Aid
 | 1990s Toyota Previa Ambulance
-| ... / 
+| ... / TFC
 | Autobots : [] <br />
 |-
 | Groove
 | 1970s Honda Gold Wing police interceptor
-| ... /  
+| ... / TFC
 | Autobots : [] <br />
 |-
 | Streetwise
 | ... Nissan 300ZX police cruiser
-| ... /  
+| ... / TFC
 | Autobots : [] <br />
 |-
 | 
@@ -976,17 +976,12 @@
 |-
 | '''Rotorstorm''' - Wreckers
 | Assault Helicopter
-| DOTM Skyhammer (Voyager, 2011)
+| DOTM '''Skyhammer''' (Voyager, 2011)
 |
 |-
 | 
 |
 |
-|
-|-
-| '''Nightbeat''' - Headmasters
-| Sports car
-| '''Energon Hot Shot'''
 |
 |-
 | 
@@ -1137,22 +1132,22 @@
 |-
 | '''Optronix'''
 | Cybertronian Truck
-| '''WW Titanium Optimus Prime'''
+| WW Titanium '''Optimus Prime''' (2006)
 | [http://www.cliffbee.com/reviews/prime6.php review]
 |-
 | '''Megatronus'''
 | Cybertronian Tank
-| '''WW Titanium The Fallen'''
+| Titanium '''Fallen''' (2007)
 | [http://www.cliffbee.com/reviews/fallen.php review]
 |-
 | '''Cheetor''' 
 | TechnoOrganic Cheetah
-| '''Titanium Cheetor'''
+| Titanium '''Cheetor''' (2007)
 | [http://www.cliffbee.com/reviews/cheetor6.php review]
 |-
 | Ulchtar 
 | Cybertronian TetraJet
-| Titanium Starscream
+| Titanium Starscream (2007)
 | [http://www.cliffbee.com/reviews/screamer6.php review]
 |-
 |

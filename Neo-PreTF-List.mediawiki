@@ -9,12 +9,12 @@
 | '''Frenzy''' <br /> '''[http://tfwiki.net/wiki/Enemy_(G1) Enemy]'''
 | MC-01 Micross : BLUE <br /> MC-01 Micross : RED
 | Masterpiece MP-16 Frenzy & Buzzsaw (set, 2013) <br /> Masterpiece MP-15 '''Rumble''' & Ravage (set, 2013)
-| [http://www.flickr.com/photos/28716664@N03/3289929002/in/set-72157608029865005/ mc-01 box] <br /> [http://www.microforever.com/MC10cassetteman.htm mc-10 Packaging]
+| [http://www.flickr.com/photos/28716664@N03/3289929002/in/set-72157608029865005/ mc-01 box] <br />
 |-
 | '''Ravage''' <br />'''Howlback'''
 | MC-02 Jaguar : BLACK <br /> MC-02 Jaguar : BLUE
 | Masterpiece MP-15 Rumble & '''Ravage''' (set, 2013) <br /> '''Ravage''' & Autobot Hound (Deluxe, 2008)
-| [http://www.flickr.com/photos/28716664@N03/3289110233/in/set-72157608029865005/ mc-02 box] <br /> C-69
+| [http://www.flickr.com/photos/28716664@N03/3289110233/in/set-72157608029865005/ mc-02 box] <br /> [http://farm6.static.flickr.com/5156/5889573113_d02be37b59_b.jpg mc-02 box] C-69
 |-
 | '''Laserbeak''' <br /> '''Garboil'''
 | MC-03 Condor : BLACK <br /> MC-03 Condor : BLUE
@@ -69,7 +69,7 @@
 | '''Browning'''
 | MC-07 Gun Robo M1910 : GOLD <br /> MC-07 Gun Robo M1910 : [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun05.jpg BLACK]
 | ... <br /> '''Legend Megatron'''
-| [http://www.flickr.com/photos/76247850@N07/6996819877/in/set-72157629619656143/lightbox/ mc-07 content] / [http://www.flickr.com/photos/28716664@N03/3616129116/in/set-72157608029865005/ mc-07 bot-mode]
+| [http://www.flickr.com/photos/76247850@N07/6996819877/in/set-72157629619656143/lightbox/ mc-07 content] / [http://www.flickr.com/photos/28716664@N03/3616129116/in/set-72157608029865005/ mc-07 bot-mode] <br /> [http://www.flickr.com/photos/34816680@N08/4267605250/lightbox/ mc-07 box] [http://www.flickr.com/photos/34816680@N08/4267603824/lightbox/ mc-07 content]
 |-
 | ... <br /> ...
 | MC-08 Cassette Machine BattleBike HG90 <br /> MC-09 Cassette Machine JetHeli XL120
@@ -82,9 +82,9 @@
 | [http://www.microforever.com/MC10cassetteman.htm mc-10 box] / [http://www.angelfire.com/ny5/reminator2/images/g1decept/soundwave/CassetteManall.jpg mc-10 content]
 |-
 | ...
-| MC-11 Gun Robo 44 Magnum
+| MC-11 Gun [http://3.bp.blogspot.com/_W2kDUOORbWY/SyQ-5EHguYI/AAAAAAAAEFI/hAwY13YoKk8/s1600-h/Magnummicroman+MC11+%285%29.jpg Robo] 44 Magnum
 | ...
-| [http://tfsource.com/blog/wp-content/uploads/2012/01/xGiGMC11.jpg mc-11 box] / [http://tfsource.com/blog/wp-content/uploads/2012/01/xGiGMC12.jpg mc-11 content]
+| [http://3.bp.blogspot.com/_W2kDUOORbWY/SyRBrpJaS2I/AAAAAAAAEFo/6o7QhSAIdmU/s1600-h/Magnummicroman+MC11+%281%29.jpg mc-11 box] / [http://1.bp.blogspot.com/_W2kDUOORbWY/SyQ-5rnUFNI/AAAAAAAAEFY/oupDpS3DcQs/s1600-h/Magnummicroman+MC11+%283%29.jpg mc-11 content]
 |-
 | [http://tfwiki.net/wiki/Megaplex Megaplex] <br /><br /> '''Megatron'''
 | MC-12 Gun Robo Walther P-38 : GRAY <br />[http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 [http://en.wikipedia.org/wiki/U.N.C.L.E. U.N.C.L.E.] : SILVER

@@ -97,9 +97,9 @@
 | [http://1501bc.com/pretf/pictures/mmcat15.jpg catalog]
 |-
 | ... <br /> ...
-| MC-17 Lock Robo Dialman <br /> MC-18 Lock Robo MagnaMan
+| [http://www.autorobot.it/toys/index.php?f=PreTransformers/PreTransformers%20-%20Micro%20Change%20Microman/MC17%20LockRobo%20Dialman MC-17] Lock Robo Dialman <br /> [http://www.autorobot.it/toys/index.php?f=PreTransformers/PreTransformers%20-%20Micro%20Change%20Microman/MC18%20Lock%20Robo%20Magnaman MC-18] Lock Robo MagnaMan
 | ... <br /> ...
-|
+| mc-17 [http://i661.photobucket.com/albums/uu332/Doubledealer_83/dialmanbot.jpg bot-mode] / mc-17 [http://i661.photobucket.com/albums/uu332/Doubledealer_83/dialmanalt.jpg alt-mode] <br />
 |-
 | ... / ScopeMan
 | MC-19 Binocular Robo ScopeMan

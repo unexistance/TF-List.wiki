@@ -8,7 +8,7 @@
 |-
 | '''Frenzy''' <br /> '''[http://tfwiki.net/wiki/Enemy_(G1) Enemy]'''
 | MC-01 Micross : BLUE <br /> MC-01 Micross : RED
-| Masterpiece MP-16 Frenzy & Buzzsaw (set, 2013) <br /> Masterpiece MP-15 '''Rumble''' & Ravage (set, 2013)
+| ... / Masterpiece MP-16 '''Frenzy''' & Buzzsaw (set, 2013) <br /> Masterpiece MP-15 '''Rumble''' & Ravage (set, 2013)
 | [http://www.flickr.com/photos/28716664@N03/3289929002/in/set-72157608029865005/ mc-01 box] <br />
 |-
 | '''Ravage''' <br />'''Howlback'''
@@ -18,8 +18,8 @@
 |-
 | '''Laserbeak''' <br /> '''Garboil'''
 | MC-03 Condor : BLACK <br /> MC-03 Condor : BLUE
-| Masterpiece MP-13 Soundwave with '''Laserbeak''' <br /> Universe '''[http://tfwiki.net/wiki/Blockrock Blockrock]''' Mini-Con! (Voyager, 2008)
-| <br /> C-70
+| Masterpiece MP-13 Soundwave with '''Laserbeak''' <br /> Universe Autobot Blaster with '''Blockrock''' Mini-Con! (Voyager, 2008)
+|
 |-
 | '''Cliffjumper''' <br /> [http://tfwiki.net/wiki/Carrera_(G1) Carrera] <br /> [http://tfwiki.net/wiki/Hubcap_(G1) Hubcap]
 | MC-04 Porsche 924 Turbo : '''RED''' <br /> MC-04 Porsche 924 Turbo : '''BLUE''' <br /> MC-04 Porsche 924 Turbo : YELLOW
@@ -58,7 +58,7 @@
 |-
 | '''Reflector'''
 | [http://tfsource.com/blog/wp-content/uploads/2011/12/xPaperwork7.jpg MC-05] [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture1095-microchange-reflector.html MICROX]
-| PE-12 AFX Assault Force X / '''PE-11''' Scouting Force X
+| PerfectEffect PE-12 AFX Assault Force X / PerfectEffect '''PE-11''' Scouting Force X
 | [http://www.flickr.com/photos/76247850@N07/6996806019/in/set-72157629619656143/lightbox/ mc-05 content]
 |-
 | [http://tfwiki.net/wiki/Autobot_(G2) Autobot]

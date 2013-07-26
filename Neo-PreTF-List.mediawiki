@@ -86,10 +86,10 @@
 | ...
 | [http://3.bp.blogspot.com/_W2kDUOORbWY/SyRBrpJaS2I/AAAAAAAAEFo/6o7QhSAIdmU/s1600-h/Magnummicroman+MC11+%281%29.jpg mc-11 box] / [http://1.bp.blogspot.com/_W2kDUOORbWY/SyQ-5rnUFNI/AAAAAAAAEFY/oupDpS3DcQs/s1600-h/Magnummicroman+MC11+%283%29.jpg mc-11 content]
 |-
-| [http://tfwiki.net/wiki/Megaplex Megaplex] <br /><br /> '''Megatron'''
-| MC-12 Gun Robo Walther P-38 : GRAY <br />[http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 [http://en.wikipedia.org/wiki/U.N.C.L.E. U.N.C.L.E.] : SILVER
-| Animated '''Megatron''' (Leader, 2008) <br /><br /> ... / MP 2.0
-| Leg & Hand : BLUE / [http://www.flickr.com/photos/76247850@N07/6996047165/in/set-72157629619656143/lightbox/ mc-12 content] <br /> <br /> Leg & Hand : RED / [http://www.flickr.com/photos/28716664@N03/2884729969/in/set-72157608029865005/ mc-13 content] / [http://www.flickr.com/photos/28716664@N03/2884729213/in/set-72157608029865005/ mc-13 box]
+| [http://tfwiki.net/wiki/Megaplex Megaplex] <br /> ... <br /> '''Megatron'''
+| MC-12 Gun Robo Walther P-38 : GRAY <br /> MC-12 Gun Robo Walther P-38 : BLACK <br />[http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 [http://en.wikipedia.org/wiki/U.N.C.L.E. U.N.C.L.E.] : SILVER
+| Animated '''Megatron''' (Leader, 2008) <br /> ... <br /> ... / MP 2.0
+| Leg & Hand : BLUE / [http://www.flickr.com/photos/76247850@N07/6996047165/in/set-72157629619656143/lightbox/ mc-12 content] <br /> Leg & Hand : BLUE <br /> Leg & Hand : RED / [http://www.flickr.com/photos/28716664@N03/2884729969/in/set-72157608029865005/ mc-13 content] / [http://www.flickr.com/photos/28716664@N03/2884729213/in/set-72157608029865005/ mc-13 box]
 |-
 | ... <br /> ... <br /> ...
 | MC-14 Metal Man <br /> MC-15 Metal Lion <br /> MC-16 Metal Hawk

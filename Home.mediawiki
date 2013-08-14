@@ -970,12 +970,12 @@
 |
 |-
 | '''Leadfoot''' - Wreckers
-| F1 Racer
+| 1990s Lola T93/30 Indy
 | PCC '''Leadfoot''' with Pinpoint (Commander, 2010)
 |
 |-
 | '''Rotorstorm''' - Wreckers
-| Assault Helicopter
+| Cybertronian Assault Helicopter
 | DOTM '''Skyhammer''' (Voyager, 2011)
 |
 |-
@@ -984,14 +984,14 @@
 |
 |
 |-
-| 
-|
-|
+| '''Lockdown'''
+| 1980s Corvette C4 : BODY / 1960s Mercury Cougar
+| RoTF '''Lockdown''' (Deluxe, 2010)
 |
 |-
 | '''Vehicon'''
 | 2002s Cadillac Cien
-| Prime FE Vehicon (Deluxe, 2011)
+| Prime FE '''Vehicon''' (Deluxe, 2011)
 | count : 5
 |-
 | '''Nemesis Prime'''

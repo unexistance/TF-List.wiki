@@ -152,7 +152,7 @@
 | Autobots : [http://www.tfu.info/1984/Autobot/Sunstreaker/sunstreaker.htm Warrior] <br />
 |-
 | '''Trailbreaker'''
-| 1980s 4th-G Toyota Hilux Trekker
+| 1970s Toyota Hilux N30 Camper
 | Cybertron '''Red Alert''' (Deluxe Class, 2005)
 | Autobots : [http://www.tfu.info/1984/Autobot/Trailbreaker/trailbreaker.htm Defensive Strategist] <br />
 |-
@@ -214,7 +214,7 @@
 | Windcharger
 | 1960s Pontiac Firebird Trans Am
 | ... / Generations Bumblebee (Deluxe, 2013)
-| 
+| Autobots : [http://www.tfu.info/1984/Autobot/Windcharger/windcharger.htm Warrior]
 |-
 | 
 |
@@ -386,7 +386,7 @@
 | Autobots : [http://www.tfu.info/1985/Autobot/Grapple/grapple.htm Architect] <br />
 |-
 | '''Hoist'''
-| ... Toyota Hilux Tow Truck
+| 1970s Toyota Hilux N30 Tow Truck
 | TFTM '''Longarm''' (Deluxe, 2007)
 | Autobots : [http://www.tfu.info/1985/Autobot/Hoist/hoist.htm Maintenance] <br />
 |-

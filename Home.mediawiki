@@ -212,7 +212,7 @@
 | Autobots : [http://www.tfu.info/1984/Autobot/Huffer/huffer.htm Construction Engineer] <br />
 |-
 | Windcharger
-| 1960s Pontiac Firebird Trans Am
+| 1970s Pontiac Firebird Trans Am
 | ... / Generations Bumblebee (Deluxe, 2013)
 | Autobots : [http://www.tfu.info/1984/Autobot/Windcharger/windcharger.htm Warrior]
 |-
@@ -421,17 +421,17 @@
 |
 |-
 | Dirge
-| 
+| 1970s McDonnell Douglas F-15 Eagle : Delta Wings
 | ... / iGear Coneheads
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Dirge/dirge.htm Warrior] <br />
 |-
 | Ramjet
-| 
+| 1970s McDonnell Douglas F-15 Eagle : F-16XL Wings
 | ... / iGear Coneheads
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Ramjet/ramjet.htm Warrior] <br />
 |-
 | Thrust
-| 
+| 1970s McDonnell Douglas F-15 Eagle : VTOL Wings
 | ... / iGear Coneheads
 | Decepticons : [http://www.tfu.info/1985/Decepticon/Thrust/thrust.htm Warrior] <br />
 |-
@@ -441,12 +441,12 @@
 |
 |-
 | Beachcomber
-| ... Dune Buggy
+| 1980s Chenowth [http://en.wikipedia.org/wiki/Desert_Patrol_Vehicle#History FAV]
 | ... / TFTM Hardtop (Scout, 2007)
 | Autobots : [http://www.tfu.info/1985/Autobot/Beachcomber/beachcomber.htm Geologist] <br />
 |-
 | Cosmos
-| UFO
+| Cybertronian UFO
 | ... / 
 | Autobots : [http://www.tfu.info/1985/Autobot/Cosmos/cosmos.htm Recon & Communication] <br />
 |-
@@ -456,8 +456,8 @@
 | Autobots : [http://www.tfu.info/1985/Autobot/Powerglide/powerglide.htm Warrior] <br />
 |-
 | Seaspray
-| ... / Hovercraft
-| ... / Sea Spray (Voyager, 2010)
+| ... Hovercraft
+| ... / Transformers Sea Spray (Voyager, 2010)
 | Autobots : [http://www.tfu.info/1985/Autobot/Seaspray/seaspray.htm Naval Defense] <br />
 |-
 | Warpath
@@ -481,8 +481,8 @@
 |
 |-
 | '''Perceptor'''
-| Microscope
-| ... / '''Perceptor''' (Deluxe, 2011)
+| ... Microscope
+| ... / Transformers '''Perceptor''' (Deluxe, 2011)
 | Autobots : [http://www.tfu.info/1985/Autobot/Perceptor/perceptor.htm Scientist] <br />
 |-
 | 
@@ -491,7 +491,7 @@
 |
 |-
 | '''Blaster'''
-| ...
+| ... AM/FM Stereo Cassette Player
 | ... / Device Label '''Broad Blast''' (2010)
 | Autobots : [http://www.tfu.info/1985/Autobot/Blaster/blaster.htm Communication] <br />
 |-
@@ -577,7 +577,7 @@
 |-
 | '''Ultra Magnus'''
 | 1970s Freightliner FL86 COE Triple-axle Semi-Trailer Car-Carrier
-| TFTM '''Nightwatch''' Optimus Prime (Leader Class, UK 2007) + [http://www.marksprojects.com/trailermp2.htm Trailer]
+| TFTM '''Nightwatch''' Optimus Prime (Leader, UK 2007) + [http://www.marksprojects.com/trailermp2.htm Trailer]
 | Autobots : [http://www.tfu.info/1986/Autobot/UltraMagnus/ultramagnus.htm City Commander] <br />
 |-
 | '''Galvatron'''
@@ -632,11 +632,11 @@
 |-
 | Octane
 | ... Tank Truck / 1950s Boeing KC-135 Stratotanker
-| ... /  
+| ... / 
 | Decepticons : [http://www.tfu.info/1986/Decepticon/Octane/octane.htm Fueler] <br />
 |-
 | Sandstorm
-| Dune Buggy / Sikorsky S-61
+| Dune Buggy / 1960s Sikorsky S-61
 | ... / Generations Sandstorm (Voyager, 2013)
 | Autobots : [http://www.tfu.info/1986/Autobot/Sandstorm/sandstorm.htm Recon] <br />
 |-
@@ -691,7 +691,7 @@
 | Autobots : [http://www.tfu.info/1986/Autobot/Swerve/swerve.htm Metallurgist] <br />
 |-
 | Tailgate
-| 1960s Pontiac Firebird Trans Am
+| 1970s Pontiac Firebird Trans Am
 | ... / Prime Cliffjumper (Deluxe, 2012)
 | Autobots : [http://www.tfu.info/1986/Autobot/Tailgate/tailgate.htm Scout] <br /> in [Tailgate http://tfwiki.net/wiki/Tailgate_(Prime)]'s color
 |-
@@ -706,14 +706,14 @@
 |
 |-
 | Runabout
-| 
+| 1980s Lotus Esprit Turbo
 | ... / 
-| Decepticons : [] <br />
+| Decepticons : [] <br /> Sports Car
 |-
 | Runamuck
-| 
+| 1970s Pontiac Firebird Trans Am
 | ... / 
-| Decepticons : [] <br />
+| Decepticons : [] <br /> Muscle Car
 |-
 | 
 |
@@ -785,10 +785,10 @@
 |
 |
 |-
-| Skylynx
-| 
-| ... /  
-|
+| Sky Lynx
+| 1980s NASA Space Shuttle orbiter + Cybertronian Lynx
+| ... / 
+| Autobots : [http://www.tfu.info/1986/Autobot/SkyLynx/skylynx.htm Lieutenant Commander]
 |-
 | 
 |

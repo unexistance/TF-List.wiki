@@ -599,6 +599,11 @@
 | Beetras [http://diaclone.net/gattaioh/beet/pap/papi01.jpg Beet-Papil]
 | ...
 |
+|-
+|
+|
+|
+|
 
 |-
 !colspan="4"|Miscellaneous

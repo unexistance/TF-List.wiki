@@ -575,6 +575,11 @@
 | Generations Whirl (Voyager, 2014) / Generations Autobot Whirl (Deluxe, 2013) / DotM '''Whirl''' (HA Basic, 2011)
 | [http://www.flickr.com/photos/kelvin255/9226821659/ vh-64 box] / [http://www.flickr.com/photos/kelvin255/9226822193/ vh-64 content]
 |-
+|
+|
+|
+|
+|-
 | '''Barrage'''
 | [http://toyboxdx.com/datafiles/data/takatoku2/beetras.php Beetras] [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/gadolmobile.jpg Beet-Gadol]
 | ... / Energon '''[http://tfwiki.net/wiki/Insecticon_%28Energon%29 Insecticon]''' / FP [http://kumastyledesigns.com/?p=1822 CA-07] Teardown
@@ -598,11 +603,6 @@
 | ...
 | Beetras [http://diaclone.net/gattaioh/beet/pap/papi01.jpg Beet-Papil]
 | ...
-|
-|-
-|
-|
-|
 |
 
 |-

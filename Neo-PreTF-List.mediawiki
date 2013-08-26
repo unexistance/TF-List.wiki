@@ -594,6 +594,11 @@
 | Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/zegunaattacker.jpg Beet-Zaguna]
 | ... / 
 | [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture3305-beetras.html image]
+|-
+| ...
+| Beetras [http://diaclone.net/gattaioh/beet/pap/papi01.jpg Beet-Papil]
+| ...
+|
 
 |-
 !colspan="4"|Miscellaneous

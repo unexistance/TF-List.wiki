@@ -21,24 +21,24 @@
 | Masterpiece MP-13 Soundwave with '''Laserbeak''' <br /> Universe Autobot Blaster with '''Blockrock''' Mini-Con! (Voyager, 2008)
 |
 |-
-| '''Cliffjumper''' <br /> [http://tfwiki.net/wiki/Carrera_(G1) Carrera] <br /> [http://tfwiki.net/wiki/Hubcap_(G1) Hubcap]
-| MC-04 Porsche 924 Turbo : '''RED''' <br /> MC-04 Porsche 924 Turbo : '''BLUE''' <br /> MC-04 Porsche 924 Turbo : YELLOW
-| Prime [http://collecting-toys.blogspot.com/2012/02/transformers-prime-first-edition.html FE] '''Cliffjumper''' (Deluxe, 2011) <br /> TFTM [http://www.ebay.com.my/sch/Toys-Hobbies-/220/i.html?_sop=3&LH_PrefLoc=1&_skc=400&rt=nc&_nkw=cliffjumper Cliffjumper] (Deluxe, 2008) <br /> Animated Bumblebee (Activator, 2008)
+| Cliffjumper <br /> [http://tfwiki.net/wiki/Carrera_(G1) Carrera] <br /> Hubcap
+| MC-04 Porsche 924 Turbo : RED <br /> MC-04 Porsche 924 Turbo : BLUE <br /> MC-04 Porsche 924 Turbo : YELLOW
+| ... <br /> ... <br /> ...
 | Sports Car <br /> [http://en.wikipedia.org/wiki/File:1977-1982_Porsche_924_coupe_%282011-04-28%29_01.jpg alt-mode] <br /> [http://www.tfw2005.com/boards/radicons-customs/607739-cliffjumper-porsche-924-turbo-5.html#post8212976 MrWheelJack]
 |-
-| Cliffbee <br /> ... <br /> Bumper
+| *Cliffbee <br /> *Bumblejumper <br /> Bumper
 | MC-04 Mazda 1500XG : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg RED] <br /> MC-04 Mazda 1500XG : BLUE <br /> MC-04 Mazda 1500XG : [http://www.cliffbee.com/reviews/bj.php YELLOW]
-| ... Red Car <br /> Prime Decepticon '''Rumble''' (Deluxe, 2012) <br /> ... Yellow Car
+| ... <br /> ... <br /> ...
 | Boxy Compact Car <br /> [http://en.wikipedia.org/wiki/File:Mazda_Familia_502.JPG alt-mode] <br /> [http://www.tf-1.com/articles/pretf/redbumper_template.html tf-1]
 |-
-| [http://tfwiki.net/wiki/Volks Volks] <br /> '''Glyph''' <br /> '''Bumblebee'''
-| MC-04 Volkswagen Beetle : RED <br /> MC-04 Volkswagen Beetle : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg BLUE] <br /> MC-04 Volkswagen Beetle : '''YELLOW'''
-| ... <br /> Prime '''Hot Shot''' (Deluxe, 2012) <br /> Classics '''Bumblebee''' (Deluxe, 2006)
-| Curvy Compact Car <br /> 
+| [http://tfwiki.net/wiki/Volks Volks] <br /> Glyph <br /> Bumblebee
+| MC-04 Volkswagen Beetle : RED <br /> MC-04 Volkswagen Beetle : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg BLUE] <br /> MC-04 Volkswagen Beetle : YELLOW
+| ... <br /> ... <br /> MP-21 Bumble
+| Curvy Compact Car <br />
 |-
-| Gears <br /> '''Swerve'''
+| '''Gears''' <br /> '''Swerve'''
 | MC-04 4WD Off-road : BLUE <br /> MC-04 4WD Off-road : RED
-| Prime War Breakdown (Voyager, 2012) <br /> Generations [http://www.ebay.com.my/sch/Toys-Hobbies-/220/i.html?_sop=3&LH_PrefLoc=1&_skc=400&rt=nc&_nkw=transformers+swerve Swerve] (Deluxe, 2012) / Prime AM-17 Autobot '''Swerve''' (Voyager, 2012)
+| Prime AM-12 War '''Breakdown''' (Voyager, 2012) <br /> Generations '''Swerve''' (Deluxe, 2012)
 | [http://www.flickr.com/photos/28716664@N03/3289903670/in/set-72157608029865005/ mc-04 car04 content]
 |-
 | '''Brawn'''
@@ -46,9 +46,9 @@
 | ... / [http://www.cliffbee.com/reviews/rotfbrawn.php ROTF] '''Brawn''' (Deluxe, 2010)
 | [http://www.flickr.com/photos/28716664@N03/3289912352/in/set-72157608029865005/ mc-04 car05 box] / [http://www.flickr.com/photos/28716664@N03/3289091933/in/set-72157608029865005/ mc-04 car05 content]
 |-
-| Windcharger <br /> '''Tailgate'''
+| Windcharger <br /> Tailgate
 | MC-04 Firebird TransAm : RED <br /> MC-04 Firebird TransAm : WHITE
-| ... / Generations Bumblebee (Deluxe, 2013) <br /> ... / RID '''Cliffjumper''' in Cyberverse [http://tfwiki.net/wiki/Tailgate_(Prime) Tailgate] color
+| ... <br /> ...
 | Muscle Car <br /> [http://www.tfw2005.com/boards/radicons-customs/603358-ark-crew-tailgate.html unicron9's]
 |-
 | '''Huffer'''
@@ -101,7 +101,7 @@
 | ... <br /> ...
 | mc-17 [http://i661.photobucket.com/albums/uu332/Doubledealer_83/dialmanbot.jpg bot-mode] / mc-17 [http://i661.photobucket.com/albums/uu332/Doubledealer_83/dialmanalt.jpg alt-mode] <br />
 |-
-| ... / ScopeMan
+| *ScopeMan
 | MC-19 Binocular Robo ScopeMan
 | TFTM Longview (Real Gear Robots, 2007)
 | [http://heroicdecepticon.blogspot.com/2010/05/pre-transformers-mc-19-scopeman-aka.html mc-19 review]
@@ -151,7 +151,7 @@
 | ROTF Recon '''Ironhide''' (Voyager, 2009)
 | [http://www.flickr.com/photos/28716664@N03/3293321698/in/set-72157608029865005/ base-mode]
 |-
-| Spin-out
+| [http://tfarchive.com/cartoons/bible/#017 Spinout]
 | Car-03 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2013/06/xeleven04300.jpg PATROL]
 | ... 
 | Sunstreaker : PATROL
@@ -181,7 +181,7 @@
 | ... <br /> TFTM '''Longarm''' (Deluxe, 2007)
 | [http://www.flickr.com/photos/28716664@N03/3289098039/in/set-72157608029865005/ mc-08 content] / [http://www.flickr.com/photos/28716664@N03/3289097677/in/set-72157608029865005/ mc-08 box] / [http://www.tf-1.com/articles/pretf/redhoist_template.html review] <br /> [http://diaclone.net/orid/dia043/index.html dia.net] <br />
 |-
-| '''Skidz''' <br /> N/A <br /> N/A
+| '''Skidz''' <br /> ... <br /> ...
 | Car-09 City Hyper Turbo : BLUE <br /> Car-09 City Hyper Turbo : [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 BLACK] <br /> Car-09 City Hyper Turbo : RED
 | Energon '''Tow-Line''' (Deluxe, 2004) <br /> Generations Skids (Deluxe, 2014) <br /> ...
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README] <br /> [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg content] <br /> different head then Car-06
@@ -258,17 +258,17 @@
 |-
 | Camshaft
 | Double Changer No. 1 Savanna RX-7 : [http://tfsource.com/blog/wp-content/uploads/2011/10/xother15.jpg GREY]
-| ... / 1974 [http://www.tfw2005.com/boards/radicons-customs/211118-tftm-camshaft-wip.html Bumblebee] (Deluxe Classic Camaro, 2007)
+| ...
 | <br /> Liftback-Car
 |-
 | Overdrive
 | Double Changer No. 2 Ferrari BB : [http://tfsource.com/blog/wp-content/uploads/2011/10/xother24.jpg RED]
-| ... / Classics [http://www.tfw2005.com/boards/radicons-customs/210167-universe-omnibot-overdrive-official-reboot.html Rodimus] (Deluxe, 2006)
+| ...
 | [http://www.tf-1.com/articles/pretf/ferraribb_template.html tf-1] <br /> Liftback-Car
 |-
 | '''Downshift'''
 | Double Changer No. 3 Celica XX : WHITE
-| ... / Energon '''Downshift''' (Deluxe, 2004)
+| ...
 | <br /> Liftback-Car
 |-
 |
@@ -298,7 +298,7 @@
 |-
 | Swoop
 | Dinosaur Robo 5 : Pteranodon
-| ... / Planet X FOC Swoop
+| ...
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother6.jpg content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 |

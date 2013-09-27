@@ -6,125 +6,335 @@
 | Neo-MicroMan
 | Notes
 |-
-| '''Frenzy''' <br /> '''[http://tfwiki.net/wiki/Enemy_(G1) Enemy]'''
-| MC-01 Micross : BLUE <br /> MC-01 Micross : RED
-| ... / Masterpiece MP-16 '''Frenzy''' & Buzzsaw (set, 2013) <br /> Masterpiece MP-15 '''Rumble''' & Ravage (set, 2013)
-| [http://www.flickr.com/photos/28716664@N03/3289929002/in/set-72157608029865005/ mc-01 box] <br />
+| '''Frenzy'''
+| MC-01 Micross : BLUE
+| ... / Masterpiece MP-16 '''Frenzy''' & Buzzsaw (set, 2013)
+| [http://www.flickr.com/photos/28716664@N03/3289929002/in/set-72157608029865005/ mc-01 box]
 |-
-| '''Ravage''' <br />'''Howlback'''
-| MC-02 Jaguar : BLACK <br /> MC-02 Jaguar : BLUE
-| Masterpiece MP-15 Rumble & '''Ravage''' (set, 2013) <br /> '''Ravage''' & Autobot Hound (Deluxe, 2008)
-| [http://www.flickr.com/photos/28716664@N03/3289110233/in/set-72157608029865005/ mc-02 box] <br /> [http://farm6.static.flickr.com/5156/5889573113_d02be37b59_b.jpg mc-02 box] C-69
+| '''[http://tfwiki.net/wiki/Enemy_(G1) Enemy]'''
+| MC-01 Micross : RED
+| Masterpiece MP-15 '''Rumble''' & Ravage (set, 2013)
+| 
 |-
-| '''Laserbeak''' <br /> '''Garboil'''
-| MC-03 Condor : BLACK <br /> MC-03 Condor : BLUE
-| Masterpiece MP-13 Soundwave with '''Laserbeak''' <br /> Universe Autobot Blaster with '''Blockrock''' Mini-Con! (Voyager, 2008)
+| 
+| 
+| 
+| 
+|-
+| '''Ravage'''
+| MC-02 Jaguar : BLACK
+| Masterpiece MP-15 Rumble & '''Ravage''' (set, 2013)
+| [http://www.flickr.com/photos/28716664@N03/3289110233/in/set-72157608029865005/ mc-02 box]
+|-
+| '''Howlback'''
+| MC-02 Jaguar : BLUE
+| '''Ravage''' & Autobot Hound (Deluxe, 2008)
+| [http://farm6.static.flickr.com/5156/5889573113_d02be37b59_b.jpg mc-02 box] C-69
+|-
+| 
+| 
+| 
+| 
+|-
+| '''Laserbeak'''
+| MC-03 Condor : BLACK
+| Masterpiece MP-13 Soundwave with '''Laserbeak'''
 |
 |-
-| Cliffjumper <br /> [http://tfwiki.net/wiki/Carrera_(G1) Carrera] <br /> Hubcap
-| MC-04 Porsche 924 Turbo : RED <br /> MC-04 Porsche 924 Turbo : BLUE <br /> MC-04 Porsche 924 Turbo : YELLOW
-| ... <br /> ... <br /> ...
-| Sports Car <br /> [http://en.wikipedia.org/wiki/File:1977-1982_Porsche_924_coupe_%282011-04-28%29_01.jpg alt-mode] <br /> [http://www.tfw2005.com/boards/radicons-customs/607739-cliffjumper-porsche-924-turbo-5.html#post8212976 MrWheelJack]
+| '''Garboil'''
+| MC-03 Condor : BLUE
+| Universe Autobot Blaster with '''Blockrock''' Mini-Con! (Voyager, 2008)
+| 
 |-
-| *Cliffbee <br /> *Bumblejumper <br /> Bumper
-| MC-04 Mazda 1500XG : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg RED] <br /> MC-04 Mazda 1500XG : BLUE <br /> MC-04 Mazda 1500XG : [http://www.cliffbee.com/reviews/bj.php YELLOW]
+| 
+| 
+| 
+| 
+|-
+| Cliffjumper
+| MC-04 Porsche 924 Turbo : RED
+| ...
+| Sports Car / [http://en.wikipedia.org/wiki/File:1977-1982_Porsche_924_coupe_%282011-04-28%29_01.jpg alt-mode]
+|-
+| [http://tfwiki.net/wiki/Carrera_(G1) Carrera]
+| MC-04 Porsche 924 Turbo : BLUE
+| ...
+| Sports Car / [http://en.wikipedia.org/wiki/File:1977-1982_Porsche_924_coupe_%282011-04-28%29_01.jpg alt-mode] / [http://www.tfw2005.com/boards/radicons-customs/607739-cliffjumper-porsche-924-turbo-5.html#post8212976 MrWheelJack's]
+|-
+| Hubcap
+| MC-04 Porsche 924 Turbo : YELLOW
+| ...
+| Sports Car / [http://en.wikipedia.org/wiki/File:1977-1982_Porsche_924_coupe_%282011-04-28%29_01.jpg alt-mode]
+|-
+| 
+| 
+| 
+| 
+|-
+| *Cliffbee
+| MC-04 Mazda 1500XG : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg RED]
 | ... <br /> ... <br /> ...
 | Boxy Compact Car <br /> [http://en.wikipedia.org/wiki/File:Mazda_Familia_502.JPG alt-mode] <br /> [http://www.tf-1.com/articles/pretf/redbumper_template.html tf-1]
 |-
-| [http://tfwiki.net/wiki/Volks Volks] <br /> Glyph <br /> Bumblebee
-| MC-04 Volkswagen Beetle : RED <br /> MC-04 Volkswagen Beetle : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg BLUE] <br /> MC-04 Volkswagen Beetle : YELLOW
-| ... <br /> ... <br /> MP-21 Bumble
-| Curvy Compact Car <br />
+| *Bumblejumper
+| MC-04 Mazda 1500XG : BLUE
+| ...
+| Boxy Compact Car
 |-
-| '''Gears''' <br /> '''Swerve'''
-| MC-04 4WD Off-road : BLUE <br /> MC-04 4WD Off-road : RED
-| Prime AM-12 War '''Breakdown''' (Voyager, 2012) <br /> Generations '''Swerve''' (Deluxe, 2012)
+| *Bumper
+| MC-04 Mazda 1500XG : [http://www.cliffbee.com/reviews/bj.php YELLOW]
+| ...
+| Boxy Compact Car
+|-
+| 
+| 
+| 
+| 
+|-
+| [http://tfwiki.net/wiki/Volks Volks]
+| MC-04 Volkswagen Beetle : RED
+| ...
+| Curvy Compact Car
+|-
+| Glyph
+| MC-04 Volkswagen Beetle : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg BLUE]
+| ...
+| Curvy Compact Car
+|-
+| Bumblebee
+| MC-04 Volkswagen Beetle : YELLOW
+| MP-21 Bumble
+| Curvy Compact Car
+|-
+| 
+| 
+| 
+| 
+|-
+| '''Gears'''
+| MC-04 4WD Off-road : BLUE
+| Prime AM-12 War '''Breakdown''' (Voyager, 2012)
 | [http://www.flickr.com/photos/28716664@N03/3289903670/in/set-72157608029865005/ mc-04 car04 content]
+|-
+| '''Swerve'''
+| MC-04 4WD Off-road : RED
+| Generations '''Swerve''' (Deluxe, 2012)
+| 
+|-
+| 
+| 
+| 
+| 
 |-
 | '''Brawn'''
 | MC-04 Land Rover Defender : [http://www.ntfa.net/forums/lofiversion/index.php?t4529.html GREEN]
 | ... / [http://www.cliffbee.com/reviews/rotfbrawn.php ROTF] '''Brawn''' (Deluxe, 2010)
 | [http://www.flickr.com/photos/28716664@N03/3289912352/in/set-72157608029865005/ mc-04 car05 box] / [http://www.flickr.com/photos/28716664@N03/3289091933/in/set-72157608029865005/ mc-04 car05 content]
 |-
-| Windcharger <br /> Tailgate
-| MC-04 Firebird TransAm : RED <br /> MC-04 Firebird TransAm : WHITE
-| ... <br /> ...
-| Muscle Car <br /> [http://www.tfw2005.com/boards/radicons-customs/603358-ark-crew-tailgate.html unicron9's]
+| 
+| 
+| 
+| 
+|-
+| Windcharger
+| MC-04 Firebird TransAm : RED
+| ...
+| Muscle Car
+|-
+| Tailgate
+| MC-04 Firebird TransAm : WHITE
+| ...
+| Muscle Car / [http://www.tfw2005.com/boards/radicons-customs/603358-ark-crew-tailgate.html unicron9's]
+|-
+| 
+| 
+| 
+| 
 |-
 | '''Huffer'''
 | MC-04 COE Semi-Truck : ORANGE
 | X-Transbots Krank / Armada '''Optimus Prime''' (Super Base, 2002/2003)
 | [http://www.flickr.com/photos/28716664@N03/3047178990/in/set-72157608029865005/ mc-04 box] <br /> [http://www.tfw2005.com/boards/radicons-customs/476397-dotm-huffer.html solrac333's] / [http://www.tfw2005.com/boards/radicons-customs/282294-custom-classics-mp-g1-huffer.html payton's]
 |-
+| 
+| 
+| 
+| 
+|-
 | '''Reflector'''
 | [http://tfsource.com/blog/wp-content/uploads/2011/12/xPaperwork7.jpg MC-05] [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture1095-microchange-reflector.html MICROX]
 | PerfectEffect PE-12 AFX Assault Force X / PerfectEffect '''PE-11''' Scouting Force X
 | [http://www.flickr.com/photos/76247850@N07/6996806019/in/set-72157629619656143/lightbox/ mc-05 content]
+|-
+| 
+| 
+| 
+| 
 |-
 | [http://tfwiki.net/wiki/Autobot_(G2) Autobot]
 | MC-06 Watch Robo
 | TFTM [http://www.ebay.com.my/sch/Toys-Hobbies-/220/i.html?_sop=3&LH_PrefLoc=1&_skc=400&rt=nc&_nkw=real+gear Meantime] (Real Gear Robots, 2007)
 |
 |-
-| '''Browning'''
-| MC-07 Gun Robo M1910 : GOLD <br /> MC-07 Gun Robo M1910 : [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun05.jpg BLACK]
-| ... <br /> '''Legend Megatron'''
-| [http://www.flickr.com/photos/76247850@N07/6996819877/in/set-72157629619656143/lightbox/ mc-07 content] / [http://www.flickr.com/photos/28716664@N03/3616129116/in/set-72157608029865005/ mc-07 bot-mode] / [http://www.tfw2005.com/boards/radicons-customs/944836-my-classics-browning.html massd's] <br /> [http://www.flickr.com/photos/34816680@N08/4267605250/lightbox/ mc-07 box] / [http://www.flickr.com/photos/34816680@N08/4267603824/lightbox/ mc-07 content]
+| 
+| 
+| 
+| 
+|-
+| Browning
+| MC-07 Gun Robo M1910 : GOLD
+| ...
+| [http://www.tfw2005.com/boards/radicons-customs/944836-my-classics-browning.html massd's] [http://www.flickr.com/photos/34816680@N08/4267605250/lightbox/ mc-07 box] / [http://www.flickr.com/photos/34816680@N08/4267603824/lightbox/ mc-07 content]
+|-
+| ...
+| MC-07 Gun Robo M1910 : [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun05.jpg BLACK]
+| Transformers '''Megatron''' (Legends, 2011)
+| [http://www.flickr.com/photos/76247850@N07/6996819877/in/set-72157629619656143/lightbox/ mc-07 content] / [http://www.flickr.com/photos/28716664@N03/3616129116/in/set-72157608029865005/ mc-07 bot-mode]
+|-
+| 
+| 
+| 
+| 
 |-
 | Tailpipe
 | MC-08 Cassette Machine BattleBike HG90 <br /> MC-09 Cassette Machine JetHeli XL120
 | DoTM Tailpipe & Pinpointer (HA Basic, 2011)
 | Cassette to Bike / [http://www.microforever.com/images/mc8&9-1a.jpg box] <br /> Cassette to Helicopter / [http://www.microforever.com/images/mc8&9-1.jpg box]
 |-
+| 
+| 
+| 
+| 
+|-
 | '''Soundwave'''
 | MC-10 Cassette Man + [http://www.microforever.com/images/MC10cassetteman-4.jpg MC-01] [http://www.tfu.info/1984/Decepticon/Rumble/rumble.htm Red]
 | Masterpiece MP-13 '''Soundwave'''
 | [http://www.microforever.com/MC10cassetteman.htm mc-10 box] / [http://www.angelfire.com/ny5/reminator2/images/g1decept/soundwave/CassetteManall.jpg mc-10 content]
+|-
+| 
+| 
+| 
+| 
 |-
 | ...
 | MC-11 Gun [http://3.bp.blogspot.com/_W2kDUOORbWY/SyQ-5EHguYI/AAAAAAAAEFI/hAwY13YoKk8/s1600-h/Magnummicroman+MC11+%285%29.jpg Robo] 44 Magnum
 | ...
 | [http://3.bp.blogspot.com/_W2kDUOORbWY/SyRBrpJaS2I/AAAAAAAAEFo/6o7QhSAIdmU/s1600-h/Magnummicroman+MC11+%281%29.jpg mc-11 box] / [http://1.bp.blogspot.com/_W2kDUOORbWY/SyQ-5rnUFNI/AAAAAAAAEFY/oupDpS3DcQs/s1600-h/Magnummicroman+MC11+%283%29.jpg mc-11 content] / Model : S&W Model 29
 |-
-| [http://tfwiki.net/wiki/Megaplex Megaplex] <br /> ... <br /> '''Megatron'''
-| MC-12 Gun Robo Walther P-38 : GRAY <br /> MC-12 Gun Robo Walther P-38 : BLACK <br />[http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 [http://en.wikipedia.org/wiki/U.N.C.L.E. U.N.C.L.E.] : SILVER
-| Animated '''Megatron''' (Leader, 2008) <br /> ... <br /> ... / MP 2.0
-| Leg & Hand : BLUE / [http://www.flickr.com/photos/76247850@N07/6996047165/in/set-72157629619656143/lightbox/ mc-12 content] <br /> Leg & Hand : BLUE <br /> Leg & Hand : RED / [http://www.flickr.com/photos/28716664@N03/2884729969/in/set-72157608029865005/ mc-13 content] / [http://www.flickr.com/photos/28716664@N03/2884729213/in/set-72157608029865005/ mc-13 box]
+| 
+| 
+| 
+| 
 |-
-| ... <br /> ... <br /> ...
-| MC-14 Metal Man <br /> MC-15 Metal Lion <br /> MC-16 Metal Hawk
-| ... <br /> ... <br /> ...
+| [http://tfwiki.net/wiki/Megaplex Megaplex]
+| MC-12 Gun Robo Walther P-38 : GRAY
+| Animated '''Megatron''' (Leader, 2008)
+| Leg & Hand : BLUE / [http://www.flickr.com/photos/76247850@N07/6996047165/in/set-72157629619656143/lightbox/ mc-12 content]
+|-
+| ...
+| MC-12 Gun Robo Walther P-38 : BLACK
+| ...
+| Leg & Hand : BLUE
+|-
+| Megatron
+| [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 [http://en.wikipedia.org/wiki/U.N.C.L.E. U.N.C.L.E.] : SILVER
+| MP 2.0 / ...
+| Leg & Hand : RED / [http://www.flickr.com/photos/28716664@N03/2884729969/in/set-72157608029865005/ mc-13 content] / [http://www.flickr.com/photos/28716664@N03/2884729213/in/set-72157608029865005/ mc-13 box]
+|-
+| 
+| 
+| 
+| 
+|-
+| ...
+| MC-14 Metal Man <br />  <br /> 
+| ...
 | [http://1501bc.com/pretf/pictures/mmcat15.jpg catalog]
 |-
-| ... <br /> ...
-| [http://www.autorobot.it/toys/index.php?f=PreTransformers/PreTransformers%20-%20Micro%20Change%20Microman/MC17%20LockRobo%20Dialman MC-17] Lock Robo Dialman <br /> [http://www.autorobot.it/toys/index.php?f=PreTransformers/PreTransformers%20-%20Micro%20Change%20Microman/MC18%20Lock%20Robo%20Magnaman MC-18] Lock Robo MagnaMan
-| ... <br /> ...
-| mc-17 [http://i661.photobucket.com/albums/uu332/Doubledealer_83/dialmanbot.jpg bot-mode] / mc-17 [http://i661.photobucket.com/albums/uu332/Doubledealer_83/dialmanalt.jpg alt-mode] <br />
+| ...
+| MC-15 Metal Lion
+| ...
+| [http://1501bc.com/pretf/pictures/mmcat15.jpg catalog]
+|-
+| ...
+| MC-16 Metal Hawk
+| ...
+| [http://1501bc.com/pretf/pictures/mmcat15.jpg catalog]
+|-
+| 
+| 
+| 
+| 
+|-
+| ...
+| [http://www.autorobot.it/toys/index.php?f=PreTransformers/PreTransformers%20-%20Micro%20Change%20Microman/MC17%20LockRobo%20Dialman MC-17] Lock Robo Dialman
+| ...
+| mc-17 [http://i661.photobucket.com/albums/uu332/Doubledealer_83/dialmanbot.jpg bot-mode] / mc-17 [http://i661.photobucket.com/albums/uu332/Doubledealer_83/dialmanalt.jpg alt-mode]
+|-
+| ...
+| [http://www.autorobot.it/toys/index.php?f=PreTransformers/PreTransformers%20-%20Micro%20Change%20Microman/MC18%20Lock%20Robo%20Magnaman MC-18] Lock Robo MagnaMan
+| ...
+| 
+|-
+| 
+| 
+| 
+| 
 |-
 | *ScopeMan
 | MC-19 Binocular Robo ScopeMan
 | TFTM Longview (Real Gear Robots, 2007)
 | [http://heroicdecepticon.blogspot.com/2010/05/pre-transformers-mc-19-scopeman-aka.html mc-19 review]
 |-
-| Magnificus <br /> '''Perceptor'''
-| MC-20 Microscope : [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5591-mc-20-micro-scope-final-display.html BLACK] <br /> MC-20 Microscope : RED
-| ... / G1 Magnificus <br /> '''Perceptor''' (Deluxe, 2011)
+| 
+| 
+| 
+| 
+|-
+| '''Magnificus'''
+| MC-20 Microscope : [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5591-mc-20-micro-scope-final-display.html BLACK]
+| ... / G1 Magnificus / Transformers '''Perceptor''' (Deluxe, 2011)
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-microman-microchange-picture5591-mc-20-micro-scope-final-display.html mc-20 modes] / [http://www.flickr.com/photos/76247850@N07/6849854342/in/set-72157629619656143/lightbox/ mc-20 content] / [http://www.microforever.com/2004KMSP02.htm Ga'mede]
 |-
-| Twincast <br /> '''Blaster'''
-| MC-21 AM Radio : BLUE <br /> MC-21 AM Radio : RED
-| Generations Autobot [http://www.tfw2005.com/transformers-images/toys/Generations2012/Autobots/Blaster/ Blaster] (Voyager, 2012) <br /> Device Label '''Broad Blast''' (2010)
+| 
+| 
+| 
+| 
+|-
+| Twincast
+| MC-21 AM Radio : BLUE
+| Generations Autobot [http://www.tfw2005.com/transformers-images/toys/Generations2012/Autobots/Blaster/ Blaster] (Voyager, 2012)
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-microman-microchange-picture5760-mc-21-micro-change-radio-robot-temporary-display.html mc-21 bot-mode]
+|-
+| '''Blaster'''
+| MC-21 AM Radio : RED
+| Device Label '''Broad Blast''' (2010)
+| [http://www.tfw2005.com/boards/members/evolve-86995-albums-microman-microchange-picture5760-mc-21-micro-change-radio-robot-temporary-display.html mc-21 bot-mode]
+|-
+| 
+| 
+| 
+| 
 |-
 | ...
 | MC-22 Beam Robo UNRELEASED
 | ...
 |
 |-
+| 
+| 
+| 
+| 
+|-
 | Unicron
 | MC-xx Planet Robo
-| ... / Armada Unicron
+| Armada Unicron with Mini-Con Dead End (Supreme, 2003)
 | [http://tfwiki.net/wiki/Hiroyuki_Hataike src]
+|-
+| 
+| 
+| 
+| 
 
 |-
 !colspan="4"|Diaclone
@@ -136,120 +346,300 @@
 ! Notes
 |-
 
-| Twin Twist <br /> Topspin
-| Baku-Ten Attack-Robo Drill-Type <br /> Baku-Ten Jet-Type
-| Mi DC02 Geminus / Generations Topspin (Deluxe, 2013) <br /> Mi DC01 Apex / Generations Twintwist (Deluxe, 2013)
-| [http://diaclone.net/orid/diabaku/d059.html dia.net] <br /> [http://diaclone.net/orid/diabaku/d058.html dia.net]
+| Twin Twist
+| Baku-Ten Attack-Robo Drill-Type
+| MechIdeas DC02 Geminus / Generations Topspin (Deluxe, 2013)
+| [http://diaclone.net/orid/diabaku/d059.html dia.net]
+|-
+| Topspin
+| Baku-Ten Attack-Robo Jet-Type
+| MechIdeas DC01 Apex / Generations Twintwist (Deluxe, 2013)
+| [http://diaclone.net/orid/diabaku/d058.html dia.net]
+|-
+| 
+| 
+| 
+| 
 |-
 | '''Sunstreaker'''
 | Car-01 Countach LP500S Super Tuning : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg RED]
 | ... / ROTF '''Swerve''' (Deluxe, 2009)
 | from 1978 MicroMan Cosmo Countach / [http://www.flickr.com/photos/28716664@N03/3605402553/in/set-72157608029865005/ car-01 box] / [http://www.flickr.com/photos/28716664@N03/3025979587/in/set-72157608029865005/ car-01 content]
 |-
+| 
+| 
+| 
+| 
+|-
 | '''Ironhide'''
 | Car-02 Onebox Cherry Vanette : [http://www.toyarchive.com/Diaclone/Diakron/DK2.html BLACK]
 | ROTF Recon '''Ironhide''' (Voyager, 2009)
 | [http://www.flickr.com/photos/28716664@N03/3293321698/in/set-72157608029865005/ base-mode]
+|-
+| 
+| 
+| 
+| 
 |-
 | [http://tfarchive.com/cartoons/bible/#017 Spinout]
 | Car-03 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2013/06/xeleven04300.jpg PATROL]
 | ... 
 | Sunstreaker : PATROL
 |-
+| 
+| 
+| 
+| 
+|-
 | '''Ratchet'''
 | Car-04 Onebox : AMBULANCE
 | iGear '''PP-05M''' Medical Specialist
 | [http://www.tf-1.com/articles/pretf/joustraamb/jambDia1.jpg car-04 box] / [http://www.tf-1.com/articles/pretf/joustraamb/jambDia2.jpg car-04 content]
+|-
+| 
+| 
+| 
+| 
 |-
 | Trailbreaker <br /> '''Trailblazer''' <br /> '''Trailcutter'''
 | Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLACK] <br /> Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLUE] <br />  Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia24.jpg YELLOW]
 | Wolverine X-Force (Crossovers, 2009) <br /> Cybertron '''Red Alert''' (Deluxe, 2005) <br /> Animated Autobot '''Ratchet''' (Deluxe, 2008)
 | [http://www.tfw2005.com/boards/radicons-customs/209950-tfu-trailbreaker-completed.html TCrackers'] <br /> [http://www.tfw2005.com/boards/radicons-customs/299634-cybertron-red-alert-repaint.html formula93's] <br /> [http://www.tfw2005.com/boards/radicons-customs/397722-classics-trailbreaker-completed.html spoonman's] / [http://www.flickr.com/photos/7834016@N02/sets/72157624002815810/ Wheel_Jack's]
 |-
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
+|-
 | Crosscut <br /> [http://tfwiki.net/wiki/Screech_(Generations) Screech]
 | Car-06 Honda City-R : [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia45.jpg SILVER] <br /> Car-06 Honda City-R : [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5747-honda-city-r-sticker-sunroof-variants.html RED]
 | ... <br /> Cybertron Swerve (Scout, 2005)
 | [http://diaclone.net/orid/dia041/index.html dia.net] <br /> different head then Car-09
+|-
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
 |-
 | '''Bluestreak''' <br /> Silverstreak
 | Car-07 FairladyZ 280Z TBar Roof : BLUE <br /> Car-07 FairladyZ 280Z TBar Roof : [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg SILVER]
 | Cybertron '''Hot Shot''' (Deluxe, 2005) <br /> ...
 | [http://diaclone.net/orid/dia042/index.html dia.net] [http://1.bp.blogspot.com/-CeHxsxcth9A/Tc4PqnhGyzI/AAAAAAAAFTA/YYJU2HN5DGU/s1600/P1060858.jpg car-07 box]
 |-
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
+|-
 | Winch <br /> '''Hoist'''
 | Car-08 4WD Hilux Wrecker Type : [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg RED] <br /> Car-08 4WD Hilux Wrecker Type : '''[http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg BLUE]'''
 | ... <br /> TFTM '''Longarm''' (Deluxe, 2007)
 | [http://www.flickr.com/photos/28716664@N03/3289098039/in/set-72157608029865005/ mc-08 content] / [http://www.flickr.com/photos/28716664@N03/3289097677/in/set-72157608029865005/ mc-08 box] / [http://www.tf-1.com/articles/pretf/redhoist_template.html review] <br /> [http://diaclone.net/orid/dia043/index.html dia.net] <br />
+|-
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
 |-
 | '''Skidz''' <br /> ... <br /> ...
 | Car-09 City Hyper Turbo : BLUE <br /> Car-09 City Hyper Turbo : [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 BLACK] <br /> Car-09 City Hyper Turbo : RED
 | Energon '''Tow-Line''' (Deluxe, 2004) <br /> Generations Skids (Deluxe, 2014) <br /> ...
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README] <br /> [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg content] <br /> different head then Car-06
 |-
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
+|-
 | '''Inferno'''
 | Car-10 Fire Truck Long Ladder Type : [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish27.jpg RED]
 | Universe '''Inferno''' (Voyager, 2009)
 | [http://diaclone.net/orid/dia045/index.html dia.net] / [http://www.flickr.com/photos/76247850@N07/6849795052/in/photostream/lightbox/ car-10 content] / [http://www.flickr.com/photos/76247850@N07/6849794760/sizes/k/in/set-72157629619664031/ car-10 alt-mode]
+|-
+| 
+| 
+| 
+| 
 |-
 | '''Smokescreen'''
 | Car-11 FairladyZ [http://www.tf-1.com/articles/pretf/smokesample/smokedia2.jpg Racing]-Type 280ZX Turbo
 | Cybertron '''Smokescreen''' (Deluxe, 2006)
 | Electramotive Racing #83 by Don Devendorf / [http://www.flickr.com/photos/28716664@N03/3275260277/in/set-72157608029865005/ car-11 box]
 |-
+| 
+| 
+| 
+| 
+|-
 | '''Hound'''
 | Car-12 J59 Jeep : GREEN
 | Universe Autobot '''Hound''' (Deluxe, 2008)
 | Model : Astron 2000 J59 <br /> [http://diaclone.net/orid/dia047/index.html diaclone.net] [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia43.jpg content] [http://www.flickr.com/photos/76247850@N07/6849688272/in/photostream/lightbox/ box]
+|-
+| 
+| 
+| 
+| 
 |-
 | Prowl
 | Car-13 Police Car FairladyZ : PATROL
 | Masterpiece MP-17 Prowl
 | [http://www.tf-1.com/articles/pretf/joustrapol_template.html dia/joustra]
 |-
+| 
+| 
+| 
+| 
+|-
 | '''Jazz'''
 | Car-14 Porsche 935 Turbo : [http://www.tf-1.com/articles/pretf/joustrapor_template.html RACING]
 | United Autobot Jazz (Deluxe, 2010) / Special Ops '''Jazz''' (Deluxe, 2010/2011)
 | [http://johndones8.blogspot.com/2011/12/porsche-935-martini.html car-14 alt-mode] / [http://www.tf-1.com/articles/pretf/joustra/DiaPorsche.jpg car-14 content]
+|-
+| 
+| 
+| 
+| 
 |-
 | '''Sideswipe''' <br /> '''Tigertrack''' <br /> Deep Cover
 | Car-15 Countach LP500S : RED <br /> Car-15 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin026.jpg YELLOW] <br /> Car-15 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg BLACK]
 | Masterpiece '''MP-12''' Lambor <br /> DOTM Sidearm '''Sideswipe''' (Deluxe, 2011) <br /> ...
 | [http://diaclone.net/orid/dia050/index.html diaclone.net] [http://www.flickr.com/photos/76247850@N07/6995821969/in/photostream/lightbox/ content] <br />  <br />[http://www.tfw2005.com/boards/radicons-customs/720390-diaclone-masterpiece-mp-12-deep-cover.html xaviercal's]
 |-
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
+|-
 | '''Mirage''' <br /> '''Ligier'''
 | Car-16 Ligier JS11 F-1 : [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish19.jpg BLUE] <br /> Car-16 Ligier JS11 F-1 : [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg RED]
 | Robot Masters '''Rijie''' (Basic, 2004) <br /> Classics '''Mirage''' (Deluxe, 2006)
 | [http://www.tf-1.com/articles/pretf/joustra/DiaLigier.jpg car-16 content]
+|-
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
 |-
 | '''Optimus Prime'''
 | Car-17 Battle Convoy
 | '''Takara MP-10 Convoy [http://www.bilibala.me/2012/02/13/transformer-masterpiece-mp10-optimus-prime/ 2.0]''' + Blue Roller
 | model : Freightliner FL86 COE / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia54.jpg takara box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia53.jpg takara content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign22.jpg joustra box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign23.jpg joustra content]
 |-
+| 
+| 
+| 
+| 
+|-
 | '''Wheeljack''' <br /> '''Marlboor'''
 | Car-18 Lancia Stratos Turbo : Rally <br /> Car-18 Lancia Stratos Turbo : [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboro]
 | Masterpiece MP-20 Wheeljack <br /> Prime '''Wheeljack''' (Deluxe, 2012) in Hyperspeed color
 | 539 <br /> [http://tfsource.com/blog/wp-content/uploads/2012/10/xpara01.jpg 598] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia14.jpg samurai head] / [http://www.tfw2005.com/boards/radicons-customs/950666-tfp-marlboor.html alphamagnus']
+|-
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
 |-
 | '''[http://tfwiki.net/wiki/Clamp_Down Clamp Down]'''
 | Car-19 New Countach LP500S : [http://www.tf-1.com/articles/pretf/policeswipe_template.html Police]
 | ... / RID '''Prowl''' (Deluxe, 2000/2001)
 | Sideswipe : PATROL <br /> [http://www.tfu.info/2003/Cybertron/ClampDown/clampdown.htm tfu] / [http://www.tfw2005.com/boards/radicons-customs/957361-masterpiece-clampdown.html bluemeanie's]
 |-
+| 
+| 
+| 
+| 
+|-
 | '''Grapple'''
 | Car-20 Truck Crane : [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish15.jpg YELLOW]
 | Solar Storm '''Grappel''' (Voyager, 2011)
 | [http://diaclone.net/orid/dia055/index.html diaclone.net] / [http://tfsource.com/blog/wp-content/uploads/2012/10/xdia51.jpg car-20 box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia52.jpg car-20 content]
+|-
+| 
+| 
+| 
+| 
 |-
 | Road Rage
 | Car-21 Corvette Stingray : [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall16.jpg RED]
 | Transformers Turbo Tracks (Deluxe, 2010)
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia5.jpg car-21 box] <br /> Finnish [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] / TF [http://www.tfw2005.com/boards/radicons-customs/273770-classics-tracks.html Blue]
 |-
+| 
+| 
+| 
+| 
+|-
 | '''Ultra Magnus''' <br /> ...
 | [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg Powered] [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg Convoy] Car-[http://www.cliffbee.com/reviews/poweredconvoy.php Carrier] + [http://www.autorobot.it/toys/index.php?source=PreTransformers%2FPreTransformers%20-%20Diaclone%2FCamion%20Convoy%20Portauto%2F02.JPG&size=original PoweredBuggy] <br /> Powered Convoy DX + Car-15 BLACK + Car-16 RED
 | ... / MP 2.0 <br /> '''Nightwatch''' Optimus Prime (Leader, UK 2007) + [http://www.marksprojects.com/trailermp2.htm Trailer]
 | Normal vs [http://tfsource.com/blog/wp-content/uploads/2012/10/xnews03.jpg Mekki] <br /> [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia9.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia10.jpg content] [http://www.flickr.com/photos/28716664@N03/2965404179/in/set-72157608029865005/lightbox/ bot-mode]
+|-
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
 |-
 |
 |
@@ -261,15 +651,30 @@
 | ...
 | <br /> Liftback-Car
 |-
+| 
+| 
+| 
+| 
+|-
 | Overdrive
 | Double Changer No. 2 Ferrari BB : [http://tfsource.com/blog/wp-content/uploads/2011/10/xother24.jpg RED]
 | ...
 | [http://www.tf-1.com/articles/pretf/ferraribb_template.html tf-1] <br /> Liftback-Car
 |-
+| 
+| 
+| 
+| 
+|-
 | '''Downshift'''
 | Double Changer No. 3 Celica XX : WHITE
 | ...
 | <br /> Liftback-Car
+|-
+| 
+| 
+| 
+| 
 |-
 |
 |
@@ -281,25 +686,50 @@
 | ... / Masterpiece MP-08 Grimlock (2009)
 | [http://diaclone.net/orid/diadino/d086.html diaclone.net] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
+| 
+| 
+| 
+| 
+|-
 | Slag
 | Dinosaur Robo 2 : Triceratops
 | ...
 | / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
+|-
+| 
+| 
+| 
+| 
 |-
 | Sludge
 | Dinosaur Robo 3 : Brontosaurus
 | ...
 | / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
+| 
+| 
+| 
+| 
+|-
 | Snarl
 | Dinosaur Robo 4 :  Stegosaurus
 | ...
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother7.jpg content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
+| 
+| 
+| 
+| 
+|-
 | Swoop
 | Dinosaur Robo 5 : Pteranodon
 | ...
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother6.jpg content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
+|-
+| 
+| 
+| 
+| 
 |-
 |
 |
@@ -311,25 +741,50 @@
 | ...
 |
 |-
+| 
+| 
+| 
+| 
+|-
 | Getsuei
 | Trainbot [http://www.diaclone.net/orid/diatr/d069.html No. 2] EF65-1000 Electric Locomotive : BLUE/YELLOW
 | ...
 |
+|-
+| 
+| 
+| 
+| 
 |-
 | Yukikaze
 | Trainbot [http://www.diaclone.net/orid/diatr/d070.html No. 3] 200 Series Shinkansen : WHITE/BLUE
 | ...
 |
 |-
+| 
+| 
+| 
+| 
+|-
 | Suiken
 | Trainbot [http://www.diaclone.net/orid/diatr/d071.html No. 4] Tokai-type 153 Express locomotive : RED/GREEN
 | ...
 |
 |-
+| 
+| 
+| 
+| 
+|-
 | Seizan
 | Trainbot [http://www.diaclone.net/orid/diatr/d072.html No. 5] 485 Series Limited Express Electric Locomotive : YELLOW/RED
 | ...
 |
+|-
+| 
+| 
+| 
+| 
 |-
 | Kaen
 | Trainbot [http://www.diaclone.net/orid/diatr/d073.html No. 6] DE10 diesel locomotive : RED/GREY
@@ -340,6 +795,11 @@
 |
 |
 |
+|-
+| 
+| 
+| 
+| 
 |-
 | '''Bonecrusher'''
 | Construction Robo No. 1 Bulldozer : ORANGE
@@ -628,5 +1088,11 @@
 | Toybox unknown
 |  ...
 | [http://www.seibertron.com/energonpub/grr-skylynx-classics-mp-update-thingy-t85998.php GRR's]<br /> Designed by Tomy's Junichi Ishikawa
+
+|-
+|
+|
+|
+|
 
 |}

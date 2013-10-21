@@ -75,7 +75,7 @@
 | Cliffbee
 | MC-04 Mazda 1500XG : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg RED]
 | ...
-| Boxy Compact Car <br /> [http://en.wikipedia.org/wiki/File:Mazda_Familia_502.JPG alt-mode] <br /> [http://www.tf-1.com/articles/pretf/redbumper_template.html tf-1]
+| Boxy Compact Car / [http://en.wikipedia.org/wiki/File:Mazda_Familia_502.JPG alt-mode] / [http://www.tf-1.com/articles/pretf/redbumper_template.html tf-1]
 |-
 | Bumblejumper
 | MC-04 Mazda 1500XG : BLUE

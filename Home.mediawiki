@@ -214,7 +214,7 @@
 | Windcharger
 | 1970s Pontiac Firebird Trans Am
 | ... / Generations Bumblebee (Deluxe, 2013)
-| Autobots : [http://www.tfu.info/1984/Autobot/Windcharger/windcharger.htm Warrior]
+| Autobots : [http://www.tfu.info/1984/Autobot/Windcharger/windcharger.htm Warrior] <br />
 |-
 | 
 |
@@ -258,17 +258,17 @@
 |-
 | Camshaft
 | 1970s Toyota Celica XX / Supra
-| ... / Battle Blade Bumblebee (Deluxe, 2010)
+| ...
 | Autobots : [http://www.tfu.info/1985/Autobot/Camshaft/camshaft.htm Scout] <br /> [http://www.tfu.info/1985/Autobot/Camshaft/vehiclemode2.jpg 3rd mode]
 |-
-| '''Downshift'''
+| Downshift
 | 1970s Mazda Savanna RX-7
-| ... / Energon '''Downshift''' (Deluxe, 2004)
+| ...
 | Autobots : [http://www.tfu.info/1985/Autobot/Downshift/downshift.htm Security Agent] <br /> [http://www.tfu.info/1985/Autobot/Downshift/vehiclemode2.jpg 3rd mode] / [http://www.tfw2005.com/boards/radicons-customs/721400-classics-omnibot-downshift.html cypherplex's]
 |-
 | Overdrive
 | 1970s Ferrari Berlinetta Boxer
-| ... / Animated [http://www.tfw2005.com/boards/radicons-customs/210167-universe-omnibot-overdrive-official-reboot.html Rodimus] Minor (Deluxe, 2010)
+| ...
 | Autobots : [http://www.tfu.info/1985/Autobot/Overdrive/overdrive.htm Strategist] <br /> [http://www.tfu.info/1985/Autobot/Overdrive/vehiclemode2.jpg 3rd mode] / [http://www.tfw2005.com/boards/radicons-customs/851249-classics-omnibot-overdrive.html Brunkion76's]
 |-
 
@@ -648,7 +648,7 @@
 | Gnaw
 | Cybertronian Shark-Frog
 | ... / BH Sharkticon Megatron (Voyager, 2013)
-|
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Gnaw/gnaw.htm Assault Sentry] <br />
 |-
 | 
 |
@@ -673,32 +673,32 @@
 | Hubcap
 | 1970s Porsche 924 : YELLOW
 | ... / Animated Bumblebee (Activator, 2008)
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/Hubcap/hubcap.htm Communications] <br />
 |-
 | '''Outback'''
 | 1980s Land Rover Defender : KHAKI
 | Prime FE '''Bulkhead''' (Voyager, 2011)
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/Outback/outback.htm Gunner] <br />
 |-
 | Pipes
 | ... American Truck : BLUE
-| ... / Cubex Pipes
+| ... / Cubex not-Pipes
 | Autobots : [http://www.tfu.info/1986/Autobot/Pipes/pipes.htm Warrior] <br />
 |-
 | '''Swerve'''
 | ... Pickup Truck : RED
-| Generations Swerve (Deluxe, 2012) / Prime AM-17 Autobot '''Swerve''' (Voyager, 2012)
+| Generations '''Swerve''' (Deluxe, 2012)
 | Autobots : [http://www.tfu.info/1986/Autobot/Swerve/swerve.htm Metallurgist] <br />
 |-
 | Tailgate
 | 1970s Pontiac Firebird Trans Am
 | ... / Prime Cliffjumper (Deluxe, 2012)
-| Autobots : [http://www.tfu.info/1986/Autobot/Tailgate/tailgate.htm Scout] <br /> in [Tailgate http://tfwiki.net/wiki/Tailgate_(Prime)]'s color
+| Autobots : [http://www.tfu.info/1986/Autobot/Tailgate/tailgate.htm Scout] <br />
 |-
 | Wheelie
 | Cybertronian Car
 | ... / Universe Wheelie (Legends, 2009)
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/Wheelie/wheelie.htm Survivalist] <br />
 |-
 | 
 |
@@ -708,12 +708,12 @@
 | Runabout
 | 1980s Lotus Esprit Turbo
 | ... / 
-| Decepticons : [] <br /> Sports Car
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Runabout/runabout.htm Shock Trooper] <br /> alt-mode : Sports Car
 |-
 | Runamuck
 | 1970s Pontiac Firebird Trans Am
 | ... / 
-| Decepticons : [] <br /> Muscle Car
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Runamuck/runamuck.htm Shock Trooper] <br /> alt-mode : Muscle Car
 |-
 | 
 |
@@ -722,27 +722,27 @@
 |-
 | Razorclaw
 | Cybertronian [http://tfwiki.net/wiki/File:Razorclaw_Symbol.png Lion]
-| TFC Ares - Nemean
+| MMC R-04 Leo Dux
 | Predaking : Torso <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Razorclaw/razorclaw.htm Predacon Commander]
 |-
 | Divebomb
 | Cybertronian [http://tfwiki.net/wiki/File:Divebomb_symbol.png Condor]
-| TFC Ares - ...
+| MMC R-02 Talon
 | Predaking : Arm <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Divebomb/divebomb.htm Aerial Assault]
 |-
 | Headstrong
 | Cybertronian [http://tfwiki.net/wiki/File:Headstrong_symbol.png Rhinoceros]
-| TFC Ares - Conabus
+| MMC R-03 Bovis
 | Predaking : Leg <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Headstrong/headstrong.htm Ground Assault]
 |-
 | Rampage
 | Cybertronian [http://tfwiki.net/wiki/File:Rampage_symbol.png Panther]
-| TFC Ares - Phlogeus
+| MMC R-06
 | Predaking : Arm <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Rampage/rampage.htm Gunner]
 |-
 | Tantrum
 | Cybertronian [http://tfwiki.net/wiki/File:Tantrum_Symbol.png Bull]
-| TFC Ares - ...
+| MMC R-05
 | Predaking : Leg <br /> Decepticons : [http://www.tfu.info/1986/Decepticon/Tantrum/tantrum.htm Fueler]
 |-
 | 
@@ -753,32 +753,32 @@
 | Eject
 | 
 | ... /  
-| Decepticons : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/Eject/eject.htm Electronic Surveillance] <br />
 |-
 | Frenzy
 | 
 | ... /  
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1984/Decepticon/Frenzy/frenzy.htm Warrior] <br />
 |-
 | Ramhorn
 | 
 | ... /  
-| Decepticons : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/Ramhorn/ramhorn.htm Warrior] <br />
 |-
 | Ratbat
 | 
 | ... / Generations Ratbat (Deluxe, 2013) / Universe Ratbat (Deluxe, 2008)
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Ratbat/ratbat.htm Fuel Scout] <br />
 |-
 | Rewind
 | 
 | ... /  
-|
+| Autobots : [http://www.tfu.info/1986/Autobot/Rewind/rewind.htm Archivist] <br />
 |-
 | Steeljaw
 | 
 | ... /  
-|
+| Autobots : [http://www.tfu.info/1986/Autobot/Steeljaw/steeljaw.htm Tracker] <br />
 |-
 | 
 |
@@ -838,27 +838,27 @@
 | Motormaster
 | 1970s Kenworth K100 Aerodyne & Trailer
 | ... /  
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Motormaster/motormaster.htm Stunticon Leader] <br />
 |-
 | Breakdown
 | 1970s Lamborghini Countach
 | ... /  
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Breakdown/breakdown.htm Scout] <br />
 |-
 | Dead End
 | 1970s Porsche 928
 | ... /  
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1986/Decepticon/DeadEnd/deadend.htm Warrior] <br />
 |-
 | Dragstrip
 | 1970s Tyrrell P34
 | ... /  
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1986/Decepticon/DragStrip/dragstrip.htm Warrior] <br />
 |-
 | Wildrider
 | 1970s Ferrari 308 GTB
 | ... /  
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Wildrider/wildrider.htm Terrorist] <br />
 |-
 | 
 |
@@ -868,27 +868,27 @@
 | Hotspot
 | ... Mutsubishi Fuso Fire Engine
 | ... / TFC
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/Hotspot/hotspot.htm Protectobot Leader] <br />
 |-
 | Blades
 | 1950s UH-1 Iroquois fire helicopter
 | ... / TFC
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/Blades/blades.htm Air Support] <br />
 |-
 | First Aid
 | 1990s Toyota Previa Ambulance
 | ... / TFC
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/FirstAid/firstaid.htm Doctor] <br />
 |-
 | Groove
-| 1970s Honda Gold Wing police interceptor
+| 1970s Honda Gold Wing : PATROL
 | ... / TFC
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/Groove/groove.htm Scout] <br />
 |-
 | Streetwise
-| ... Nissan 300ZX police cruiser
+| ... Nissan 300ZX : PATROL
 | ... / TFC
-| Autobots : [] <br />
+| Autobots : [http://www.tfu.info/1986/Autobot/Streetwise/streetwise.htm Interceptor] <br />
 |-
 | 
 |
@@ -898,27 +898,27 @@
 | Onslaught
 | ... Mobile Anti-aircraft Truck
 | ... /  
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Onslaught/onslaught.htm Combaticon Leader] <br />
 |-
 | Blast Off
 | 1980s Space Shuttle orbiter
 | ... /  
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Blast-Off/blast-off.htm Space Warrior] <br />
 |-
 | Brawl
 | 1960s Leopard 1 Tank
 | ... /  
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Brawl/brawl.htm Ground Assault] <br />
 |-
 | Swindle
 | Prototype FMC XR311
 | ... /  
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Swindle/swindle.htm Munitions Expert] <br />
 |-
 | Vortex
 | 1990s SH-2G Super Seasprite
 | ... / 
-| Decepticons : [] <br />
+| Decepticons : [http://www.tfu.info/1986/Decepticon/Vortex/vortex.htm Interrogation] <br />
 
 |-
 !colspan="4"|Neo-G1 - MISC
@@ -966,12 +966,12 @@
 |-
 | '''Impactor''' - Wreckers
 | Cybertronian Tank w/ Drill / [http://en.wikipedia.org/wiki/R-400_Oka R-400] Oka
-| Cybertron Defense '''Red Alert''' (Ultra, 2005)
+| ... / Cybertron Defense '''Red Alert''' (Ultra, 2005)
 |
 |-
 | '''Leadfoot''' - Wreckers
 | 1990s Lola T93/30 Indy
-| PCC '''Leadfoot''' with Pinpoint (Commander, 2010)
+| ... / PCC '''Leadfoot''' with Pinpoint (Commander, 2010)
 |
 |-
 | '''Rotorstorm''' - Wreckers
@@ -989,7 +989,7 @@
 | RoTF '''Lockdown''' (Deluxe, 2010)
 |
 |-
-| '''Vehicon'''
+| '''Vehicon''' army
 | 2002s Cadillac Cien
 | Prime FE '''Vehicon''' (Deluxe, 2011)
 | count : 5
@@ -1035,7 +1035,7 @@
 | 
 |-
 | Tigatron
-| Snow Tiger
+| White Tiger
 | ...
 |
 |-
@@ -1095,7 +1095,7 @@
 |
 |-
 | Inferno
-| Ant
+| Fire Ant
 | ...
 |
 |-

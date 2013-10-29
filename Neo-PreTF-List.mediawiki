@@ -1,6 +1,6 @@
 {|
 
-!colspan="4"|MicroMan
+!colspan="4"| 1981 New MicroMan
 |-
 | G1 Name
 | Micro Change Name
@@ -30,7 +30,7 @@
 | '''Howlback'''
 | MC-02 Jaguar : BLUE
 | '''Ravage''' & Autobot Hound (Deluxe, 2008)
-| [http://farm6.static.flickr.com/5156/5889573113_d02be37b59_b.jpg mc-02 box] C-69
+| [http://farm6.static.flickr.com/5156/5889573113_d02be37b59_b.jpg mc-02 box] / C-69
 |-
 | 
 | 
@@ -45,7 +45,7 @@
 | '''Garboil'''
 | MC-03 Condor : BLUE
 | Universe Autobot Blaster with '''Blockrock''' Mini-Con! (Voyager, 2008)
-| 
+| [http://1501bc.com/pretf/pictures/blue_MC03_box.jpg mc-03 box]
 |-
 | 
 | 
@@ -254,7 +254,7 @@
 |-
 | ...
 | MC-14 Metal Man
-| ...
+| Armada [http://tfwiki.net/wiki/Dead_End_(Armada) Dead End]
 | [http://1501bc.com/pretf/pictures/mmcat15.jpg catalog]
 |-
 | ...
@@ -343,7 +343,7 @@
 | 
 
 |-
-!colspan="4"|Diaclone
+!colspan="4"| 1981 Diaclone
 |-
 
 ! G1 Name
@@ -355,7 +355,7 @@
 | Twin Twist
 | Baku-Ten Attack-Robo Drill-Type
 | MechIdeas DC02 Geminus / Generations Topspin (Deluxe, 2013)
-| [http://diaclone.net/orid/diabaku/d059.html dia.net]
+| [http://diaclone.net/orid/diabaku/d059.html dia.net] / [http://thumbnail.image.shashinkan.rakuten.co.jp/shashinkan-core/showPhoto/?pkey=6f57250a9ca2841278841822c3ce6a26ca91b02d.84.2.2.2j1.jpg%20alt= content]
 |-
 | Topspin
 | Baku-Ten Attack-Robo Jet-Type

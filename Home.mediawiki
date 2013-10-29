@@ -751,32 +751,32 @@
 |
 |-
 | Eject
-| 
+| 1970s Olympus MicroCassette
 | ... /  
 | Autobots : [http://www.tfu.info/1986/Autobot/Eject/eject.htm Electronic Surveillance] <br />
 |-
 | Frenzy
-| 
+| 1970s Olympus MicroCassette
 | ... /  
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Frenzy/frenzy.htm Warrior] <br />
 |-
 | Ramhorn
-| 
+| 1970s Olympus MicroCassette
 | ... /  
 | Autobots : [http://www.tfu.info/1986/Autobot/Ramhorn/ramhorn.htm Warrior] <br />
 |-
 | Ratbat
-| 
+| 1970s Olympus MicroCassette
 | ... / Generations Ratbat (Deluxe, 2013) / Universe Ratbat (Deluxe, 2008)
 | Decepticons : [http://www.tfu.info/1986/Decepticon/Ratbat/ratbat.htm Fuel Scout] <br />
 |-
 | Rewind
-| 
+| 1970s Olympus MicroCassette
 | ... /  
 | Autobots : [http://www.tfu.info/1986/Autobot/Rewind/rewind.htm Archivist] <br />
 |-
 | Steeljaw
-| 
+| 1970s Olympus MicroCassette
 | ... /  
 | Autobots : [http://www.tfu.info/1986/Autobot/Steeljaw/steeljaw.htm Tracker] <br />
 |-
@@ -795,9 +795,9 @@
 |
 |
 |-
-| '''Reflector'''
+| Reflector
 | 
-| PerfectEffect PE-12 AFX Assault Force X / PerfectEffect '''PE-11''' Scouting Force X
+| PerfectEffect PE-12 AFX Assault Force X
 | Decepticons : [http://www.tfu.info/1986/Decepticon/Viewfinder/viewfinder.htm Recon] <br />
 |-
 | 
@@ -897,27 +897,27 @@
 |-
 | Onslaught
 | ... Mobile Anti-aircraft Truck
-| ... /  
+| ... / WB-xx
 | Decepticons : [http://www.tfu.info/1986/Decepticon/Onslaught/onslaught.htm Combaticon Leader] <br />
 |-
 | Blast Off
 | 1980s Space Shuttle orbiter
-| ... /  
+| ... / WB-xx
 | Decepticons : [http://www.tfu.info/1986/Decepticon/Blast-Off/blast-off.htm Space Warrior] <br />
 |-
 | Brawl
 | 1960s Leopard 1 Tank
-| ... /  
+| ... / WB-xx
 | Decepticons : [http://www.tfu.info/1986/Decepticon/Brawl/brawl.htm Ground Assault] <br />
 |-
 | Swindle
 | Prototype FMC XR311
-| ... /  
+| ... / WB-xx
 | Decepticons : [http://www.tfu.info/1986/Decepticon/Swindle/swindle.htm Munitions Expert] <br />
 |-
 | Vortex
 | 1990s SH-2G Super Seasprite
-| ... / 
+| ... / WB-xx
 | Decepticons : [http://www.tfu.info/1986/Decepticon/Vortex/vortex.htm Interrogation] <br />
 
 |-

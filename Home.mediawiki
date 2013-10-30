@@ -635,9 +635,9 @@
 | ... / 
 | Decepticons : [http://www.tfu.info/1986/Decepticon/Octane/octane.htm Fueler] <br />
 |-
-| Sandstorm
+| '''Sandstorm'''
 | Dune Buggy / 1960s Sikorsky S-61
-| ... / Generations Sandstorm (Voyager, 2013)
+| ... / Generations '''Sandstorm''' (Voyager, 2013)
 | Autobots : [http://www.tfu.info/1986/Autobot/Sandstorm/sandstorm.htm Recon] <br />
 |-
 | '''Springer'''

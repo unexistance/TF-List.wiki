@@ -93,17 +93,17 @@
 | 
 |-
 | [http://tfwiki.net/wiki/Volks Volks]
-| MC-04 Volkswagen Beetle : RED
+| MC-04 VW Beetle : RED
 | ...
 | Curvy Compact Car
 |-
 | Glyph
-| MC-04 Volkswagen Beetle : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg BLUE]
+| MC-04 VW Beetle : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg BLUE]
 | ...
 | Curvy Compact Car
 |-
 | Bumblebee
-| MC-04 Volkswagen Beetle : YELLOW
+| MC-04 VW Beetle : YELLOW
 | MP-21 Bumble
 | Curvy Compact Car
 |-

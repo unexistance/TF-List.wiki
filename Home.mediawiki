@@ -93,12 +93,12 @@
 |-
 | '''Optimus Prime'''
 | 1970s Freightliner FL86 COE Triple-axle Semi-Trailer Truck
-| Masterpiece '''MP-10''' Convoy (2011)
+| ... / Masterpiece '''MP-10''' Convoy (2011)
 | Autobots : [http://www.tfu.info/1984/Autobot/OptimusPrime/optimusprime.htm Commander] <br />
 |-
 | '''Megatron'''
 | 1930s Walther P38 U.N.C.L.E. Special
-| MP 2.0 / Animated '''Megatron''' (Leader, 2008)
+| ... / MP 2.0 / Animated '''Megatron''' (Leader, 2008)
 | Decepticons : [http://www.tfu.info/1984/Decepticon/Megatron/megatron.htm Leader] <br />
 |-
 | 
@@ -447,7 +447,7 @@
 |-
 | Cosmos
 | Cybertronian UFO
-| ... / 
+| ... / Generations Autobot Cosmos (Legends, 2013)
 | Autobots : [http://www.tfu.info/1985/Autobot/Cosmos/cosmos.htm Recon & Communication] <br />
 |-
 | Powerglide
@@ -530,9 +530,9 @@
 |
 |
 |-
-| '''Roadbuster'''
+| Roadbuster
 | Cybertronian Jeep
-| ... / Generations Roadbuster (Deluxe, 2013) / Animated '''Roadbuster''' Ultra Magnus (Leader, 2009)
+| ...
 | Autobots : [http://www.tfu.info/1985/Autobot/Roadbuster/roadbuster.htm Ground Assault Commander] <br />
 |-
 | '''Whirl'''
@@ -582,7 +582,7 @@
 |-
 | '''Galvatron'''
 | Laser Cannon / Cybertronian Handgun
-| ... / Energon '''Galvatron''' (Super, 2004)
+| Energon '''Galvatron''' (Super, 2004)
 | Decepticons : [http://www.tfu.info/1986/Decepticon/Galvatron/galvatron.htm City Commander] <br /> [http://www.tfw2005.com/boards/radicons-customs/806347-mp-sized-triple-changer-galvatron-done.html g60's]
 |-
 | 
@@ -637,7 +637,7 @@
 |-
 | '''Sandstorm'''
 | Dune Buggy / 1960s Sikorsky S-61
-| ... / Generations '''Sandstorm''' (Voyager, 2013)
+| Generations '''Sandstorm''' (Voyager, 2013)
 | Autobots : [http://www.tfu.info/1986/Autobot/Sandstorm/sandstorm.htm Recon] <br />
 |-
 | '''Springer'''

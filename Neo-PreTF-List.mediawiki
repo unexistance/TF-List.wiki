@@ -956,6 +956,11 @@
 |
 |
 |-
+|
+|
+|
+|
+|-
 | Silverbolt
 | Concorde SST : WHITE
 | TFC Uranos : SR-71 Blackbird + X-45 Phantom Ray
@@ -1001,11 +1006,6 @@
 | TFC Uranos : AV-88 Harrier II
 |
 |-
-| 
-| 
-| 
-| 
-|-
 |
 |
 |
@@ -1018,7 +1018,7 @@
 |-
 | Motormaster
 | Kenworth K100 Aerodyne : BLACK
-| ... / TFC?
+| ...
 | [http://www.seibertron.com/transformers/toys/g1-1986/motormaster/235/2/24/ 3rd] "Repair Mode" connects to Metroplex
 |-
 | 
@@ -1028,7 +1028,7 @@
 |-
 | Drag Strip
 | Tyrrell P34 : YELLOW
-| ... / TFC?
+| ...
 |
 |-
 | 
@@ -1038,7 +1038,7 @@
 |-
 | Dead End
 | Porsche 928 GT : Maroon
-| ... / TFC?
+| ...
 |
 |-
 | 
@@ -1048,7 +1048,7 @@
 |-
 | Wildrider
 | Ferrari 308 GTB : BLACK
-| ... / TFC?
+| ...
 |
 |-
 | 
@@ -1058,7 +1058,7 @@
 |-
 | Breakdown
 | Lamborghini Countach : WHITE
-| ... / TFC?
+| ...
 |
 |-
 | 
@@ -1116,11 +1116,6 @@
 | ... / Warbotron WB01-04
 |
 |-
-| 
-| 
-| 
-| 
-|-
 |
 |
 |
@@ -1133,7 +1128,7 @@
 |-
 | Hot Spot
 | Fuso Fire Truck : BLUE
-| TFC - ...
+| ...
 | [http://www.tfw2005.com/resources/attach/1/hotspot-1_1191931210.jpg 3rd] "Repair Mode" connects to Metroplex
 |-
 | 
@@ -1143,7 +1138,7 @@
 |-
 | Streetwise
 | Nissan 300ZX Turbo : PATROL
-| TFC - ...
+| ...
 |
 |-
 | 
@@ -1153,7 +1148,7 @@
 |-
 | Blades
 | Bell UH-1V Iroquois : FIRE
-| TFC - ...
+| ...
 |
 |-
 | 
@@ -1163,7 +1158,7 @@
 |-
 | Groove
 | Bike : PATROL
-| TFC - ...
+| ...
 |
 |-
 | 
@@ -1173,7 +1168,7 @@
 |-
 | First Aid
 | Toyota Town Ace : AMBULANCE
-| TFC - ...
+| ...
 |
 |-
 | 
@@ -1193,7 +1188,7 @@
 |-
 | Jetfire
 | Macross Super Valkyrie VF-1S : RED
-| 1/60 Macross VF-1S
+| Yamato Macross 1/60 VF-1S Hikaru
 | [http://www.angelfire.com/ny5/reminator2/images/others/supervf1s/vf-1sjetfire.jpg diff]
 |-
 | 
@@ -1203,7 +1198,7 @@
 |-
 | '''Roadbuster'''
 | [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] Mugen Calibur [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155calibur.jpg VV-54] AR
-| ... / Generations Roadbuster (Deluxe, 2013) / '''TFA Roadbuster Ultra Magnus'''
+| ... / Generations Roadbuster (Voyager, 2014)
 |
 |-
 | 

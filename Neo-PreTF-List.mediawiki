@@ -694,8 +694,8 @@
 |-
 | Slag
 | Dinosaur Robo 2 : Triceratops
-| ...
-| / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
+| FT-04 Scoria
+| / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg dino-2 box]
 |-
 | 
 | 
@@ -704,7 +704,7 @@
 |-
 | Sludge
 | Dinosaur Robo 3 : Brontosaurus
-| ...
+| ... / FT-0X
 | / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 | 
@@ -714,7 +714,7 @@
 |-
 | Snarl
 | Dinosaur Robo 4 :  Stegosaurus
-| ...
+| ... / FT-0X
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother7.jpg content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 | 
@@ -724,7 +724,7 @@
 |-
 | Swoop
 | Dinosaur Robo 5 : Pteranodon
-| ...
+| ... / FT-0X
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother6.jpg content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 | 

@@ -165,7 +165,7 @@
 | '''Reflector'''
 | [http://tfsource.com/blog/wp-content/uploads/2011/12/xPaperwork7.jpg MC-05] [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture1095-microchange-reflector.html MICROX]
 | PerfectEffect PE-12 AFX Assault Force X / PerfectEffect '''PE-11''' Scouting Force X
-| [http://www.flickr.com/photos/76247850@N07/6996806019/in/set-72157629619656143/lightbox/ mc-05 content]
+| MicroWinder + MicroFinder + MicroShutter <br /> [http://www.flickr.com/photos/76247850@N07/6996806019/in/set-72157629619656143/lightbox/ mc-05 content]
 |-
 | 
 | 
@@ -198,9 +198,9 @@
 | 
 |-
 | '''Tailpipe'''
-| MC-08 Cassette Machine [http://tfwiki.net/wiki/File:DOTM_Tailpipe_Pinpointer_SgtNoble.jpg BattleBike] HG90 <br /> MC-09 Cassette Machine [http://tfwiki.net/wiki/File:DOTM_Tailpipe_Pinpointer_SgtNoble.jpg JetHeli] XL120
+| MC-08 Cassette Machine BattleBike HG90 <br /> MC-09 Cassette Machine JetHeli XL120
 | DoTM '''Tailpipe''' & Pinpointer (HA Basic, 2011)
-| Cassette to Bike / [http://www.microforever.com/images/mc8&9-1a.jpg box] <br /> Cassette to Helicopter / [http://www.microforever.com/images/mc8&9-1.jpg box]
+| Cassette to Bike / [http://www.microforever.com/MC08&MC09.htm article] <br /> Cassette to Helicopter
 |-
 | 
 | 

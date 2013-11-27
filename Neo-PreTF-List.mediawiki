@@ -803,7 +803,7 @@
 | 
 |-
 | '''Bonecrusher'''
-| Construction Robo No. 1 Bulldozer : ORANGE
+| Construction Robo No. 1 Bulldozer : YELLOW
 | '''TFC-05 Neckbreaker'''
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother1.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-
@@ -813,7 +813,7 @@
 | 
 |-
 | '''Scavenger'''
-| Construction Robo No. 2 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA032 Power-Shovel] : ORANGE
+| Construction Robo No. 2 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA032 Power Shovel] : YELLOW
 | '''TFC-01 Exgraver'''
 | [http://www.tfw2005.com/boards/members/shakira-70141-albums-diaclone-s-picture1092-diaclone-devastator-minty.jpg box] / [http://www.tfw2005.com/boards/members/shakira-70141-albums-diaclone-s-picture1112-diaclone-devastator-foam.jpg content]
 |-
@@ -823,7 +823,7 @@
 | 
 |-
 | '''Scrapper'''
-| Construction Robo No. 3 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA005a Tractor-Shovel] : ORANGE
+| Construction Robo No. 3 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA005a Tractor Shovel] : YELLOW
 | '''TFC-03 Structor'''
 | [http://home.earthlink.net/~dmalderman/ymc/coolstuff/gfx/devastator/MIBDiacloneDev.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-
@@ -833,7 +833,7 @@
 | 
 |-
 | '''Hook'''
-| Construction Robo No.4 Truck Crane : RED
+| Construction Robo No.4 Truck Crane : ORANGE
 | '''TFC-04 Dr. Crank'''
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother1.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-
@@ -853,7 +853,7 @@
 | 
 |-
 | '''Mixmaster'''
-| Construction Robo No. 6 Mixer : RED
+| Construction Robo No. 6 Concrete Mixer : ORANGE
 | '''TFC-06 Madblender'''
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother1.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-

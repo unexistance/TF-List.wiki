@@ -472,7 +472,7 @@
 | 
 | 
 |-
-| Skids
+| '''Skids'''
 | Car-09 City Hyper Turbo : BLUE
 | Generations Skids (Deluxe, 2014)
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README] / different head then Car-06

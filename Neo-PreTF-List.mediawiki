@@ -1224,7 +1224,7 @@
 | '''Barrage'''
 | [http://toyboxdx.com/datafiles/data/takatoku2/beetras.php Beetras] [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/gadolmobile.jpg Beet-Gadol]
 | ... / Energon '''[http://tfwiki.net/wiki/Insecticon_%28Energon%29 Insecticon]''' / FP [http://kumastyledesigns.com/?p=1822 CA-07] Teardown
-| [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture3305-beetras.html image]
+| [http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx07.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx38.jpg content] <br /> Designed by Shinji Aramaki
 |-
 | 
 | 
@@ -1234,7 +1234,7 @@
 | Chop Shop
 | Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/gugalattacker.jpg Beet-Gugal]
 | ... / FP [http://kumastyledesigns.com/?p=1822 CA-06] Blockade
-| [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture3305-beetras.html image] <br /> [http://www.sector70.com/forum/photo.aspx?albumid=2946&apage=1&asort=6 custom]
+| [http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx04.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx08.jpg content] <br /> [http://www.sector70.com/forum/photo.aspx?albumid=2946&apage=1&asort=6 custom] <br /> Designed by Shinji Aramaki
 |-
 | 
 | 
@@ -1244,7 +1244,7 @@
 | Ransack
 | Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/vadam.jpg Beet-Vadam]
 | ... / FP [http://kumastyledesigns.com/?p=1822 CA-08] Plunder
-| [http://www.sector70.com/forum/photo.aspx?albumid=2945&apage=1&asort=6 custom]
+| [http://www.sector70.com/forum/photo.aspx?albumid=2945&apage=1&asort=6 custom] <br /> Designed by Shinji Aramaki
 |-
 | 
 | 
@@ -1252,9 +1252,9 @@
 | 
 |-
 | Venom
-| Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/zegunaattacker.jpg Beet-Zaguna]
+| Beetras [http://toyboxdx.com/datafiles/data/takatoku2/images/beetras/zegunaattacker.jpg Beet-Zeguna]
 | ... / 
-| [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture3305-beetras.html image]
+| [http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx06.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx37.jpg content] <br /> Designed by Shinji Aramaki
 |-
 | 
 | 
@@ -1264,7 +1264,37 @@
 | ...
 | Beetras [http://diaclone.net/gattaioh/beet/pap/papi01.jpg Beet-Papil]
 | ...
-|
+| alt-mode : Ladybird
+|-
+| 
+| 
+| 
+| 
+|-
+| ...
+| Beetras 
+| ...
+| alt-mode : Hornet <br /> Designed by Shinji Aramaki
+|-
+| 
+| 
+| 
+| 
+|-
+| ...
+| Beetras 
+| ...
+| alt-mode : Spider <br /> Designed by Shinji Aramaki
+|-
+| 
+| 
+| 
+| 
+|-
+| ...
+| Beetras 
+| ...
+| alt-mode : Dragonfly <br /> Designed by Shinji Aramaki
 |-
 | 
 | 
@@ -1292,8 +1322,8 @@
 |-
 | '''Omega Supreme'''
 | Toybox Mechabot-1
-| Energon '''Omega Supreme''' + [http://www.maketoys.jp/MCB-001.html MT MCB-001]
-| [http://1501bc.com/pretf/mechabot.html 1501bc] / Junichi Ishikawa / [http://www.flickr.com/photos/28716664@N03/3495258885/in/set-72157608029865005/ box] <br /> [http://www.tfw2005.com/boards/radicons-customs/311462-my-destiny-ocean-stars-masterpiece-omega-supreme-uuser.html uuser's]
+| Energon '''[http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx35.jpg Omega] [http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx36.jpg Supreme]''' + [http://www.maketoys.jp/MCB-001.html MT MCB-001]
+| [http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx02.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx33.jpg content] / designed by Junichi Ishikawa <br /> [http://www.tfw2005.com/boards/radicons-customs/311462-my-destiny-ocean-stars-masterpiece-omega-supreme-uuser.html uuser's]
 |-
 | 
 | 

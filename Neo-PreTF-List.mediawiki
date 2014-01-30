@@ -992,7 +992,7 @@
 | 
 |-
 | '''Skydive'''
-| General Dynamics F-16 Fighting Falcon : BLUE
+| General Dynamics F-16A Fighting Falcon : GRAY
 | TFC Uranos : F-16 Falcon
 |
 |-
@@ -1073,7 +1073,7 @@
 |-
 | Onslaught
 | Mobile Anti-aircraft Truck : BLUE
-| ... / Warbotron WB01-05
+| TFC ... : ...
 | [http://www.seibertron.com/transformers/toys/g1-1986/onslaught/1280/2/23/ 3rd] "Ramp Mode" connects to Metroplex
 |-
 | 
@@ -1083,7 +1083,7 @@
 |-
 | Brawl
 | Leopard 1 Tank : GREEN
-| ... / Warbotron WB01-03
+| TFC ... : ...
 |
 |-
 | 
@@ -1093,7 +1093,7 @@
 |-
 | Blast Off
 | Space Shuttle : BLACK
-| ... / Warbotron WB01-02
+| TFC ... : ...
 |
 |-
 | 
@@ -1103,7 +1103,7 @@
 |-
 | Swindle
 | FMC XR311 Infantry Support : TAN
-| ... / Warbotron WB01-01
+| TFC ... : ...
 |
 |-
 | 
@@ -1113,7 +1113,7 @@
 |-
 | Vortex
 | SH-2G Super Seasprite Heli : BLACK
-| ... / Warbotron WB01-04
+| TFC ... : ...
 |
 |-
 |
@@ -1128,7 +1128,7 @@
 |-
 | Hot Spot
 | Fuso Fire Truck : BLUE
-| TFC Prometheus - ...
+| TFC Prometheus : ...
 | [http://www.tfw2005.com/resources/attach/1/hotspot-1_1191931210.jpg 3rd] "Repair Mode" connects to Metroplex
 |-
 | 
@@ -1138,7 +1138,7 @@
 |-
 | Streetwise
 | Nissan 300ZX Turbo : PATROL
-| TFC Prometheus - Gumball
+| TFC Prometheus : Gumball
 |
 |-
 | 
@@ -1148,7 +1148,7 @@
 |-
 | Blades
 | Bell UH-1V Iroquois : FIRE
-| TFC Prometheus - ...
+| TFC Prometheus : ...
 |
 |-
 | 
@@ -1158,7 +1158,7 @@
 |-
 | Groove
 | Bike : PATROL
-| TFC Prometheus - ...
+| TFC Prometheus : ...
 |
 |-
 | 
@@ -1168,7 +1168,7 @@
 |-
 | First Aid
 | Toyota Town Ace : AMBULANCE
-| TFC Prometheus - ...
+| TFC Prometheus : ...
 |
 |-
 | 
@@ -1198,7 +1198,7 @@
 |-
 | '''Roadbuster'''
 | [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] 1/55 Mugen Calibur [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155calibur.jpg VV-54] AR
-| Generations Roadbuster (Voyager, 2014) / FP WB-004
+| FP WB-004 Revolver / Generations Roadbuster (Voyager, 2014)
 | Driver: Masato Mugen / Variable Vehicle
 |-
 | 

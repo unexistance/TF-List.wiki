@@ -961,7 +961,7 @@
 |
 |
 |-
-| Silverbolt
+| '''Silverbolt'''
 | Concorde SST : WHITE
 | TFC Uranos : SR-71 Blackbird + X-45 Phantom Ray
 | [http://www.seibertron.com/transformers/toys/g1-1986/silverbolt/1286/2/20/ 3rd] "Launching Ramp" mode connects to Metroplex
@@ -971,7 +971,7 @@
 | 
 | 
 |-
-| Air Raid
+| '''Air Raid'''
 | McDonnell Douglas F-15 Eagle : BLACK
 | TFC Uranos : F-15 Eagle
 |
@@ -981,7 +981,7 @@
 | 
 | 
 |-
-| Fireflight
+| '''Fireflight'''
 | McDonnell Douglas F-4B Phantom II : RED
 | TFC Uranos : F4 Phantom
 |
@@ -991,7 +991,7 @@
 | 
 | 
 |-
-| Skydive
+| '''Skydive'''
 | General Dynamics F-16 Fighting Falcon : BLUE
 | TFC Uranos : F-16 Falcon
 |
@@ -1001,7 +1001,7 @@
 | 
 | 
 |-
-| Slingshot
+| '''Slingshot'''
 | McDonnell Douglas AV-8B Harrier II VTOL : WHITE
 | TFC Uranos : AV-88 Harrier II
 |

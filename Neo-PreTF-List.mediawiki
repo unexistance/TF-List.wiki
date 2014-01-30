@@ -1189,7 +1189,7 @@
 | Jetfire
 | Macross 1/55 Super Valkyrie VF-1S : RED
 | Macross 1/60 VF-1S Hikaru
-| [http://www.angelfire.com/ny5/reminator2/images/others/supervf1s/vf-1sjetfire.jpg diff] / Driver: Hikaru Ichijyo / Variable Fighter
+| Variable Fighter Driver: Hikaru Ichijyo <br /> [http://www.angelfire.com/ny5/reminator2/images/others/supervf1s/vf-1sjetfire.jpg diff]
 |-
 | 
 | 
@@ -1199,7 +1199,7 @@
 | '''Roadbuster'''
 | [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] 1/55 Mugen Calibur [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155calibur.jpg VV-54] AR
 | FP WB-004 Revolver / Generations Roadbuster (Voyager, 2014)
-| Driver: Masato Mugen / Variable Vehicle
+| Variable Vehicle Driver: Masato Mugen
 |-
 | 
 | 
@@ -1209,7 +1209,7 @@
 | Whirl
 | [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] 1/55 Oberon Gazzette [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155gazette.jpg VH-64] [http://www.munnen.nl/transformers/ovelon_gazette.htm MR]
 | Generations Whirl (Voyager, 2014)
-| [http://www.flickr.com/photos/kelvin255/9226821659/ vh-64 box] / [http://www.flickr.com/photos/kelvin255/9226822193/ vh-64 content] / Driver: Louise Oberon / Variable Helicopter
+| Variable Helicopter Driver: Louise Oberon <br /> [http://www.flickr.com/photos/kelvin255/9226821659/ vh-64 box] / [http://www.flickr.com/photos/kelvin255/9226822193/ vh-64 content]
 |-
 | 
 | 

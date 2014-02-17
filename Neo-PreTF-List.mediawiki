@@ -1196,9 +1196,9 @@
 | 
 | 
 |-
-| '''Roadbuster'''
+| Roadbuster
 | [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] 1/55 Mugen Calibur [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155calibur.jpg VV-54] AR
-| FP WB-004 Revolver / Generations Roadbuster (Voyager, 2014)
+| Generations Roadbuster (Voyager, 2014)
 | Variable Vehicle Driver: Masato Mugen
 |-
 | 

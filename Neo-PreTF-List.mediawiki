@@ -1,11 +1,13 @@
 {|
 
 !colspan="4"| 1983 Micro Change
+
 |-
-| G1 Name
-| Micro Change Name
-| Neo-Micro Change
-| Notes
+! G1 Name
+! Micro Change Name
+! Neo-Micro Change
+! Notes
+
 |-
 | '''Frenzy'''
 | MC-01 Micross : BLUE
@@ -672,11 +674,6 @@
 | Masterpiece MP-... / ...
 | Liftback-Car
 |-
-| 
-| 
-| 
-| 
-|-
 |
 |
 |
@@ -726,11 +723,6 @@
 | Dinosaur Robo 5 : Pteranodon
 | FT-...
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother6.jpg content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
-|-
-| 
-| 
-| 
-| 
 |-
 |
 |
@@ -790,11 +782,6 @@
 | Kaen
 | Trainbot [http://www.diaclone.net/orid/diatr/d073.html No. 6] DE10 diesel locomotive : RED/GREY
 | Masterpiece MP-... / RiD JRX (Multi-pack, 2000)
-|
-|-
-|
-|
-|
 |
 |-
 | 
@@ -862,11 +849,6 @@
 | 
 | 
 |-
-|
-|
-|
-|
-|-
 | Starscream
 | JetRobo MD F-15 Eagle : Fighter Jet
 | Masterpiece MP-11 Starscream (2012)
@@ -906,11 +888,6 @@
 | Waruder Insecter Robo [http://tfsource.com/blog/wp-content/uploads/2011/10/xother19.jpg Lamellicorns]
 | Masterpiece MP-... / FP CA-04 '''Stormbomb'''
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-diaclone-classic-series-pre-car-robo-picture5745-waruder-insecter-robo-giftset-3-box-set.html image]
-|-
-| 
-| 
-| 
-| 
 |-
 |
 |
@@ -1294,6 +1271,7 @@
 ! Pre-G1
 ! Neo-G1
 ! Notes
+
 |-
 | '''Shockwave'''
 | [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture1101-toyco-astro-magnum.html Toy Co] 4 Changeable Astro Magnum : GRAY

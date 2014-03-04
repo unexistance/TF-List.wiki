@@ -3,11 +3,21 @@
 !colspan="4"| 1983 Micro Change
 
 |-
-! G1 Name
+! Name
 ! Micro Change Name
 ! Neo-Micro Change
 ! Notes
 
+|-
+| Saram Cadmus
+| M-011 Saram
+| 
+| [http://www.microforever.com/M011saram.htm M-011 Saram] <br /> Leader of Micro Change Corp, 11th MICROMAN to arrive, bringing the MICROM-2000 supercomputer
+|-
+| 
+| 
+| 
+| 
 |-
 | '''Frenzy'''
 | MC-01 Micross : BLUE

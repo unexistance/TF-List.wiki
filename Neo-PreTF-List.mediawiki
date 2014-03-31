@@ -66,17 +66,17 @@
 |-
 | Cliffjumper
 | MC-04 Porsche 924 Turbo : RED
-| Masterpiece MP-... / Cubex OTS-... / ...
+| ... / Cubex OTS-...
 | Sports Car / [http://en.wikipedia.org/wiki/File:1977-1982_Porsche_924_coupe_%282011-04-28%29_01.jpg alt-mode]
 |-
 | [http://tfwiki.net/wiki/Carrera_(G1) Carrera]
 | MC-04 Porsche 924 Turbo : BLUE
-| Masterpiece MP-... / Cubex OTS-... / ...
+| ... / Cubex OTS-...
 | Sports Car / [http://en.wikipedia.org/wiki/File:1977-1982_Porsche_924_coupe_%282011-04-28%29_01.jpg alt-mode] / [http://www.tfw2005.com/boards/radicons-customs/607739-cliffjumper-porsche-924-turbo-5.html#post8212976 MrWheelJack's]
 |-
 | Hubcap
 | MC-04 Porsche 924 Turbo : YELLOW
-| Masterpiece MP-... / Cubex OTS-... / ...
+| ... / Cubex OTS-...
 | Sports Car / [http://en.wikipedia.org/wiki/File:1977-1982_Porsche_924_coupe_%282011-04-28%29_01.jpg alt-mode]
 |-
 | 
@@ -86,17 +86,17 @@
 |-
 | Cliffbee
 | MC-04 Mazda 1500XG : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini2.jpg RED]
-| Masterpiece MP-... / Cubex OTS-... / ...
+| ... / Cubex OTS-...
 | Boxy Compact Car / [http://en.wikipedia.org/wiki/File:Mazda_Familia_502.JPG alt-mode] / [http://www.tf-1.com/articles/pretf/redbumper_template.html tf-1]
 |-
 | Bumblejumper
 | MC-04 Mazda 1500XG : BLUE
-| Masterpiece MP-... / Cubex OTS-... / ...
+| ... / Cubex OTS-...
 | Boxy Compact Car
 |-
 | Bumper
 | MC-04 Mazda 1500XG : [http://www.cliffbee.com/reviews/bj.php YELLOW]
-| Masterpiece MP-... / Cubex OTS-... / ...
+| ... / Cubex OTS-...
 | Boxy Compact Car
 |-
 | 
@@ -106,17 +106,17 @@
 |-
 | [http://tfwiki.net/wiki/Volks Volks]
 | MC-04 VW Beetle : RED
-| Masterpiece MP-21...
+| ... / Cubex OTS-...
 | Curvy Compact Car
 |-
 | Glyph
 | MC-04 VW Beetle : [http://tfsource.com/blog/wp-content/uploads/2011/08/xmini15.jpg BLUE]
-| Masterpiece MP-21...
+| ... / Cubex OTS-...
 | Curvy Compact Car
 |-
 | Bumblebee
 | MC-04 VW Beetle : YELLOW
-| Masterpiece MP-21 Bumble
+| ... / Cubex OTS-...
 | Curvy Compact Car
 |-
 | 
@@ -124,14 +124,14 @@
 | 
 | 
 |-
-| '''Gears'''
+| Gears
 | MC-04 4WD Off-road : BLUE
-| Masterpiece MP-... / Cubex OTS-... / Prime AM-12 War '''Breakdown''' (Voyager, 2012)
+| ... / Cubex OTS-... / Prime AM-12 War '''Breakdown''' (Voyager, 2012)
 | [http://www.flickr.com/photos/28716664@N03/3289903670/in/set-72157608029865005/ mc-04 car04 content]
 |-
-| '''Swerve'''
+| Swerve
 | MC-04 4WD Off-road : RED
-| Masterpiece MP-... / Cubex OTS-... / Generations '''Swerve''' (Deluxe, 2012)
+| ... / Cubex OTS-... / Generations '''Swerve''' (Deluxe, 2012)
 | 
 |-
 | 
@@ -141,7 +141,7 @@
 |-
 | '''Brawn'''
 | MC-04 Land Rover Defender : [http://www.ntfa.net/forums/lofiversion/index.php?t4529.html GREEN]
-| Masterpiece MP-... / Cubex OTS-... / [http://www.cliffbee.com/reviews/rotfbrawn.php ROTF] '''Brawn''' (Deluxe, 2010)
+| ... / Cubex OTS-... / [http://www.cliffbee.com/reviews/rotfbrawn.php ROTF] '''Brawn''' (Deluxe, 2010)
 | [http://www.flickr.com/photos/28716664@N03/3289912352/in/set-72157608029865005/ mc-04 car05 box] / [http://www.flickr.com/photos/28716664@N03/3289091933/in/set-72157608029865005/ mc-04 car05 content]
 |-
 | 
@@ -151,12 +151,12 @@
 |-
 | Windcharger
 | MC-04 Firebird TransAm : RED
-| Masterpiece MP-... / Cubex OTS-...
+| ... / Cubex OTS-...
 | Muscle Car
 |-
 | Tailgate
 | MC-04 Firebird TransAm : WHITE
-| Masterpiece MP-... / Cubex OTS-...
+| ... / Cubex OTS-...
 | Muscle Car / [http://www.tfw2005.com/boards/radicons-customs/603358-ark-crew-tailgate.html unicron9's]
 |-
 | 
@@ -166,7 +166,7 @@
 |-
 | '''Huffer'''
 | MC-04 COE Semi-Truck : ORANGE
-| Masterpiece MP-... / Cubex OTS-01 Huff / X-Transbots '''Krank'''
+| Cubex OTS-01 Huff / X-Transbots '''Krank'''
 | [http://www.flickr.com/photos/28716664@N03/3047178990/in/set-72157608029865005/ mc-04 box] <br /> [http://www.tfw2005.com/boards/radicons-customs/476397-dotm-huffer.html solrac333's] / [http://www.tfw2005.com/boards/radicons-customs/282294-custom-classics-mp-g1-huffer.html payton's]
 |-
 | 
@@ -176,7 +176,7 @@
 |-
 | '''Reflector'''
 | MC-05 MICROX
-| Masterpiece MP-... / PerfectEffect PE-12 AFX Assault Force X / PerfectEffect '''PE-11''' Scouting Force X
+| FT-xx / PerfectEffect '''PE-11''' Scouting Force X
 | MicroWinder + MicroFinder + MicroShutter <br /> [http://angrycanadiandecepticon.blogspot.com/2014/01/camera-robo-mc-05-microx-c1983-micro.html mc-05 box / mc-05 content]
 |-
 | 
@@ -321,12 +321,12 @@
 |-
 | Twincast
 | MC-21 AM Radio : BLUE
-| Masterpiece MP-... / ...
+| FT-...
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-microman-microchange-picture5760-mc-21-micro-change-radio-robot-temporary-display.html mc-21 bot-mode]
 |-
 | '''Blaster'''
 | MC-21 AM Radio : RED
-| Masterpiece MP-... / Device Label '''Broad Blast''' (2010)
+| FT-... / Device Label '''Broad Blast''' (2010)
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-microman-microchange-picture5760-mc-21-micro-change-radio-robot-temporary-display.html mc-21 bot-mode]
 |-
 | 

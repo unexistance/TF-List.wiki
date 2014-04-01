@@ -876,7 +876,7 @@
 |-
 | [http://tfwiki.net/wiki/Zaptrap Zaptrap]
 | Waruder Insecter Robo [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin037.jpg Beetle]
-| Masterpiece MP-... / FP CA-03 '''Thundershred'''
+| Masterpiece MP-... / ...
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-diaclone-classic-series-pre-car-robo-picture5745-waruder-insecter-robo-giftset-3-box-set.html image]
 |-
 | 
@@ -886,7 +886,7 @@
 |-
 | [http://tfwiki.net/wiki/Shothole Shothole]
 | Waruder Insecter Robo [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin037.jpg Grasshopper]
-| Masterpiece MP-... / FP CA-05 '''Backfiery'''
+| Masterpiece MP-... / ...
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-diaclone-classic-series-pre-car-robo-picture5745-waruder-insecter-robo-giftset-3-box-set.html image]
 |-
 | 
@@ -896,7 +896,7 @@
 |-
 | [http://tfwiki.net/wiki/Salvo Salvo]
 | Waruder Insecter Robo [http://tfsource.com/blog/wp-content/uploads/2011/10/xother19.jpg Lamellicorns]
-| Masterpiece MP-... / FP CA-04 '''Stormbomb'''
+| Masterpiece MP-... / ...
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-diaclone-classic-series-pre-car-robo-picture5745-waruder-insecter-robo-giftset-3-box-set.html image]
 |-
 |
@@ -1178,9 +1178,9 @@
 | 
 | 
 |-
-| Whirl
+| '''Whirl'''
 | [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] 1/55 Oberon Gazzette [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155gazette.jpg VH-64] [http://www.munnen.nl/transformers/ovelon_gazette.htm MR]
-| Generations Whirl (Voyager, 2014)
+| Generations '''Whirl''' (Voyager, 2014)
 | Variable Helicopter Driver: Louise Oberon <br /> [http://www.flickr.com/photos/kelvin255/9226821659/ vh-64 box] / [http://www.flickr.com/photos/kelvin255/9226822193/ vh-64 content]
 |-
 | 

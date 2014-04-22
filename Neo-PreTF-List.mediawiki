@@ -311,7 +311,7 @@
 |-
 | '''Magnificus'''
 | MC-20 Microscope : [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5591-mc-20-micro-scope-final-display.html BLACK]
-| Masterpiece MP-... / Transformers '''Perceptor''' (Deluxe, 2011)
+| FT-... / Masterpiece MP-... / Transformers '''Perceptor''' (Deluxe, 2011)
 | [http://angrycanadiandecepticon.blogspot.com/2013/12/mc-20-micro-scope-aka-micro-change.html mc-20 box / content] / [http://www.microforever.com/2004KMSP02.htm Ga'mede]
 |-
 | 
@@ -324,7 +324,7 @@
 | FT-...
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-microman-microchange-picture5760-mc-21-micro-change-radio-robot-temporary-display.html mc-21 bot-mode]
 |-
-| '''Blaster'''
+| Blaster
 | MC-21 AM Radio : RED
 | FT-... / Device Label '''Broad Blast''' (2010)
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-microman-microchange-picture5760-mc-21-micro-change-radio-robot-temporary-display.html mc-21 bot-mode]
@@ -391,7 +391,7 @@
 |-
 | '''Ironhide'''
 | Car-02 Onebox Cherry Vanette : [http://www.toyarchive.com/Diaclone/Diakron/DK2.html BLACK]
-| Masterpiece MP-... / iGear PP03... / ROTF Recon '''Ironhide''' (Voyager, 2009)
+| Masterpiece MP-... / iGear PP03B / ROTF Recon '''Ironhide''' (Voyager, 2009)
 | [http://www.flickr.com/photos/28716664@N03/3293321698/in/set-72157608029865005/ base-mode]
 |-
 | 
@@ -526,7 +526,7 @@
 |-
 | '''Hound'''
 | Car-12 J59 Jeep : GREEN
-| Masterpiece MP-... / Universe Autobot '''Hound''' (Deluxe, 2008)
+| Masterpiece MP-... / United Autobot '''Hound''' (Deluxe, 2008)
 | Model : Astron 2000 J59 <br /> [http://diaclone.net/orid/dia047/index.html diaclone.net] [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia43.jpg content] [http://www.flickr.com/photos/76247850@N07/6849688272/in/photostream/lightbox/ box]
 |-
 | 
@@ -616,7 +616,7 @@
 |-
 | [http://tfwiki.net/wiki/Clamp_Down Clamp Down]
 | Car-19 New Countach LP500S : [http://www.tf-1.com/articles/pretf/policeswipe_template.html Police]
-| Masterpiece MP-12 ...
+| Masterpiece MP-12 ... / KO MP-14 repaint
 | Sideswipe : PATROL / [http://www.tfw2005.com/boards/radicons-customs/957361-masterpiece-clampdown.html bluemeanie's] / [http://www.tfw2005.com/boards/radicons-customs/972937-masterpiece-clampdown.html Jarrod's]
 |-
 | 
@@ -646,12 +646,12 @@
 |-
 | Ultra Magnus
 | Powered Convoy Car-Carrier + [http://www.autorobot.it/toys/index.php?source=PreTransformers%2FPreTransformers%20-%20Diaclone%2FCamion%20Convoy%20Portauto%2F02.JPG&size=original PoweredBuggy]
-| Masterpiece MP-22 Ultra Magnus
+| ... / Masterpiece MP-22 Ultra Magnus
 | note : Grey Trailer-bed / [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg Joustra box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg PC content] / [http://www.angelfire.com/ny5/reminator3/HTML/magnustoyrev/magnusg1.htm remi's]
 |-
 | Delta Magnus
 | Powered Convoy DX + PoweredBuggy + Car-15 BLACK + Car-16 RED
-| Masterpiece MP-22PC / '''Nightwatch''' Optimus Prime (Leader, UK 2007) + [http://www.marksprojects.com/trailermp2.htm Trailer]
+| ... / '''Nightwatch''' Optimus Prime (Leader, UK 2007) + [http://www.marksprojects.com/trailermp2.htm Trailer]
 | note : Chrome Trailer-bed / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia9.jpg PCDX box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia10.jpg PCDX content] [http://www.flickr.com/photos/28716664@N03/2965404179/in/set-72157608029865005/lightbox/ PCDX bot-mode] / [http://1501bc.com/pretf/pictures/dia_powered_convoy.jpg PCDX catalog]
 |-
 |
@@ -721,7 +721,7 @@
 |-
 | Snarl
 | Dinosaur Robo 4 :  Stegosaurus
-| FT-...
+| FT-06
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother7.jpg content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 | 
@@ -731,7 +731,7 @@
 |-
 | Swoop
 | Dinosaur Robo 5 : Pteranodon
-| FT-...
+| FT-05 Soar
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother6.jpg content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 |
@@ -741,7 +741,7 @@
 |-
 | Shōki
 | [http://www.tfw2005.com/boards/members/omnibus-prime-41977-albums-teh-omnibus-collection-picture743-diaclone-trainbots.jpg Trainbot] [http://www.diaclone.net/orid/diatr/d068.html No. 1] Type 0 Shinkansen : WHITE/BLUE
-| Masterpiece MP-... / RiD JRX (Multi-pack, 2000)
+| FT-... / RiD JRX (Multi-pack, 2000)
 |
 |-
 | 
@@ -751,7 +751,7 @@
 |-
 | Getsuei
 | Trainbot [http://www.diaclone.net/orid/diatr/d069.html No. 2] EF65-1000 Electric Locomotive : BLUE/YELLOW
-| Masterpiece MP-... / RiD JRX (Multi-pack, 2000)
+| FT-... / RiD JRX (Multi-pack, 2000)
 |
 |-
 | 
@@ -761,7 +761,7 @@
 |-
 | Yukikaze
 | Trainbot [http://www.diaclone.net/orid/diatr/d070.html No. 3] 200 Series Shinkansen : WHITE/BLUE
-| Masterpiece MP-... / RiD JRX (Multi-pack, 2000)
+| FT-... / RiD JRX (Multi-pack, 2000)
 |
 |-
 | 
@@ -771,7 +771,7 @@
 |-
 | Suiken
 | Trainbot [http://www.diaclone.net/orid/diatr/d071.html No. 4] Tokai-type 153 Express locomotive : RED/GREEN
-| Masterpiece MP-... / RiD JRX (Multi-pack, 2000)
+| FT-... / RiD JRX (Multi-pack, 2000)
 |
 |-
 | 
@@ -781,7 +781,7 @@
 |-
 | Seizan
 | Trainbot [http://www.diaclone.net/orid/diatr/d072.html No. 5] 485 Series Limited Express Electric Locomotive : YELLOW/RED
-| Masterpiece MP-... / RiD JRX (Multi-pack, 2000)
+| FT-... / RiD JRX (Multi-pack, 2000)
 |
 |-
 | 
@@ -791,7 +791,7 @@
 |-
 | Kaen
 | Trainbot [http://www.diaclone.net/orid/diatr/d073.html No. 6] DE10 diesel locomotive : RED/GREY
-| Masterpiece MP-... / RiD JRX (Multi-pack, 2000)
+| FT-... / RiD JRX (Multi-pack, 2000)
 |
 |-
 | 
@@ -801,7 +801,7 @@
 |-
 | '''Bonecrusher'''
 | Construction Robo No. 1 Bulldozer : YELLOW
-| '''TFC-05''' Neckbreaker
+| ... / '''TFC-05''' Neckbreaker
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother1.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-
 | 
@@ -811,7 +811,7 @@
 |-
 | '''Scavenger'''
 | Construction Robo No. 2 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA032 Power Shovel] : YELLOW
-| '''TFC-01''' Exgraver
+| ... / '''TFC-01''' Exgraver
 | [http://www.tfw2005.com/boards/members/shakira-70141-albums-diaclone-s-picture1092-diaclone-devastator-minty.jpg box] / [http://www.tfw2005.com/boards/members/shakira-70141-albums-diaclone-s-picture1112-diaclone-devastator-foam.jpg content]
 |-
 | 
@@ -821,7 +821,7 @@
 |-
 | '''Scrapper'''
 | Construction Robo No. 3 [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA005a Tractor Shovel] : YELLOW
-| '''TFC-03''' Structor
+| ... / '''TFC-03''' Structor
 | [http://home.earthlink.net/~dmalderman/ymc/coolstuff/gfx/devastator/MIBDiacloneDev.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-
 | 
@@ -831,7 +831,7 @@
 |-
 | '''Hook'''
 | Construction Robo No.4 Truck Crane : ORANGE
-| '''TFC-04''' Dr. Crank
+| ... / '''TFC-04''' Dr. Crank
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother1.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-
 | 
@@ -841,7 +841,7 @@
 |-
 | '''Long Haul'''
 | Construction Robo No. 5 Dump Truck : RED
-| '''TFC-02''' Heavy Labor
+| ... / '''TFC-02''' Heavy Labor
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother1.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-
 | 
@@ -851,7 +851,7 @@
 |-
 | '''Mixmaster'''
 | Construction Robo No. 6 Concrete Mixer : ORANGE
-| '''TFC-06''' Madblender
+| ... / '''TFC-06''' Madblender
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother1.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother2.jpg content]
 |-
 | 
@@ -1160,7 +1160,7 @@
 |-
 | Jetfire
 | Macross 1/55 Super Valkyrie VF-1S : RED
-| Macross 1/60 VF-1S Hikaru / Generations Jetfire (Leader, 2014)
+| Macross 1/55 VF-1S Hikaru / Generations Jetfire (Leader, 2014)
 | Variable Fighter Driver: Hikaru Ichijyo <br /> [http://www.angelfire.com/ny5/reminator2/images/others/supervf1s/vf-1sjetfire.jpg diff]
 |-
 | 
@@ -1295,7 +1295,7 @@
 |-
 | '''Omega Supreme'''
 | Toybox Mechabot-1
-| Energon '''[http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx35.jpg Omega] [http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx36.jpg Supreme]''' + [http://www.maketoys.jp/MCB-001.html MT MCB-001]
+| ... / Energon '''[http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx35.jpg Omega] [http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx36.jpg Supreme]''' + [http://www.maketoys.jp/MCB-001.html MT MCB-001]
 | [http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx02.jpg box] / [http://tfsource.com/blog/wp-content/uploads/2013/12/xpdx33.jpg content] / designed by Junichi Ishikawa <br /> [http://www.tfw2005.com/boards/radicons-customs/311462-my-destiny-ocean-stars-masterpiece-omega-supreme-uuser.html uuser's]
 |-
 | 

@@ -995,7 +995,7 @@
 |-
 | Motormaster
 | Kenworth K100 Aerodyne : BLACK
-| ...
+| TFC ... : ...
 | [http://www.seibertron.com/transformers/toys/g1-1986/motormaster/235/2/24/ 3rd] "Repair Mode" connects to Metroplex
 |-
 | 
@@ -1005,7 +1005,7 @@
 |-
 | Drag Strip
 | Tyrrell P34 : YELLOW
-| ...
+| TFC ... : ...
 |
 |-
 | 
@@ -1015,7 +1015,7 @@
 |-
 | Dead End
 | Porsche 928 GT : Maroon
-| ...
+| TFC ... : ...
 |
 |-
 | 
@@ -1025,7 +1025,7 @@
 |-
 | Wildrider
 | Ferrari 308 GTB : BLACK
-| ...
+| TFC ... : ...
 |
 |-
 | 
@@ -1035,7 +1035,7 @@
 |-
 | Breakdown
 | Lamborghini Countach : WHITE
-| ...
+| TFC ... : ...
 |
 |-
 | 

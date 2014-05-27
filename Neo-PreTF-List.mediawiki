@@ -721,7 +721,7 @@
 |-
 | Snarl
 | Dinosaur Robo 4 :  Stegosaurus
-| FT-06
+| FT-06 Sever
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother7.jpg content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
 | 

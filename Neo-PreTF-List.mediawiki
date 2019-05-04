@@ -5,7 +5,7 @@
 |-
 ! Name
 ! Micro Change Name
-! 1:32 scale <br /> 1:60 scale
+! Masterpiece : 1/32 bot-mode <br /> Mainline : 1/60
 ! Notes
 
 |-
@@ -21,17 +21,17 @@
 |-
 | '''Frenzy'''
 | MC-01 Micross : BLUE
-| 2013 Masterpiece MP-16 '''Frenzy''' <br /> Mainline : ...
+| Masterpiece : 2013 MP-16 '''Frenzy''' <br /> Mainline : ...
 | [http://www.flickr.com/photos/28716664@N03/3289929002/in/set-72157608029865005/ mc-01 box]
 |-
 | [http://tfwiki.net/wiki/Enemy_(G1) Enemy]
 | MC-01 Micross : RED+BLUE
-| 2017 Masterpiece MP-16E Enemy <br /> Mainline : ...
+| Masterpiece : 2017 MP-16E Enemy <br /> Mainline : ...
 | 
 |-
 | Rumble
 | MC-01 Micross : RED
-| 2013 Masterpiece MP-15 '''Rumble''' <br /> Mainline : ...
+| Masterpiece : 2013 MP-15 '''Rumble''' <br /> Mainline : ...
 | 
 |-
 | 
@@ -41,12 +41,12 @@
 |-
 | Ravage
 | MC-02 Jaguar : BLACK
-| 2013 Masterpiece MP-15 Ravage <br /> Mainline : ...
+| Masterpiece : 2013 MP-15 Ravage <br /> Mainline : ...
 | [http://www.flickr.com/photos/28716664@N03/3289110233/in/set-72157608029865005/ mc-02 box]
 |-
 | Howlback
 | MC-02 Jaguar : BLUE
-| 2013 Masterpiece MP-15 Ravage <br /> Mainline : ...
+| Masterpiece : 2013 MP-15 Ravage <br /> Mainline : ...
 | [http://farm6.static.flickr.com/5156/5889573113_d02be37b59_b.jpg mc-02 box] / C-69
 |-
 | 
@@ -56,12 +56,12 @@
 |-
 | Laserbeak
 | MC-03 Condor : BLACK
-| 2013 Masterpiece MP-13 Condor <br /> Mainline : 2019 Siege '''Laserbeak'''
+| Masterpiece : 2013 MP-13 Condor <br /> Mainline : 2019 Siege '''Laserbeak'''
 |
 |-
 | Garboil
 | MC-03 Condor : BLUE
-| 2013 Masterpiece MP-13 Condor <br /> Mainline : 2019 Siege '''Laserbeak'''
+| Masterpiece : 2013 MP-13 Condor <br /> Mainline : 2019 Siege '''Laserbeak'''
 | [http://1501bc.com/pretf/pictures/blue_MC03_box.jpg mc-03 box]
 |-
 | 
@@ -169,7 +169,7 @@
 | 
 | 
 |-
-| '''Huffer'''
+| Huffer
 | MC-04 COE Semi-Truck : ORANGE
 | Mainline : ...
 | [http://www.flickr.com/photos/28716664@N03/3047178990/in/set-72157608029865005/ mc-04 box] <br /> [http://www.tfw2005.com/boards/radicons-customs/476397-dotm-huffer.html solrac333's] / [http://www.tfw2005.com/boards/radicons-customs/282294-custom-classics-mp-g1-huffer.html payton's]
@@ -226,7 +226,7 @@
 |-
 | '''Soundwave'''
 | MC-10 Cassette Man + [http://www.microforever.com/images/MC10cassetteman-4.jpg MC-01] [http://www.tfu.info/1984/Decepticon/Rumble/rumble.htm Red]
-| 2013 Masterpiece MP-13 '''Soundwave''' <br /> Mainline : ...
+| Masterpiece : 2013 MP-13 '''Soundwave''' <br /> Mainline : ...
 | [http://www.microforever.com/MC10cassetteman.htm mc-10 box] / [http://www.angelfire.com/ny5/reminator2/images/g1decept/soundwave/CassetteManall.jpg mc-10 content]
 |-
 | 
@@ -235,7 +235,7 @@
 | 
 |-
 | Kiloton
-| [http://3.bp.blogspot.com/_W2kDUOORbWY/SyQ-5EHguYI/AAAAAAAAEFI/hAwY13YoKk8/s1600-h/Magnummicroman+MC11+%285%29.jpg MC-11]] Gun Robo S&W 44 Magnum
+| [http://3.bp.blogspot.com/_W2kDUOORbWY/SyQ-5EHguYI/AAAAAAAAEFI/hAwY13YoKk8/s1600-h/Magnummicroman+MC11+%285%29.jpg MC-11] Gun Robo S&W 44 Magnum
 | ... <br /> Mainline : ...
 | [http://3.bp.blogspot.com/_W2kDUOORbWY/SyRBrpJaS2I/AAAAAAAAEFo/6o7QhSAIdmU/s1600-h/Magnummicroman+MC11+%281%29.jpg mc-11 box] / [http://1.bp.blogspot.com/_W2kDUOORbWY/SyQ-5rnUFNI/AAAAAAAAEFY/oupDpS3DcQs/s1600-h/Magnummicroman+MC11+%283%29.jpg mc-11 content] / Model : S&W Model 29
 |-
@@ -261,7 +261,7 @@
 |-
 | '''Megatron'''
 | [http://tfsource.com/blog/wp-content/uploads/2011/12/xgun21.jpg MC-13] P-38 [http://en.wikipedia.org/wiki/U.N.C.L.E. U.N.C.L.E.] : SILVER
-| ... Masterpiece MP-36 '''Megatron''' <br /> Mainline : ...
+| Masterpiece : 2017 MP-36 '''Megatron''' <br /> Mainline : ...
 | Leg & Hand : RED / [http://www.flickr.com/photos/28716664@N03/2884729969/in/set-72157608029865005/ mc-13 content] / [http://www.flickr.com/photos/28716664@N03/2884729213/in/set-72157608029865005/ mc-13 box]
 |-
 | 
@@ -326,12 +326,12 @@
 |-
 | Twincast
 | MC-21 AM Radio : [https://tfwiki.net/wiki/File:MicroChangeRadiCassRobo.jpg BLUE]
-| ... Masterpiece MP-... / Mainline : ...
+| Masterpiece : ... MP-... / Mainline : ...
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-microman-microchange-picture5760-mc-21-micro-change-radio-robot-temporary-display.html mc-21 bot-mode]
 |-
 | Blaster
 | MC-21 AM Radio : RED
-| ... Masterpiece MP-... / Mainline : 2016 TR Blaster
+| Masterpiece : ... MP-... / Mainline : 2016 TR Blaster
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-microman-microchange-picture5760-mc-21-micro-change-radio-robot-temporary-display.html mc-21 bot-mode]
 |-
 | 
@@ -365,7 +365,7 @@
 
 ! G1 Name
 ! Diaclone Name
-! 1:32 scale <br /> 1:60 scale
+! Masterpiece : 1/32 alt-mode <br /> Mainline : 1/60
 ! Notes
 |-
 
@@ -386,7 +386,7 @@
 |-
 | [http://tfarchive.com/cartoons/bible/#017 Spinout]
 | Car-01 Countach LP500S Super Tuning : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia25.jpg RED]
-| ... Masterpiece MP-... <br /> Mainline : ...
+| Masterpiece : ... MP-... <br /> Mainline : ...
 | from 1978 MicroMan Cosmo Countach / [http://www.flickr.com/photos/28716664@N03/3605402553/in/set-72157608029865005/ car-01 box] / [http://www.flickr.com/photos/28716664@N03/3025979587/in/set-72157608029865005/ car-01 content]
 |-
 | 
@@ -396,7 +396,7 @@
 |-
 | Ironhide
 | Car-02 Onebox Cherry Vanette : [https://tfwiki.net/wiki/File:G1toy_protect_black_ironhide.jpg BLACK]
-| 2016 Masterpiece MP-27 Ironhide <br /> Mainline : 2019 Siege Ironhide
+| Masterpiece : 2016 MP-27 Ironhide <br /> Mainline : 2019 Siege Ironhide
 | [http://www.flickr.com/photos/28716664@N03/3293321698/in/set-72157608029865005/ base-mode] | Black Protect Ironhide
 |-
 | 
@@ -406,7 +406,7 @@
 |-
 | '''Cordon'''
 | Car-03 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2013/06/xeleven04300.jpg PATROL]
-| 2018 Masterpiece MP-42 '''Cordon''' <br /> Mainline : ...
+| Masterpiece : 2018 MP-42 '''Cordon''' <br /> Mainline : ...
 | Sunstreaker : PATROL
 |-
 | 
@@ -416,7 +416,7 @@
 |-
 | '''Ratchet'''
 | Car-04 Onebox : AMBULANCE
-| 2016 Masterpiece MP-30 Ratchet <br /> Mainline : 2012 Prime Ratchet / 2008 '''Animated''' Ratchet
+| Masterpiece : 2016 MP-30 Ratchet <br /> Mainline : 2012 Prime Ratchet / 2008 '''Animated''' Ratchet
 | [http://www.tf-1.com/articles/pretf/joustraamb/jambDia1.jpg car-04 box] / [http://www.tf-1.com/articles/pretf/joustraamb/jambDia2.jpg car-04 content]
 |-
 | 
@@ -426,17 +426,17 @@
 |-
 | Trailbreaker
 | Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLACK]
-| ... Masterpiece MP-...  <br /> Mainline : ...
+| Masterpiece : ... MP-...  <br /> Mainline : ...
 | [http://www.tfw2005.com/boards/radicons-customs/209950-tfu-trailbreaker-completed.html TCrackers']
 |-
-| Trailblazer
+| Trailbreaker_(SG)
 | Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia27.jpg BLUE]
-| ... Masterpiece MP-...  <br /> Mainline : ...
+| Masterpiece : ... MP-...  <br /> Mainline : ...
 | [http://www.tfw2005.com/boards/radicons-customs/299634-cybertron-red-alert-repaint.html formula93's]
 |-
 | Trailcutter
 | Car-05 4WD Hilux : [http://tfsource.com/blog/wp-content/uploads/2011/09/xdia24.jpg YELLOW]
-| ... Masterpiece MP-...  <br /> Mainline : ...
+| Masterpiece : ... MP-...  <br /> Mainline : ...
 | [http://www.tfw2005.com/boards/radicons-customs/397722-classics-trailbreaker-completed.html spoonman's] / [http://www.flickr.com/photos/7834016@N02/sets/72157624002815810/ Wheel_Jack's]
 |-
 | 
@@ -446,12 +446,12 @@
 |-
 | Crosscut
 | Car-06 Honda City-R : [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia45.jpg SILVER]
-| ... Masterpiece MP-...  <br /> Mainline : 2014 Crosscut
+| Masterpiece : ... MP-...  <br /> Mainline : 2014 Crosscut
 | [http://diaclone.net/orid/dia041/index.html diaclone.net] / different head & chest then Car-09
 |-
 | [http://tfwiki.net/wiki/Screech_(Generations) Screech]
 | Car-06 Honda City-R : [http://www.tfw2005.com/boards/groups/diaclone-microchange-pre-tf-group-picture5747-honda-city-r-sticker-sunroof-variants.html RED]
-| ... Masterpiece MP-... <br /> Mainline : ...
+| Masterpiece : ... MP-... <br /> Mainline : ...
 | [http://diaclone.net/orid/dia041/index.html diaclone.net] / different head & chest then Car-09
 |-
 | 
@@ -461,12 +461,12 @@
 |-
 | Bluestreak
 | Car-07 FairladyZ 280Z TBar Roof : BLUE
-| 2015 Masterpiece MP-18B Bluestreak <br /> Mainline : ...
+| Masterpiece : 2015 MP-18B Bluestreak <br /> Mainline : ...
 | [http://diaclone.net/orid/dia042/index.html dia.net] [http://1.bp.blogspot.com/-CeHxsxcth9A/Tc4PqnhGyzI/AAAAAAAAFTA/YYJU2HN5DGU/s1600/P1060858.jpg car-07 box] / [http://www.tfw2005.com/boards/radicons-customs/959684-mp-17-repaint-blustereak-blue-version.html mikesgtrs']
 |-
 | Silverstreak
 | Car-07 FairladyZ 280Z TBar Roof : [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg SILVER]
-| 2013 Masterpiece MP-18 Streak <br /> Mainline : ...
+| Masterpiece : 2013 MP-18 Streak <br /> Mainline : ...
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia34.jpg car-07 box] / [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin019.jpg car-07 content]
 |-
 | 
@@ -474,14 +474,14 @@
 | 
 | 
 |-
-| Winch
+| [https://tfwiki.net/wiki/Lift-Ticket_(Diaclone) Lift-Ticket]
 | Car-08 4WD Hilux Wrecker Type : [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall19.jpg RED]
-| ... Masterpiece MP-... <br /> Mainline : ...
+| Masterpiece : ... MP-... <br /> Mainline : ...
 | [http://www.flickr.com/photos/28716664@N03/3289098039/in/set-72157608029865005/ mc-08 content] / [http://www.flickr.com/photos/28716664@N03/3289097677/in/set-72157608029865005/ mc-08 box] / [http://www.tf-1.com/articles/pretf/redhoist_template.html review]
 |-
-| '''Hoist'''
+| '''Longarm'''
 | Car-08 4WD Hilux Wrecker Type : '''[http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin031.jpg BLUE]'''
-| ... Masterpiece MP-... <br /> Mainline : 2007 TFTM '''Longarm'''
+| Masterpiece : ... MP-... <br /> Mainline : 2007 TFTM '''Longarm'''
 | [http://diaclone.net/orid/dia043/index.html diaclone.net]
 |-
 | 
@@ -491,17 +491,17 @@
 |-
 | '''Skids'''
 | Car-09 City Hyper Turbo : BLUE
-| ... Masterpiece MP-... <br /> Mainline : 2014 '''Skids'''
+| Masterpiece : ... MP-... <br /> Mainline : 2014 '''Skids'''
 | [http://tfsource.com/blog/diaclone-car-robots-part-2/ README] / different head then Car-06
 |-
-| Scion
+| [https://tfwiki.net/wiki/Burn_Out Burn Out]
 | Car-09 City Hyper Turbo : [http://www.mechaworx.com/detailsGallery2.asp?strToyLine_ID=119&Submit=Submit&strImageID=DIA002 BLACK]
-| ... Masterpiece MP-... <br /> Mainline : ...
+| Masterpiece : ... MP-... <br /> Mainline : ...
 | [http://tfsource.com/blog/wp-content/uploads/2012/04/xwords38.jpg car-09 content] / different head then Car-06
 |-
 | Skid-Z
 | Car-09 City Hyper Turbo : RED
-| ... Masterpiece MP-... <br /> Mainline : ...
+| Masterpiece : ... MP-... <br /> Mainline : ...
 | different head then Car-06
 |-
 | 
@@ -521,7 +521,7 @@
 |-
 | '''Smokescreen'''
 | Car-11 FairladyZ [http://www.tf-1.com/articles/pretf/smokesample/smokedia2.jpg Racing]-Type 280ZX Turbo
-| 2013 Masterpiece '''MP-19''' Smokescreen <br /> Mainline : ...
+| Masterpiece : 2013 '''MP-19''' Smokescreen <br /> Mainline : ...
 | Electramotive Racing #83 by Don Devendorf / [http://www.flickr.com/photos/28716664@N03/3275260277/in/set-72157608029865005/ car-11 box]
 |-
 | 
@@ -531,7 +531,7 @@
 |-
 | '''Hound'''
 | Car-12 J59 Jeep : GREEN
-| ... Masterpiece MP-... <br /> Mainline : 2008 '''Hound''' / 2019 '''Siege''' Hound
+| Masterpiece : ... MP-... <br /> Mainline : 2008 '''Hound''' / 2019 '''Siege''' Hound
 | Model : Astron 2000 J59 <br /> [http://diaclone.net/orid/dia047/index.html diaclone.net] [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia43.jpg content] [http://www.flickr.com/photos/76247850@N07/6849688272/in/photostream/lightbox/ box]
 |-
 | 
@@ -541,7 +541,7 @@
 |-
 | '''Prowl'''
 | Car-13 Police Car FairladyZ : PATROL
-| 2013 Masterpiece '''MP-17''' Prowl <br /> Mainline : ...
+| Masterpiece : 2013 '''MP-17''' Prowl <br /> Mainline : ...
 | [http://www.tf-1.com/articles/pretf/joustrapol_template.html dia/joustra]
 |-
 | 
@@ -551,7 +551,7 @@
 |-
 | Jazz
 | Car-14 Porsche 935 Turbo : [http://www.tf-1.com/articles/pretf/joustrapor_template.html RACING]
-| ... Masterpiece MP-... <br /> Mainline : 2011 United Jazz
+| Masterpiece : ... MP-... <br /> Mainline : 2011 United Jazz
 | [http://johndones8.blogspot.com/2011/12/porsche-935-martini.html car-14 alt-mode] / [http://www.tf-1.com/articles/pretf/joustra/DiaPorsche.jpg car-14 content]
 |-
 | 
@@ -561,17 +561,17 @@
 |-
 | '''Sideswipe'''
 | Car-15 Countach LP500S : RED
-| 2012 Masterpiece '''MP-12''' Lambor <br /> Mainline : ...
+| Masterpiece : 2012 '''MP-12''' Lambor <br /> Mainline : ...
 | [http://diaclone.net/orid/dia050/index.html diaclone.net] [http://www.flickr.com/photos/76247850@N07/6995821969/in/photostream/lightbox/ content] <br /> [http://www.tfw2005.com/boards/radicons-customs/720390-diaclone-masterpiece-mp-12-deep-cover.html xaviercal's]
 |-
 | '''Tigertrack'''
 | Car-15 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin026.jpg YELLOW]
-| 2013 Masterpiece '''MP-12T''' Tigertrack <br /> Mainline : ...
+| Masterpiece : 2013 '''MP-12T''' Tigertrack <br /> Mainline : ...
 | [http://tfsource.com/blog/wp-content/uploads/2013/10/xtt16.jpg diff]
 |-
 | Deep Cover
 | Car-15 Countach LP500S : [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg BLACK]
-| ... Masterpiece MP-12 ... <br /> Mainline : ...
+| ... Masterpiece : MP-12... <br /> Mainline : ...
 | Diaclone Set : PCDX <br /> [http://www.tfw2005.com/boards/radicons-customs/972938-masterpiece-deep-cover.html Jarrod's]
 |-
 | 
@@ -581,12 +581,12 @@
 |-
 | '''Mirage'''
 | Car-16 Ligier JS11 F-1 : [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish19.jpg BLUE]
-| ... Masterpiece MP-... / MMC '''PS-01A''' Sphinx <br /> Mainline : ...
+| Masterpiece : ... MP-... / MMC '''PS-01A''' Sphinx <br /> Mainline : ...
 | [http://www.tf-1.com/articles/pretf/joustra/DiaLigier.jpg car-16 content]
 |-
 | '''Ligier'''
 | Car-16 Ligier JS11 F-1 : [http://tfsource.com/blog/wp-content/uploads/2012/01/xorigin016.jpg RED]
-| ... Masterpiece MP-... / MMC '''PS-02''' Liger <br /> Mainline : ...
+| MMC '''PS-02''' Liger <br /> Mainline : ...
 | Diaclone Set : PCDX
 |-
 | 
@@ -596,7 +596,7 @@
 |-
 | '''Optimus Prime'''
 | Car-17 Battle Convoy
-| 2011 Masterpiece '''MP-10''' Convoy + Blue '''Roller''' <br /> Mainline : ...
+| Masterpiece : 2011 '''MP-10''' Convoy + Blue '''Roller''' <br /> Mainline : ...
 | model : Freightliner FL86 COE / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia54.jpg takara box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia53.jpg takara content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign22.jpg joustra box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign23.jpg joustra content]
 |-
 | 
@@ -606,12 +606,12 @@
 |-
 | '''Wheeljack'''
 | Car-18 Lancia Stratos Turbo : Rally
-| 2014 Masterpiece '''MP-20''' Wheeljack <br /> Mainline : 2011 United Wheeljack
+| Masterpiece : 2014 '''MP-20''' Wheeljack <br /> Mainline : 2011 United Wheeljack
 | number : 539
 |-
 | Marlboor / '''Exhaust'''
 | Car-18 Lancia Stratos Turbo : [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia13.jpg Marlboro]
-| 2015 Masterpiece '''MP-23''' Exhaust <br /> Mainline : 2012 Prime '''Wheeljack'''
+| Masterpiece : 2015 '''MP-23''' Exhaust <br /> Mainline : 2012 Prime '''Wheeljack'''
 | number : [http://tfsource.com/blog/wp-content/uploads/2012/10/xpara01.jpg 598] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia14.jpg samurai head] / [http://www.tfw2005.com/boards/radicons-customs/950666-tfp-marlboor.html alphamagnus']
 |-
 | 
@@ -621,7 +621,7 @@
 |-
 | '''[http://tfwiki.net/wiki/Clamp_Down Clamp Down]'''
 | Car-19 New Countach LP500S : [http://www.tf-1.com/articles/pretf/policeswipe_template.html Police]
-| 2015 Masterpiece MP-14C Clampdown <br /> Mainline : ...
+| Masterpiece : 2015 MP-14C Clampdown <br /> Mainline : ...
 | Sideswipe : PATROL / [http://www.tfw2005.com/boards/radicons-customs/957361-masterpiece-clampdown.html bluemeanie's] / [http://www.tfw2005.com/boards/radicons-customs/972937-masterpiece-clampdown.html Jarrod's]
 |-
 | 
@@ -641,7 +641,7 @@
 |-
 | '''Road Rage'''
 | Car-21 Corvette Stingray : [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall16.jpg RED]
-| 2015 Masterpiece MP-26 Road Rage <br /> Mainline : ...
+| Masterpiece : 2015 MP-26 Road Rage / MTRM ... <br /> Mainline : ...
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia5.jpg car-21 box] <br /> Finnish [http://tfsource.com/blog/wp-content/uploads/2012/02/xfinnish24.jpg Black] / TF [http://www.tfw2005.com/boards/radicons-customs/273770-classics-tracks.html Blue]
 |-
 | 
@@ -651,12 +651,12 @@
 |-
 | Delta Magnus
 | Powered Convoy Car-Carrier + [http://www.autorobot.it/toys/index.php?source=PreTransformers%2FPreTransformers%20-%20Diaclone%2FCamion%20Convoy%20Portauto%2F02.JPG&size=original PoweredBuggy]
-| 2016 MP-31 Delta Magnus <br /> Mainline : ...
+| Masterpiece : 2016 MP-31 Delta Magnus <br /> Mainline : ...
 | note : Grey Trailer-bed / [http://tfsource.com/blog/wp-content/uploads/2012/02/xsmall02.jpg Joustra box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xforeign20.jpg PC content] / [http://www.angelfire.com/ny5/reminator3/HTML/magnustoyrev/magnusg1.htm remi's]
 |-
 | Delta Magnus
 | Powered Convoy DX + PoweredBuggy + Car-15 BLACK + Car-16 RED
-| 2016 MP-31 Delta Magnus <br /> Mainline : ...
+| Masterpiece : 2016 MP-31 Delta Magnus <br /> Mainline : ...
 | note : Chrome Trailer-bed / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia9.jpg PCDX box] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xdia10.jpg PCDX content] [http://www.flickr.com/photos/28716664@N03/2965404179/in/set-72157608029865005/lightbox/ PCDX bot-mode] / [http://1501bc.com/pretf/pictures/dia_powered_convoy.jpg PCDX catalog]
 |-
 |
@@ -666,27 +666,17 @@
 |-
 | Camshaft
 | Double Changer No. 1 Savanna RX-7 : [http://tfsource.com/blog/wp-content/uploads/2011/10/xother15.jpg GREY]
-| ... Masterpiece MP-... <br /> Mainline : ...
+| Masterpiece : ... MP-... <br /> Mainline : ...
 | Liftback-Car
-|-
-| 
-| 
-| 
-| 
 |-
 | Overdrive
 | Double Changer No. 2 Ferrari BB : [http://tfsource.com/blog/wp-content/uploads/2011/10/xother24.jpg RED]
-| ... Masterpiece MP-... <br /> Mainline : ...
+| Masterpiece : ... MP-... <br /> Mainline : ...
 | Liftback-Car / [http://www.tf-1.com/articles/pretf/ferraribb_template.html tf-1] 
-|-
-| 
-| 
-| 
-| 
 |-
 | Downshift
 | Double Changer No. 3 Celica XX : WHITE
-| ... Masterpiece MP-... <br /> Mainline : ...
+| Masterpiece : ... MP-... <br /> Mainline : ...
 | Liftback-Car
 |-
 |
@@ -699,40 +689,20 @@
 | '''FT-08''' Grinder <br /> Mainline : ...
 | [http://diaclone.net/orid/diadino/d086.html diaclone.net] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
-| 
-| 
-| 
-| 
-|-
 | '''Slag'''
 | Dinosaur Robo 2 : Triceratops
 | '''FT-04''' Scoria <br /> Mainline : ...
 | / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg dino-2 box]
-|-
-| 
-| 
-| 
-| 
 |-
 | '''Sludge'''
 | Dinosaur Robo 3 : Brontosaurus
 | '''FT-07''' Stomp <br /> Mainline : ...
 | / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
 |-
-| 
-| 
-| 
-| 
-|-
 | '''Snarl'''
 | Dinosaur Robo 4 :  Stegosaurus
 | '''FT-06''' Sever <br /> Mainline : ...
 | [http://tfsource.com/blog/wp-content/uploads/2011/10/xother7.jpg content] / [http://tfsource.com/blog/wp-content/uploads/2011/10/xother14.jpg box]
-|-
-| 
-| 
-| 
-| 
 |-
 | '''Swoop'''
 | Dinosaur Robo 5 : Pteranodon
@@ -816,7 +786,7 @@
 |-
 | '''Starscream'''
 | JetRobo MD F-15 Eagle : Fighter Jet
-| 2012 Masterpiece '''MP-11''' Starscream <br /> Mainline : ...
+| Masterpiece : 2012 '''MP-11''' Starscream <br /> Mainline : ...
 | [http://diaclone.net/orid/diajet/index.html diaclone.net] / [http://www.tfw2005.com/boards/members/shakira-70141-albums-tfw-members-diaclone-s-pre-tf-s-picture1466-diabliens-diaclone-jets.jpg content] [http://tfsource.com/blog/wp-content/uploads/2011/10/xother8.jpg box]
 |-
 | '''Thundercracker'''
@@ -831,17 +801,17 @@
 |-
 | [http://tfwiki.net/wiki/Zaptrap Zaptrap]
 | Waruder Insecter Robo [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin037.jpg Beetle]
-| ... Masterpiece MP-... <br /> Mainline : ...
+| Masterpiece : ... MP-... <br /> Mainline : ...
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-diaclone-classic-series-pre-car-robo-picture5745-waruder-insecter-robo-giftset-3-box-set.html image]
 |-
 | [http://tfwiki.net/wiki/Shothole Shothole]
 | Waruder Insecter Robo [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin037.jpg Grasshopper]
-| ... Masterpiece MP-... <br /> Mainline : ...
+| Masterpiece : ... MP-... <br /> Mainline : ...
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-diaclone-classic-series-pre-car-robo-picture5745-waruder-insecter-robo-giftset-3-box-set.html image]
 |-
 | [http://tfwiki.net/wiki/Salvo Salvo]
 | Waruder Insecter Robo [http://tfsource.com/blog/wp-content/uploads/2011/10/xother19.jpg Lamellicorns]
-| ... Masterpiece MP-... <br /> Mainline : ...
+| Masterpiece : ... MP-... <br /> Mainline : ...
 | [http://www.tfw2005.com/boards/members/evolve-86995-albums-diaclone-classic-series-pre-car-robo-picture5745-waruder-insecter-robo-giftset-3-box-set.html image]
 |-
 |
@@ -849,14 +819,14 @@
 |
 |
 |-
-| '''Overcharge'''
+| Overcharge
 | [http://tfsource.com/blog/wp-content/uploads/2011/12/xorigin036.jpg Triplechanger] Jet-Type MiG-25 : WHITE / Tank-Type Mitsubishi Type 74 : GREEN
-| ... Masterpiece MP-... <br /> Mainline : ...
+| Masterpiece : ... MP-... <br /> Mainline : ...
 | [http://www.tfw2005.com/boards/radicons-customs/946527-generation-diaclone-blizwing.html xaviercal's]
 |-
-| [http://tfwiki.net/wiki/Jet-helicopter_Decepticon Elicottero]
+| [https://tfwiki.net/wiki/Rotorbolt_(Timelines) Rotorbolt]
 | [http://diaclone.net/orid/diatri/d092.html Triplechanger] Heli-Type / Jet-Type
-| ... Masterpiece MP-... <br /> Mainline : ...
+| Masterpiece : ... MP-... <br /> Mainline : ...
 |
 |-
 | Astrotrain
@@ -1025,17 +995,17 @@
 |-
 | '''Roadbuster'''
 | [http://toyboxdx.com/datafiles/data/takatoku2/dorvack.php Dorvack] 1/55 Mugen's Calibur [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155calibur.jpg VV-54] AR
-| ... Masterpiece MP-... <br /> Mainline : 2014 Roadbuster
+| Masterpiece : ... MP-... <br /> Mainline : 2014 Roadbuster
 | Variable Vehicle Pilot: Masato Mugen
 |-
 | '''Whirl'''
 | Dorvack 1/55 Oberon's Gazzette [http://toyboxdx.com/datafiles/data/takatoku2/images/dorvack/155gazette.jpg VH-64] [http://www.munnen.nl/transformers/ovelon_gazette.htm MR]
-| ... Masterpiece MP-... <br /> Mainline : 2014 '''Whirl'''
+| Masterpiece : ... MP-... <br /> Mainline : 2014 '''Whirl'''
 | Variable Helicopter Pilot: Louise Oberon <br /> [http://www.flickr.com/photos/kelvin255/9226821659/ vh-64 box] / [http://www.flickr.com/photos/kelvin255/9226822193/ vh-64 content]
 |-
 | '''Headcannon'''
 | Dorvack 1/55 Bonaparte's Tulcas VT-61 LC
-| ... Masterpiece MP-... <br /> Mainline : 2017 TR '''Sky Shadow'''
+| Masterpiece : ... MP-... <br /> Mainline : 2017 TR '''Sky Shadow'''
 | Variable Tank Pilot: Pierre Bonaparte
 |-
 |
